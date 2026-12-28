@@ -2,7 +2,7 @@
 
 Libro en español de César Galindo, con ejemplos resueltos, ejercicios con respuestas y figuras interactivas.
 
-- [Leer en línea](https://cesarneyit-code.github.io/libro-calculo-vectorial/), en el computador o en el teléfono
+- [Leer en línea](https://cesarneyit-code.github.io/Libro-calculo-vectorial/), en el computador o en el teléfono
 - [Descargar el PDF](calculo-vectorial.pdf) para imprimir
 
 Es un borrador en revisión. Los errores se pueden informar en la pestaña *Issues*.
