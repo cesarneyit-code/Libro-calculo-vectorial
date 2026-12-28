@@ -10,15 +10,6 @@ var ptx_lunr_docs = [
   "body": ""
 },
 {
-  "id": "dedicatoria",
-  "level": "1",
-  "url": "dedicatoria.html",
-  "type": "Dedicatoria",
-  "number": "",
-  "title": "Dedicatoria",
-  "body": " A Mónica, con amor y gratitud por cada paso del camino.  "
-},
-{
   "id": "prefacio",
   "level": "1",
   "url": "prefacio.html",

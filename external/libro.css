@@ -42,8 +42,8 @@ iframe[id^="int-"] { aspect-ratio: auto !important; height: 660px; border: 0; }
   .ptx-content .exercisegroup-exercises { display: block !important; }
 }
 
-/* La dedicatoria es una página más, con su título; solo el texto va centrado y en cursiva */
-.ptx-content #dedicatoria > .para { margin: 4rem 0 6rem; text-align: center; font-size: 1.25rem; font-style: italic; line-height: 1.8; }
+/* La dedicatoria va en la portada, sin título */
+.ptx-content #portada .dedicatoria { margin: 0 0 2.5rem; text-align: center; font-style: italic; font-size: 1.1rem; line-height: 1.8; }
 
 /* Demostraciones para una segunda lectura: plegadas, con el rótulo a la vista */
 .ptx-content details.proof { margin: 1rem 0 1.5rem; padding-left: 14px; border-left: 2px solid #c9d6d6; }
