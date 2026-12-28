@@ -51,3 +51,5 @@ iframe[id^="int-"] { aspect-ratio: auto !important; height: 660px; border: 0; }
 .ptx-content details.proof[open] > summary { margin-bottom: .3rem; }
 :root.dark-mode .ptx-content details.proof { border-left-color: #4a5a5c; }
 :root.dark-mode .ptx-content details.proof > summary { color: #A8D4DA; }
+/* En el celular, las tablas de texto caben en la pantalla. */
+@media (max-width: 640px) { .ptx-content table.tabular { font-size: .85rem; } .ptx-content table.tabular :is(td, th) { padding-left: 5px; padding-right: 5px; } }
