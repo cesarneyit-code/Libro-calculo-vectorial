@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="es-ES" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: denver                         *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Índice alfabético</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="estaticos/pretext/fonts/material-symbols-outlined.css">
+<link href="estaticos/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<link rel="stylesheet" type="text/css" href="external/libro.css">
+<script type="module">import { startMathJax } from './estaticos/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "es-ES",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Cálculo vectorial">
+<meta property="og:title" content="Cálculo vectorial">
+<meta property="book:title" content="Cálculo vectorial">
+<meta name="twitter:description" content="Notas para MATE-1207">
+<meta property="og:description" content="Notas para MATE-1207">
+<meta name="twitter:card" content="summary">
+<script src="estaticos/pretext/js/jquery.min.js"></script><script src="estaticos/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="estaticos/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = 'dev';
+</script>
+<!--*** Runestone Services ***-->
+
+
+<script src="estaticos/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="estaticos/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluar (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Salta al contenido principal</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="index.html"><span class="title">Cálculo vectorial</span> <span class="subtitle">Notas para MATE-1207</span></a></div>
+<p class="byline">César Galindo</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contenido"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contenido</span></button><div class="indexnav">
+<span class="mininav">Ir a:</span><span class="indexjump"><a href="#indexletter-a">A </a><a href="#indexletter-b">B </a><a href="#indexletter-c">C </a><a href="#indexletter-d">D </a><a href="#indexletter-e">E </a><a href="#indexletter-f">F </a><a href="#indexletter-g">G </a><a href="#indexletter-h">H </a><a href="#indexletter-i">I </a><a href="#indexletter-j">J </a><a href="#indexletter-l">L </a><a href="#indexletter-m">M </a><br><a href="#indexletter-n">N </a><a href="#indexletter-o">O </a><a href="#indexletter-p">P </a><a href="#indexletter-r">R </a><a href="#indexletter-s">S </a><a href="#indexletter-t">T </a><a href="#indexletter-v">V </a></span>
+</div>
+<div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Buscar en el libro"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Buscar en el libro</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Cerrar" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Resultados de la búsqueda: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>Sin resultados.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Ajustes de lectura"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Ajustes de lectura</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Ajustes de lectura</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Cerrar"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Interlineado</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Tamaño de letra</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Tema</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>Del sistema</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Claro</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Oscuro</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Tecnologías de apoyo</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Mostrar enlaces permanentes</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Restablecer</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ap-integrales-una.html" title="Anterior"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Ant.</span></a><a class="up-button button" href="final.html" title="Arriba"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Subir</span></a><span class="next-button button disabled"><span class="name">Sig.</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\vu}{\mathbf{u}}
+\newcommand{\vv}{\mathbf{v}}
+\newcommand{\vw}{\mathbf{w}}
+\newcommand{\vi}{\mathbf{i}}
+\newcommand{\vj}{\mathbf{j}}
+\newcommand{\vk}{\mathbf{k}}
+\newcommand{\vn}{\mathbf{n}}
+\newcommand{\vm}{\mathbf{m}}
+\newcommand{\vr}{\mathbf{r}}
+\newcommand{\va}{\mathbf{a}}
+\newcommand{\vb}{\mathbf{b}}
+\newcommand{\vc}{\mathbf{c}}
+\newcommand{\vd}{\mathbf{d}}
+\newcommand{\vx}{\mathbf{x}}
+\newcommand{\vy}{\mathbf{y}}
+\newcommand{\vz}{\mathbf{z}}
+\newcommand{\ve}{\mathbf{e}}
+\newcommand{\vh}{\mathbf{h}}
+\newcommand{\vF}{\mathbf{F}}
+\newcommand{\vG}{\mathbf{G}}
+\newcommand{\vH}{\mathbf{H}}
+\newcommand{\vT}{\mathbf{T}}
+\newcommand{\vS}{\mathbf{S}}
+\newcommand{\vs}{\mathbf{s}}
+\newcommand{\vf}{\mathbf{f}}
+\newcommand{\vg}{\mathbf{g}}
+\newcommand{\vB}{\mathbf{B}}
+\newcommand{\vE}{\mathbf{E}}
+\newcommand{\vJ}{\mathbf{J}}
+\newcommand{\vp}{\mathbf{p}}
+\newcommand{\vq}{\mathbf{q}}
+\newcommand{\vtau}{\boldsymbol{\tau}}
+\newcommand{\vomega}{\boldsymbol{\omega}}
+\newcommand{\vPhi}{\boldsymbol{\Phi}}
+\newcommand{\vzero}{\mathbf{0}}
+\newcommand{\T}{^{\mathsf{T}}}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\pdm}[3]{\frac{\partial^2 #1}{\partial #2\,\partial #3}}
+\def\sen{\operatorname{sen}}
+\def\arcsen{\operatorname{arcsen}}
+\def\senh{\operatorname{senh}}
+\newcommand{\dive}{\operatorname{div}}
+\newcommand{\rot}{\operatorname{rot}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contenido" class="ptx-toc depth3 parts focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="index.html" class="internal"><span class="title">Portada y contenido</span></a></div>
+<ul id="ptx-toc-group-portada" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="licencia.html" class="internal"><span class="title">Derechos y licencia</span></a></div></li>
+<li class="toc-item toc-dedication"><div class="toc-title-box"><a href="dedicatoria.html" class="internal"><span class="title">Dedicatoria</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="prefacio.html" class="internal"><span class="title">Prefacio</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="uso.html" class="internal"><span class="title">Cómo usar este libro</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="introduccion.html" class="internal"><span class="title">De qué trata el cálculo vectorial</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="parte-1.html" class="internal"><span class="codenumber">I</span> <span class="title">Derivadas</span></a></div>
+<ul id="ptx-toc-group-parte-1" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-funciones.html" class="internal"><span class="codenumber">1</span> <span class="title">Funciones de varias variables</span></a></div>
+<ul id="ptx-toc-group-cap-funciones" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-graficas.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Gráficas y conjuntos de nivel</span></a></div>
+<ul id="ptx-toc-group-sec-graficas" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-espacio" class="internal"><span class="title">El plano, el espacio y sus puntos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-funciones" class="internal"><span class="title">Funciones de varias variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-graficas" class="internal"><span class="title">La gráfica</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-niveles" class="internal"><span class="title">Curvas y superficies de nivel</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-tres-variables" class="internal"><span class="title">Funciones de tres variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-cuadricas" class="internal"><span class="title">Superficies cuadráticas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-resumen-21" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-graficas.html#ejercicios-21" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-limites.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Límites y continuidad</span></a></div>
+<ul id="ptx-toc-group-sec-limites" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-abiertos" class="internal"><span class="title">Discos, bolas y conjuntos abiertos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-limite" class="internal"><span class="title">La definición de límite</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-caminos" class="internal"><span class="title">Cuando el límite no existe</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-polares-limite" class="internal"><span class="title">Límites con coordenadas polares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-continuidad" class="internal"><span class="title">Continuidad</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-resumen-22" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-limites.html#ejercicios-22" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-derivada.html" class="internal"><span class="codenumber">2</span> <span class="title">La derivada</span></a></div>
+<ul id="ptx-toc-group-cap-derivada" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diferenciabilidad.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Derivadas parciales y diferenciabilidad</span></a></div>
+<ul id="ptx-toc-group-sec-diferenciabilidad" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-parciales" class="internal"><span class="title">Derivadas parciales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-plano-tangente" class="internal"><span class="title">El plano tangente</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-derivada-general" class="internal"><span class="title">La derivada como matriz</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-criterio-c1" class="internal"><span class="title">Cuándo es diferenciable</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-resumen-31" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#ejercicios-31" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-cadena.html" class="internal"><span class="codenumber">2.2</span> <span class="title">La regla de la cadena</span></a></div>
+<ul id="ptx-toc-group-sec-cadena" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-algebra-derivadas" class="internal"><span class="title">Sumas, productos y cocientes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-cadena-trayectoria" class="internal"><span class="title">A lo largo de una curva</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-cadena-general" class="internal"><span class="title">El teorema general</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-cadena-usos" class="internal"><span class="title">Dos usos de la regla</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-resumen-32" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-cadena.html#ejercicios-32" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gradiente.html" class="internal"><span class="codenumber">2.3</span> <span class="title">El gradiente y las derivadas direccionales</span></a></div>
+<ul id="ptx-toc-group-sec-gradiente" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-direccional" class="internal"><span class="title">Derivadas direccionales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-maximo-crecimiento" class="internal"><span class="title">La dirección de máximo crecimiento</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-gradiente-niveles" class="internal"><span class="title">El gradiente y los conjuntos de nivel</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-resumen-33" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-gradiente.html#ejercicios-33" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-extremos.html" class="internal"><span class="codenumber">3</span> <span class="title">Extremos</span></a></div>
+<ul id="ptx-toc-group-cap-extremos" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-taylor.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Derivadas parciales iteradas y teorema de Taylor</span></a></div>
+<ul id="ptx-toc-group-sec-taylor" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-taylor.html#subsec-iteradas" class="internal"><span class="title">Derivadas de orden superior</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-taylor.html#subsec-expansion-taylor" class="internal"><span class="title">La expansión de segundo orden</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-taylor.html#subsec-resumen-41" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-taylor.html#ejercicios-41" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-extremos.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Máximos, mínimos y puntos de silla</span></a></div>
+<ul id="ptx-toc-group-sec-extremos" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-criticos" class="internal"><span class="title">Extremos locales y puntos críticos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-segunda" class="internal"><span class="title">El criterio de la segunda derivada</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-globales" class="internal"><span class="title">Extremos globales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-resumen-42" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-extremos.html#ejercicios-42" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-restricciones.html" class="internal"><span class="codenumber">4</span> <span class="title">Restricciones y funciones implícitas</span></a></div>
+<ul id="ptx-toc-group-cap-restricciones" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-multiplicadores.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Extremos restringidos y multiplicadores de Lagrange</span></a></div>
+<ul id="ptx-toc-group-sec-multiplicadores" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-una-restriccion" class="internal"><span class="title">Una restricción</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-interior-frontera" class="internal"><span class="title">Regiones con interior y frontera</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-dos-restricciones" class="internal"><span class="title">Dos restricciones</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-resumen-51" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-multiplicadores.html#ejercicios-51" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-implicita.html" class="internal"><span class="codenumber">4.2</span> <span class="title">El teorema de la función implícita</span></a></div>
+<ul id="ptx-toc-group-sec-implicita" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-dos-variables-implicita" class="internal"><span class="title">Despejar una variable</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-conjuntos-nivel" class="internal"><span class="title">Los conjuntos de nivel son superficies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-inversa" class="internal"><span class="title">Sistemas de ecuaciones y función inversa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-resumen-52" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-implicita.html#ejercicios-52" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-repaso-1.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Repaso de la Parte I</span></a></div>
+<ul id="ptx-toc-group-sec-repaso-1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-repaso-1.html#subsec-herramientas-1" class="internal"><span class="title">Lo esencial de la Parte I</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-repaso-1.html#ejercicios-r1" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="parte-2.html" class="internal"><span class="codenumber">II</span> <span class="title">Curvas, campos e integrales múltiples</span></a></div>
+<ul id="ptx-toc-group-parte-2" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-curvas-campos.html" class="internal"><span class="codenumber">5</span> <span class="title">Curvas y campos vectoriales</span></a></div>
+<ul id="ptx-toc-group-cap-curvas-campos" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-trayectorias.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Trayectorias y longitud de arco</span></a></div>
+<ul id="ptx-toc-group-sec-trayectorias" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-trayectorias" class="internal"><span class="title">Trayectorias, velocidad y aceleración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-newton" class="internal"><span class="title">Fuerza y movimiento</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-longitud" class="internal"><span class="title">La longitud de arco</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-resumen-61" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-trayectorias.html#ejercicios-61" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-campos.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Campos vectoriales</span></a></div>
+<ul id="ptx-toc-group-sec-campos" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-campos" class="internal"><span class="title">Definición y ejemplos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-campos-gradiente" class="internal"><span class="title">Campos gradiente</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-lineas-flujo" class="internal"><span class="title">Líneas de flujo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-resumen-62" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-campos.html#ejercicios-62" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-divergencia-rotacional.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Divergencia y rotacional</span></a></div>
+<ul id="ptx-toc-group-sec-divergencia-rotacional" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-divergencia" class="internal"><span class="title">La divergencia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-rotacional" class="internal"><span class="title">El rotacional</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-identidades" class="internal"><span class="title">Dos identidades</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-resumen-63" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#ejercicios-63" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-dobles.html" class="internal"><span class="codenumber">6</span> <span class="title">Integrales dobles</span></a></div>
+<ul id="ptx-toc-group-cap-dobles" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-dobles-rectangulo.html" class="internal"><span class="codenumber">6.1</span> <span class="title">La integral doble sobre un rectángulo</span></a></div>
+<ul id="ptx-toc-group-sec-dobles-rectangulo" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#subsec-riemann-doble" class="internal"><span class="title">Sumas de Riemann</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#subsec-fubini" class="internal"><span class="title">Integrales iteradas y el teorema de Fubini</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#subsec-resumen-71" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#ejercicios-71" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-dobles-regiones.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Regiones más generales y cambio en el orden de integración</span></a></div>
+<ul id="ptx-toc-group-sec-dobles-regiones" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-regiones-simples" class="internal"><span class="title">Regiones simples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-cambio-orden" class="internal"><span class="title">Cambiar el orden de integración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-valor-medio-dobles" class="internal"><span class="title">Estimaciones y valor medio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-resumen-72" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-dobles-regiones.html#ejercicios-72" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-triples.html" class="internal"><span class="codenumber">7</span> <span class="title">Integrales triples y cambio de variables</span></a></div>
+<ul id="ptx-toc-group-cap-triples" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-triples.html" class="internal"><span class="codenumber">7.1</span> <span class="title">La integral triple</span></a></div>
+<ul id="ptx-toc-group-sec-triples" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-triple-caja" class="internal"><span class="title">La integral sobre una caja</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-solidos-simples" class="internal"><span class="title">Sólidos entre dos superficies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-orden-triple" class="internal"><span class="title">El orden de integración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-resumen-81" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-triples.html#ejercicios-81" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-coordenadas-plano.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Coordenadas polares y cambios lineales</span></a></div>
+<ul id="ptx-toc-group-sec-coordenadas-plano" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#subsec-polares" class="internal"><span class="title">Coordenadas polares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#subsec-cambios-lineales" class="internal"><span class="title">Cambios lineales de coordenadas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#subsec-resumen-plano" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#ejercicios-plano" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-coordenadas.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Coordenadas cilíndricas y esféricas</span></a></div>
+<ul id="ptx-toc-group-sec-coordenadas" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-cilindricas" class="internal"><span class="title">Coordenadas cilíndricas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-esfericas" class="internal"><span class="title">Coordenadas esféricas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-geografia" class="internal"><span class="title">Latitud, longitud y distancia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-resumen-12" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-coordenadas.html#ejercicios-12" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-cambio-variables.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Cambio de variables</span></a></div>
+<ul id="ptx-toc-group-sec-cambio-variables" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-transformaciones-plano" class="internal"><span class="title">Transformaciones del plano</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-factor-area" class="internal"><span class="title">El factor de escala de las áreas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-polares-integral" class="internal"><span class="title">Integrales en coordenadas polares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-cambio-triples" class="internal"><span class="title">Cambio de variables en el espacio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-resumen-82" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-cambio-variables.html#ejercicios-82" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-aplicaciones-integrales.html" class="internal"><span class="codenumber">7.5</span> <span class="title">Aplicaciones de las integrales dobles y triples</span></a></div>
+<ul id="ptx-toc-group-sec-aplicaciones-integrales" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-centro-masa" class="internal"><span class="title">Masa y centro de masa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-momento-inercia" class="internal"><span class="title">Momento de inercia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-gravedad" class="internal"><span class="title">El potencial gravitacional de una bola</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-resumen-83" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#ejercicios-83" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-repaso-2.html" class="internal"><span class="codenumber">7.6</span> <span class="title">Repaso de la Parte II</span></a></div>
+<ul id="ptx-toc-group-sec-repaso-2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-repaso-2.html#subsec-herramientas-2" class="internal"><span class="title">Lo esencial de la Parte II</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-repaso-2.html#ejercicios-r2" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="parte-3.html" class="internal"><span class="codenumber">III</span> <span class="title">Integrales sobre curvas y superficies</span></a></div>
+<ul id="ptx-toc-group-parte-3" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-integrales-curvas.html" class="internal"><span class="codenumber">8</span> <span class="title">Integrales sobre curvas</span></a></div>
+<ul id="ptx-toc-group-cap-integrales-curvas" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-integral-trayectoria.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Integrales de trayectoria</span></a></div>
+<ul id="ptx-toc-group-sec-integral-trayectoria" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-def-trayectoria" class="internal"><span class="title">Definición</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-independencia-param" class="internal"><span class="title">La parametrización no importa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-aplicaciones-trayectoria" class="internal"><span class="title">Masa y promedio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-resumen-91" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#ejercicios-91" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-integral-linea.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Integrales de línea</span></a></div>
+<ul id="ptx-toc-group-sec-integral-linea" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-trabajo" class="internal"><span class="title">El trabajo de una fuerza</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-orientacion" class="internal"><span class="title">El sentido importa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-fundamental-linea" class="internal"><span class="title">El teorema fundamental de las integrales de línea</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-resumen-92" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-integral-linea.html#ejercicios-92" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-integrales-superficies.html" class="internal"><span class="codenumber">9</span> <span class="title">Integrales sobre superficies</span></a></div>
+<ul id="ptx-toc-group-cap-integrales-superficies" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-superficies.html" class="internal"><span class="codenumber">9.1</span> <span class="title">Superficies parametrizadas y área</span></a></div>
+<ul id="ptx-toc-group-sec-superficies" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-parametrizar" class="internal"><span class="title">Parametrizar una superficie</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-plano-tangente-sup" class="internal"><span class="title">Vectores tangentes y plano tangente</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-area-superficie" class="internal"><span class="title">El área</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-resumen-101" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-superficies.html#ejercicios-101" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-superficie-escalar.html" class="internal"><span class="codenumber">9.2</span> <span class="title">Integrales de funciones sobre superficies</span></a></div>
+<ul id="ptx-toc-group-sec-superficie-escalar" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-def-superficie-escalar" class="internal"><span class="title">Definición y cálculo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-factor-inclinacion" class="internal"><span class="title">El factor de inclinación</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-independencia-superficie" class="internal"><span class="title">La parametrización no importa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-aplicaciones-superficie" class="internal"><span class="title">Masa, centro de masa y promedios</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-resumen-102" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-superficie-escalar.html#ejercicios-102" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-flujo.html" class="internal"><span class="codenumber">9.3</span> <span class="title">Flujo de un campo vectorial</span></a></div>
+<ul id="ptx-toc-group-sec-flujo" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-orientar" class="internal"><span class="title">Superficies orientadas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-definir-flujo" class="internal"><span class="title">El flujo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-flujo-fisica" class="internal"><span class="title">Caudal, calor y electricidad</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-resumen-103" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-flujo.html#ejercicios-103" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-teoremas-integrales.html" class="internal"><span class="codenumber">10</span> <span class="title">Los teoremas del cálculo vectorial</span></a></div>
+<ul id="ptx-toc-group-cap-teoremas-integrales" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-green.html" class="internal"><span class="codenumber">10.1</span> <span class="title">El teorema de Green</span></a></div>
+<ul id="ptx-toc-group-sec-green" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-frontera-green" class="internal"><span class="title">La frontera y su orientación</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-rectangulo-green" class="internal"><span class="title">La circulación en un rectángulo pequeño</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-teorema-green" class="internal"><span class="title">El teorema</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-area-green" class="internal"><span class="title">Un área desde la frontera</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-huecos-green" class="internal"><span class="title">Regiones con huecos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-green-vectorial" class="internal"><span class="title">Las dos formas vectoriales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-resumen-111" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-green.html#ejercicios-111" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-stokes.html" class="internal"><span class="codenumber">10.2</span> <span class="title">El teorema de Stokes</span></a></div>
+<ul id="ptx-toc-group-sec-stokes" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-frontera-superficie" class="internal"><span class="title">Orientar la frontera de una superficie</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-teorema-stokes" class="internal"><span class="title">El teorema</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-misma-frontera" class="internal"><span class="title">Cambiar de superficie</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-significado-rotacional" class="internal"><span class="title">Qué mide el rotacional</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-resumen-112" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-stokes.html#ejercicios-112" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-conservativos.html" class="internal"><span class="codenumber">10.3</span> <span class="title">Campos conservativos</span></a></div>
+<ul id="ptx-toc-group-sec-conservativos" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-conservativos.html#subsec-equivalencias" class="internal"><span class="title">Tres maneras de decir lo mismo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-conservativos.html#subsec-simplemente-conexas" class="internal"><span class="title">El rotacional y la forma del dominio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-conservativos.html#subsec-resumen-113" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-conservativos.html#ejercicios-113" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gauss.html" class="internal"><span class="codenumber">10.4</span> <span class="title">El teorema de Gauss</span></a></div>
+<ul id="ptx-toc-group-sec-gauss" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-teorema-gauss" class="internal"><span class="title">El teorema</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-significado-divergencia" class="internal"><span class="title">Qué mide la divergencia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-ley-gauss" class="internal"><span class="title">La ley de Gauss</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-una-sola-idea" class="internal"><span class="title">Una sola idea</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-resumen-114" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-gauss.html#ejercicios-114" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-repaso-3.html" class="internal"><span class="codenumber">10.5</span> <span class="title">Repaso de la Parte III</span></a></div>
+<ul id="ptx-toc-group-sec-repaso-3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-repaso-3.html#subsec-herramientas-3" class="internal"><span class="title">Cómo escoger la herramienta</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-repaso-3.html#ejercicios-r3" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter contains-active">
+<div class="toc-title-box"><a href="final.html" class="internal"><span class="title">Apéndices</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-final">
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="ap-algebra.html" class="internal"><span class="codenumber">A.</span> <span class="title">Álgebra lineal</span></a></div>
+<ul id="ptx-toc-group-ap-algebra" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-diagnostico.html" class="internal"><span class="codenumber">A.1</span> <span class="title">¿Qué recuerda del álgebra lineal?</span></a></div>
+<ul id="ptx-toc-group-ap-diagnostico" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-diagnostico.html#subsec-ap-donde" class="internal"><span class="title">Dónde se usa cada tema</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-diagnostico.html#ejercicios-diagnostico" class="internal"><span class="title">Diagnóstico</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-vectores.html" class="internal"><span class="codenumber">A.2</span> <span class="title">Vectores en <span class="process-math">\(\R^n\)</span></span></a></div>
+<ul id="ptx-toc-group-ap-vectores" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-vectores.html#subsec-ap-operaciones" class="internal"><span class="title">Operaciones y combinaciones lineales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-vectores.html#subsec-ap-norma" class="internal"><span class="title">Norma y distancia</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-vectores.html#ejercicios-a1" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-producto-punto.html" class="internal"><span class="codenumber">A.3</span> <span class="title">Producto punto, normas y desigualdades</span></a></div>
+<ul id="ptx-toc-group-ap-producto-punto" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-producto-punto.html#subsec-ap-punto" class="internal"><span class="title">El producto punto y el ángulo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-producto-punto.html#subsec-ap-proyeccion" class="internal"><span class="title">Proyección</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-producto-punto.html#subsec-ap-desigualdades" class="internal"><span class="title">Dos desigualdades</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-producto-punto.html#ejercicios-a2" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-matrices.html" class="internal"><span class="codenumber">A.4</span> <span class="title">Matrices</span></a></div>
+<ul id="ptx-toc-group-ap-matrices" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-producto-matrices" class="internal"><span class="title">El producto</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Transpuesta e inversa</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-matrices.html#ejercicios-a3" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-determinantes.html" class="internal"><span class="codenumber">A.5</span> <span class="title">Determinantes</span></a></div>
+<ul id="ptx-toc-group-ap-determinantes" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-determinantes.html#subsec-ap-det2" class="internal"><span class="title">Matrices de <span class="process-math">\(2\times2\)</span> y áreas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-determinantes.html#subsec-ap-det3" class="internal"><span class="title">Matrices de <span class="process-math">\(3\times3\)</span> y más grandes</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-determinantes.html#ejercicios-a4" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-producto-cruz.html" class="internal"><span class="codenumber">A.6</span> <span class="title">Producto cruz, rectas y planos</span></a></div>
+<ul id="ptx-toc-group-sec-producto-cruz" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-cruz" class="internal"><span class="title">El producto cruz</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-mixto" class="internal"><span class="title">El triple producto escalar y el volumen</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-momento" class="internal"><span class="title">De vuelta a la llave con el torque</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-rectas" class="internal"><span class="title">Rectas en el espacio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-planos" class="internal"><span class="title">Planos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-resumen-11" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-producto-cruz.html#ejercicios-11" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-lineales.html" class="internal"><span class="codenumber">A.7</span> <span class="title">Transformaciones lineales</span></a></div>
+<ul id="ptx-toc-group-ap-lineales" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-lineales.html#subsec-ap-matriz-de" class="internal"><span class="title">La matriz de una transformación lineal</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-lineales.html#subsec-ap-areas" class="internal"><span class="title">Cómo cambian las áreas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-lineales.html#subsec-ap-cota" class="internal"><span class="title">Una cota para el tamaño</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-lineales.html#ejercicios-a5" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-cuadraticas.html" class="internal"><span class="codenumber">A.8</span> <span class="title">Formas cuadráticas</span></a></div>
+<ul id="ptx-toc-group-ap-cuadraticas" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-cuadraticas.html#subsec-ap-signo" class="internal"><span class="title">Una forma cuadrática y su signo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-cuadraticas.html#subsec-ap-criterio" class="internal"><span class="title">El criterio de los determinantes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-cuadraticas.html#subsec-ap-propios" class="internal"><span class="title">Valores propios</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-cuadraticas.html#ejercicios-a6" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="ap-calculo.html" class="internal"><span class="codenumber">B.</span> <span class="title">Cálculo en una variable</span></a></div>
+<ul id="ptx-toc-group-ap-calculo" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-derivadas-una.html" class="internal"><span class="codenumber">B.1</span> <span class="title">Derivadas</span></a></div>
+<ul id="ptx-toc-group-ap-derivadas-una" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-derivadas-una.html#subsec-ap-teoremas-continuas" class="internal"><span class="title">Funciones continuas y derivables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-derivadas-una.html#subsec-ap-reglas" class="internal"><span class="title">Reglas y derivadas básicas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-derivadas-una.html#subsec-ap-taylor" class="internal"><span class="title">El teorema de Taylor</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-derivadas-una.html#ejercicios-ap-derivadas" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-integrales-una.html" class="internal"><span class="codenumber">B.2</span> <span class="title">Integrales</span></a></div>
+<ul id="ptx-toc-group-ap-integrales-una" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-integrales-una.html#subsec-ap-integral" class="internal"><span class="title">La integral y el teorema fundamental</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-integrales-una.html#subsec-ap-tecnicas" class="internal"><span class="title">Técnicas de integración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-integrales-una.html#subsec-ap-tabla" class="internal"><span class="title">Integrales que aparecen a menudo</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-integrales-una.html#ejercicios-ap-integrales" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-index active"><div class="toc-title-box"><a href="indice.html" class="internal"><span class="title">Índice alfabético</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="index" id="indice">
+<h1 class="heading hide-type">
+<span class="type">Índice alfabético</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Índice alfabético</span>
+</h1>
+<div class="indexletter" id="indexletter-a">
+<div class="indexitem">aceleración<span class="indexknowl"> <a href="sec-trayectorias.html#def-velocidad" class="xref" data-knowl="./knowl/index/def-velocidad.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.3: Velocidad, rapidez y aceleración">Definición 5.1.3</a></span>
+</div>
+<div class="indexitem">ángulo</div>
+<div class="subindexitem">entre dos planos<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-planos-6" class="xref" data-knowl="./knowl/index/subsec-planos-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="indexitem">aproximación lineal<span class="indexknowl"> <a href="sec-diferenciabilidad.html#def-diferenciable-dos" class="xref" data-knowl="./knowl/index/def-diferenciable-dos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.1.5: Función diferenciable de dos variables">Definición 2.1.5</a></span>
+</div>
+<div class="indexitem">área</div>
+<div class="subindexitem">de una gráfica<span class="indexknowl"> <a href="sec-superficies.html#prop-area-grafica" class="xref" data-knowl="./knowl/index/prop-area-grafica.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Proposición 9.1.10: Área de una gráfica">Proposición 9.1.10</a></span>
+</div>
+<div class="subindexitem">de una región<span class="indexknowl"> <a href="sec-dobles-regiones.html#subsec-regiones-simples-8" class="xref" data-knowl="./knowl/index/subsec-regiones-simples-8.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 6.2</a></span>
+</div>
+<div class="subindexitem">de una superficie<span class="indexknowl"> <a href="sec-superficies.html#def-area-superficie" class="xref" data-knowl="./knowl/index/def-area-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.1.8: Área de una superficie">Definición 9.1.8</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-b">
+<div class="indexitem">banda de Möbius<span class="indexknowl"> <a href="sec-flujo.html#subsec-orientar-4" class="xref" data-knowl="./knowl/index/subsec-orientar-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.3</a></span>
+</div>
+<div class="indexitem">base canónica<span class="indexknowl"> <a href="ap-vectores.html#subsec-ap-operaciones-4" class="xref" data-knowl="./knowl/index/subsec-ap-operaciones-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.2</a></span>
+</div>
+<div class="indexitem">bola abierta<span class="indexknowl"> <a href="sec-limites.html#def-abierto" class="xref" data-knowl="./knowl/index/def-abierto.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.2.1: Bolas y conjuntos abiertos">Definición 1.2.1</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-c">
+<div class="indexitem">cambio</div>
+<div class="subindexitem">de variables<span class="indexknowl"> <a href="sec-cambio-variables.html#subsec-transformaciones-plano-2" class="xref" data-knowl="./knowl/index/subsec-transformaciones-plano-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.4</a></span>
+</div>
+<div class="subindexitem">en el orden de integración<span class="indexknowl"> <a href="sec-dobles-regiones.html#subsec-cambio-orden-2" class="xref" data-knowl="./knowl/index/subsec-cambio-orden-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 6.2</a></span>
+</div>
+<div class="subindexitem">lineal de coordenadas<span class="indexknowl"> <a href="sec-coordenadas-plano.html#subsec-cambios-lineales-2" class="xref" data-knowl="./knowl/index/subsec-cambios-lineales-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.2</a></span>
+</div>
+<div class="indexitem">camino<span class="indexknowl"> <a href="sec-limites.html#subsec-caminos-2" class="xref" data-knowl="./knowl/index/subsec-caminos-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.2</a></span>
+</div>
+<div class="indexitem">campo escalar<span class="indexknowl"> <a href="sec-campos.html#subsec-campos-3" class="xref" data-knowl="./knowl/index/subsec-campos-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.2</a></span>
+</div>
+<div class="indexitem">campo gradiente<span class="indexknowl"> <a href="sec-campos.html#subsec-campos-gradiente-2" class="xref" data-knowl="./knowl/index/subsec-campos-gradiente-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.2</a></span>
+</div>
+<div class="indexitem">campo vectorial<span class="indexknowl"> <a href="sec-campos.html#def-campo" class="xref" data-knowl="./knowl/index/def-campo.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.2.1: Campo vectorial">Definición 5.2.1</a></span>
+</div>
+<div class="subindexitem">conservativo<span class="indexknowl"> <a href="sec-conservativos.html#subsec-equivalencias-5" class="xref" data-knowl="./knowl/index/subsec-equivalencias-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.3</a></span>
+</div>
+<div class="subindexitem">incompresible<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#subsec-divergencia-7" class="xref" data-knowl="./knowl/index/subsec-divergencia-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.3</a></span>
+</div>
+<div class="subindexitem">irrotacional<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#subsec-rotacional-10" class="xref" data-knowl="./knowl/index/subsec-rotacional-10.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.3</a></span>
+</div>
+<div class="subindexitem">radial<span class="indexknowl"> <a href="sec-campos.html#subsec-campos-7" class="xref" data-knowl="./knowl/index/subsec-campos-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.2</a></span>
+</div>
+<div class="indexitem">caudal<span class="indexknowl"> <a href="sec-flujo.html#subsec-flujo-fisica-2" class="xref" data-knowl="./knowl/index/subsec-flujo-fisica-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.3</a></span>
+</div>
+<div class="indexitem">centro de masa<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#def-centro-masa" class="xref" data-knowl="./knowl/index/def-centro-masa.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.5.1: Centro de masa">Definición 7.5.1</a></span>
+</div>
+<div class="indexitem">centroide<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#def-centro-masa" class="xref" data-knowl="./knowl/index/def-centro-masa.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.5.1: Centro de masa">Definición 7.5.1</a></span>
+</div>
+<div class="indexitem">cilindro<span class="indexknowl"> <a href="sec-graficas.html#ejm-ecuaciones-espacio" class="xref" data-knowl="./knowl/index/ejm-ecuaciones-espacio.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.1: Una ecuación en el espacio">Ejemplo 1.1.1</a></span>
+</div>
+<div class="indexitem">circulación<span class="indexknowl"> <a href="sec-integral-linea.html#subsec-orientacion-4" class="xref" data-knowl="./knowl/index/subsec-orientacion-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.2</a></span>
+</div>
+<div class="indexitem">combinación lineal<span class="indexknowl"> <a href="ap-vectores.html#subsec-ap-operaciones-4" class="xref" data-knowl="./knowl/index/subsec-ap-operaciones-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.2</a></span>
+</div>
+<div class="indexitem">componentes de un vector<span class="indexknowl"> <a href="ap-vectores.html#ap-vectores-2-2" class="xref" data-knowl="./knowl/index/ap-vectores-2-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.2</a></span>
+</div>
+<div class="indexitem">composición</div>
+<div class="subindexitem">de transformaciones lineales<span class="indexknowl"> <a href="ap-lineales.html#subsec-ap-matriz-de-7" class="xref" data-knowl="./knowl/index/subsec-ap-matriz-de-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.7</a></span>
+</div>
+<div class="indexitem">conjunto</div>
+<div class="subindexitem">abierto<span class="indexknowl"> <a href="sec-limites.html#def-abierto" class="xref" data-knowl="./knowl/index/def-abierto.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.2.1: Bolas y conjuntos abiertos">Definición 1.2.1</a></span>
+</div>
+<div class="subindexitem">acotado<span class="indexknowl"> <a href="sec-extremos.html#subsec-globales-4" class="xref" data-knowl="./knowl/index/subsec-globales-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 3.2</a></span>
+</div>
+<div class="subindexitem">cerrado<span class="indexknowl"> <a href="sec-limites.html#subsec-abiertos-5" class="xref" data-knowl="./knowl/index/subsec-abiertos-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.2</a></span>
+</div>
+<div class="subindexitem">conexo<span class="indexknowl"> <a href="sec-conservativos.html#subsec-equivalencias-2" class="xref" data-knowl="./knowl/index/subsec-equivalencias-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.3</a></span>
+</div>
+<div class="subindexitem">simplemente conexo<span class="indexknowl"> <a href="sec-conservativos.html#def-simplemente-conexo" class="xref" data-knowl="./knowl/index/def-simplemente-conexo.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 10.3.3: Abierto simplemente conexo">Definición 10.3.3</a></span>
+</div>
+<div class="indexitem">conjunto de nivel<span class="indexknowl"> <a href="sec-graficas.html#def-nivel" class="xref" data-knowl="./knowl/index/def-nivel.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.1.6: Conjunto de nivel">Definición 1.1.6</a></span>
+</div>
+<div class="indexitem">cono<span class="indexknowl"> <a href="sec-graficas.html#ejm-niveles-tres" class="xref" data-knowl="./knowl/index/ejm-niveles-tres.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.10: Superficies de nivel">Ejemplo 1.1.10</a></span>
+</div>
+<div class="indexitem">coordenadas</div>
+<div class="subindexitem">cilíndricas<span class="indexknowl"> <a href="sec-coordenadas.html#def-cilindricas" class="xref" data-knowl="./knowl/index/def-cilindricas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.3.1: Coordenadas cilíndricas">Definición 7.3.1</a></span>
+</div>
+<div class="subindexitem">esféricas<span class="indexknowl"> <a href="sec-coordenadas.html#def-esfericas" class="xref" data-knowl="./knowl/index/def-esfericas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.3.5: Coordenadas esféricas">Definición 7.3.5</a></span>
+</div>
+<div class="subindexitem">polares<span class="indexknowl"> <a href="sec-coordenadas-plano.html#def-polares" class="xref" data-knowl="./knowl/index/def-polares.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.2.1: Coordenadas polares">Definición 7.2.1</a></span>
+</div>
+<div class="subsubindexitem">integral en<span class="indexknowl"> <a href="sec-cambio-variables.html#subsec-polares-integral-2" class="xref" data-knowl="./knowl/index/subsec-polares-integral-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.4</a></span>
+</div>
+<div class="indexitem">criterio de la segunda derivada<span class="indexknowl"> <a href="sec-extremos.html#teo-segunda" class="xref" data-knowl="./knowl/index/teo-segunda.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 3.2.6: Criterio de la segunda derivada">Teorema 3.2.6</a></span>
+</div>
+<div class="indexitem">criterio de los dos caminos<span class="indexknowl"> <a href="sec-limites.html#prop-dos-caminos" class="xref" data-knowl="./knowl/index/prop-dos-caminos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Proposición 1.2.7: Criterio de los dos caminos">Proposición 1.2.7</a></span>
+</div>
+<div class="indexitem">curva<span class="indexknowl"> <a href="sec-trayectorias.html#def-trayectoria" class="xref" data-knowl="./knowl/index/def-trayectoria.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.1: Trayectoria">Definición 5.1.1</a></span>
+</div>
+<div class="subindexitem">cerrada<span class="indexknowl"> <a href="sec-integral-linea.html#subsec-orientacion-4" class="xref" data-knowl="./knowl/index/subsec-orientacion-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.2</a></span>
+</div>
+<div class="subindexitem">cerrada simple<span class="indexknowl"> <a href="sec-green.html#subsec-frontera-green-2" class="xref" data-knowl="./knowl/index/subsec-frontera-green-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.1</a></span>
+</div>
+<div class="subindexitem">de nivel<span class="indexknowl"> <a href="sec-graficas.html#def-nivel" class="xref" data-knowl="./knowl/index/def-nivel.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.1.6: Conjunto de nivel">Definición 1.1.6</a></span>
+</div>
+<div class="subindexitem">orientada<span class="indexknowl"> <a href="sec-integral-linea.html#subsec-orientacion-4" class="xref" data-knowl="./knowl/index/subsec-orientacion-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.2</a></span>
+</div>
+<div class="indexitem">curvatura<span class="indexknowl"> <a href="sec-trayectorias.html#ejercicios-61-4-4" class="xref" data-knowl="./knowl/index/ejercicios-61-4-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 38">Sección 5.1</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-d">
+<div class="indexitem">densidad<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#subsec-centro-masa-2" class="xref" data-knowl="./knowl/index/subsec-centro-masa-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.5</a></span>
+</div>
+<div class="indexitem">dependencia lineal<span class="indexknowl">. <span class="see"><em>Véase</em> independencia lineal</span></span>
+</div>
+<div class="indexitem">derivación implícita<span class="indexknowl"> <a href="sec-implicita.html#subsec-dos-variables-implicita-7" class="xref" data-knowl="./knowl/index/subsec-dos-variables-implicita-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 4.2</a></span>
+</div>
+<div class="indexitem">derivada</div>
+<div class="subindexitem">de una función de varias variables<span class="indexknowl"> <a href="sec-diferenciabilidad.html#def-derivada" class="xref" data-knowl="./knowl/index/def-derivada.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.1.10: Derivada">Definición 2.1.10</a></span>
+</div>
+<div class="subindexitem">direccional<span class="indexknowl"> <a href="sec-gradiente.html#def-direccional" class="xref" data-knowl="./knowl/index/def-direccional.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.3.1: Derivada direccional">Definición 2.3.1</a></span>
+</div>
+<div class="subindexitem">parcial<span class="indexknowl"> <a href="sec-diferenciabilidad.html#def-parcial" class="xref" data-knowl="./knowl/index/def-parcial.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.1.1: Derivada parcial">Definición 2.1.1</a></span>
+</div>
+<div class="subsubindexitem">iterada<span class="indexknowl"> <a href="sec-taylor.html#subsec-iteradas-2" class="xref" data-knowl="./knowl/index/subsec-iteradas-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 3.1</a></span>
+</div>
+<div class="subsubindexitem">mixta<span class="indexknowl"> <a href="sec-taylor.html#subsec-iteradas-2" class="xref" data-knowl="./knowl/index/subsec-iteradas-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 3.1</a></span>
+</div>
+<div class="indexitem">desigualdad</div>
+<div class="subindexitem">de Cauchy–Schwarz<span class="indexknowl"> <a href="ap-producto-punto.html#teo-ap-cauchy" class="xref" data-knowl="./knowl/index/teo-ap-cauchy.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema A.3.6: Desigualdad de Cauchy–Schwarz">Teorema A.3.6</a></span>
+</div>
+<div class="subindexitem">triangular<span class="indexknowl"> <a href="ap-producto-punto.html#teo-ap-triangular" class="xref" data-knowl="./knowl/index/teo-ap-triangular.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema A.3.7: Desigualdad triangular">Teorema A.3.7</a></span>
+</div>
+<div class="indexitem">determinante<span class="indexknowl"> <a href="ap-determinantes.html#subsec-ap-det2-2" class="xref" data-knowl="./knowl/index/subsec-ap-det2-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.5</a></span>
+</div>
+<div class="indexitem">disco abierto<span class="indexknowl"> <a href="sec-limites.html#def-abierto" class="xref" data-knowl="./knowl/index/def-abierto.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.2.1: Bolas y conjuntos abiertos">Definición 1.2.1</a></span>
+</div>
+<div class="indexitem">discriminante<span class="indexknowl"> <a href="sec-extremos.html#cor-segunda-dos" class="xref" data-knowl="./knowl/index/cor-segunda-dos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Corolario 3.2.7: El criterio en dos variables">Corolario 3.2.7</a></span>
+</div>
+<div class="indexitem">distancia<span class="indexknowl"> <a href="ap-vectores.html#def-ap-norma" class="xref" data-knowl="./knowl/index/def-ap-norma.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.2.3: Norma y distancia">Definición A.2.3</a></span>
+</div>
+<div class="subindexitem">de un punto a un plano<span class="indexknowl"> <a href="sec-producto-cruz.html#prop-distancia-plano" class="xref" data-knowl="./knowl/index/prop-distancia-plano.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Proposición A.6.17: Distancia de un punto a un plano">Proposición A.6.17</a></span>
+</div>
+<div class="subindexitem">entre rectas alabeadas<span class="indexknowl"> <a href="sec-producto-cruz.html#ejm-distancia-alabeadas" class="xref" data-knowl="./knowl/index/ejm-distancia-alabeadas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo A.6.18: La distancia entre dos rectas alabeadas">Ejemplo A.6.18</a></span>
+</div>
+<div class="subindexitem">sobre una esfera<span class="indexknowl"> <a href="sec-coordenadas.html#ejm-bogota-madrid" class="xref" data-knowl="./knowl/index/ejm-bogota-madrid.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 7.3.10: De Bogotá a Madrid">Ejemplo 7.3.10</a></span>
+</div>
+<div class="indexitem">divergencia<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#def-divergencia" class="xref" data-knowl="./knowl/index/def-divergencia.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.3.1: Divergencia">Definición 5.3.1</a></span>
+</div>
+<div class="indexitem">dominio<span class="indexknowl"> <a href="sec-graficas.html#subsec-funciones-2" class="xref" data-knowl="./knowl/index/subsec-funciones-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-e">
+<div class="indexitem">ecuación</div>
+<div class="subindexitem">de continuidad<span class="indexknowl"> <a href="sec-gauss.html#ejm-continuidad" class="xref" data-knowl="./knowl/index/ejm-continuidad.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 10.4.7: La ecuación de continuidad">Ejemplo 10.4.7</a></span>
+</div>
+<div class="subindexitem">de Laplace<span class="indexknowl"> <a href="sec-taylor.html#ejercicios-41-3-5-2" class="xref" data-knowl="./knowl/index/ejercicios-41-3-5-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 20">Sección 3.1</a></span>
+</div>
+<div class="subindexitem">de onda<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#persp-maxwell" class="xref" data-knowl="./knowl/index/persp-maxwell.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Perspectiva 5.3.12: Las ecuaciones de Maxwell">Perspectiva 5.3.12</a></span>
+</div>
+<div class="subindexitem">del calor<span class="indexknowl"> <a href="sec-taylor.html#ejm-calor" class="xref" data-knowl="./knowl/index/ejm-calor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 3.1.4: Una ecuación en derivadas parciales">Ejemplo 3.1.4</a> <a href="sec-gauss.html#ej-ecuacion-calor" class="xref" data-knowl="./knowl/index/ej-ecuacion-calor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 36">Sección 10.4</a></span>
+</div>
+<div class="indexitem">ecuación diferencial exacta<span class="indexknowl"> <a href="sec-conservativos.html#ejercicios-113-4-3" class="xref" data-knowl="./knowl/index/ejercicios-113-4-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 39">Sección 10.3</a></span>
+</div>
+<div class="indexitem">ecuaciones de Maxwell<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#persp-maxwell" class="xref" data-knowl="./knowl/index/persp-maxwell.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Perspectiva 5.3.12: Las ecuaciones de Maxwell">Perspectiva 5.3.12</a></span>
+</div>
+<div class="indexitem">ecuaciones paramétricas</div>
+<div class="subindexitem">de una recta<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-rectas-3" class="xref" data-knowl="./knowl/index/subsec-rectas-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="indexitem">elemento</div>
+<div class="subindexitem">de área<span class="indexknowl"> <a href="sec-cambio-variables.html#subsec-polares-integral-2" class="xref" data-knowl="./knowl/index/subsec-polares-integral-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.4</a></span>
+</div>
+<div class="subindexitem">de área de una superficie<span class="indexknowl"> <a href="sec-superficies.html#subsec-area-superficie-4" class="xref" data-knowl="./knowl/index/subsec-area-superficie-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.1</a></span>
+</div>
+<div class="subindexitem">de longitud<span class="indexknowl"> <a href="sec-trayectorias.html#subsec-longitud-10" class="xref" data-knowl="./knowl/index/subsec-longitud-10.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.1</a></span>
+</div>
+<div class="indexitem">elipsoide<span class="indexknowl"> <a href="sec-graficas.html#ejm-elipsoide" class="xref" data-knowl="./knowl/index/ejm-elipsoide.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.11: Reconocer una superficie">Ejemplo 1.1.11</a></span>
+</div>
+<div class="indexitem">energía</div>
+<div class="subindexitem">cinética<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#subsec-momento-inercia-2" class="xref" data-knowl="./knowl/index/subsec-momento-inercia-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.5</a></span>
+</div>
+<div class="subindexitem">potencial<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#subsec-gravedad-2" class="xref" data-knowl="./knowl/index/subsec-gravedad-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.5</a></span>
+</div>
+<div class="indexitem">escalar<span class="indexknowl"> <a href="ap-vectores.html#ap-vectores-2-2" class="xref" data-knowl="./knowl/index/ap-vectores-2-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.2</a></span>
+</div>
+<div class="indexitem">esfera<span class="indexknowl"> <a href="sec-graficas.html#subsec-espacio-5" class="xref" data-knowl="./knowl/index/subsec-espacio-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="indexitem">expansión de Taylor<span class="indexknowl"> <a href="sec-taylor.html#teo-taylor" class="xref" data-knowl="./knowl/index/teo-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 3.1.6: Teorema de Taylor de segundo orden">Teorema 3.1.6</a></span>
+</div>
+<div class="indexitem">extremo</div>
+<div class="subindexitem">absoluto<span class="indexknowl"> <span class="see">(<em>véase</em> extremo global)</span></span>
+</div>
+<div class="subindexitem">global<span class="indexknowl"> <a href="sec-extremos.html#def-globales" class="xref" data-knowl="./knowl/index/def-globales.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.12: Extremos globales">Definición 3.2.12</a></span>
+</div>
+<div class="subindexitem">local<span class="indexknowl"> <a href="sec-extremos.html#def-extremos" class="xref" data-knowl="./knowl/index/def-extremos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.1: Extremos locales">Definición 3.2.1</a></span>
+</div>
+<div class="subindexitem">restringido<span class="indexknowl"> <a href="sec-multiplicadores.html#subsec-una-restriccion-2" class="xref" data-knowl="./knowl/index/subsec-una-restriccion-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 4.1</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-f">
+<div class="indexitem">factor de escala<span class="indexknowl"> <a href="sec-cambio-variables.html#subsec-factor-area-2" class="xref" data-knowl="./knowl/index/subsec-factor-area-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.4</a></span>
+</div>
+<div class="indexitem">flujo<span class="indexknowl"> <a href="sec-flujo.html#def-flujo" class="xref" data-knowl="./knowl/index/def-flujo.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.3.3: Flujo a través de una superficie">Definición 9.3.3</a></span>
+</div>
+<div class="indexitem">forma cuadrática<span class="indexknowl"> <a href="ap-cuadraticas.html#subsec-ap-signo-2" class="xref" title="Párrafo">Sección A.8</a></span>
+</div>
+<div class="subindexitem">definida negativa<span class="indexknowl"> <a href="ap-cuadraticas.html#def-ap-definida-2-2-1-2" class="xref" data-knowl="./knowl/index/def-ap-definida-2-2-1-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ítem">Sección A.8</a></span>
+</div>
+<div class="subindexitem">definida positiva<span class="indexknowl"> <a href="ap-cuadraticas.html#def-ap-definida-2-2-1-1" class="xref" data-knowl="./knowl/index/def-ap-definida-2-2-1-1.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ítem">Sección A.8</a></span>
+</div>
+<div class="subindexitem">indefinida<span class="indexknowl"> <a href="ap-cuadraticas.html#def-ap-definida-2-2-1-3" class="xref" data-knowl="./knowl/index/def-ap-definida-2-2-1-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ítem">Sección A.8</a></span>
+</div>
+<div class="subindexitem">semidefinida<span class="indexknowl"> <a href="ap-cuadraticas.html#subsec-ap-signo-4" class="xref" data-knowl="./knowl/index/subsec-ap-signo-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.8</a> <a href="ap-cuadraticas.html#subsec-ap-signo-4" class="xref" data-knowl="./knowl/index/subsec-ap-signo-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.8</a></span>
+</div>
+<div class="indexitem">forma diferencial<span class="indexknowl"> <a href="sec-integral-linea.html#subsec-trabajo-8" class="xref" data-knowl="./knowl/index/subsec-trabajo-8.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.2</a></span>
+</div>
+<div class="indexitem">frontera<span class="indexknowl"> <a href="sec-limites.html#subsec-abiertos-5" class="xref" data-knowl="./knowl/index/subsec-abiertos-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.2</a></span>
+</div>
+<div class="subindexitem">de una superficie<span class="indexknowl"> <a href="sec-stokes.html#subsec-frontera-superficie-2" class="xref" data-knowl="./knowl/index/subsec-frontera-superficie-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.2</a></span>
+</div>
+<div class="indexitem">fuente<span class="indexknowl"> <a href="sec-gauss.html#subsec-significado-divergencia-3" class="xref" data-knowl="./knowl/index/subsec-significado-divergencia-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.4</a></span>
+</div>
+<div class="indexitem">función</div>
+<div class="subindexitem">afín<span class="indexknowl"> <a href="ap-lineales.html#subsec-ap-matriz-de-8" class="xref" data-knowl="./knowl/index/subsec-ap-matriz-de-8.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.7</a></span>
+</div>
+<div class="subindexitem">armónica<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#subsec-identidades-6" class="xref" data-knowl="./knowl/index/subsec-identidades-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.3</a></span>
+</div>
+<div class="subindexitem">componente<span class="indexknowl"> <a href="sec-graficas.html#subsec-funciones-3" class="xref" data-knowl="./knowl/index/subsec-funciones-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="subindexitem">con valores vectoriales<span class="indexknowl"> <a href="sec-graficas.html#subsec-funciones-3" class="xref" data-knowl="./knowl/index/subsec-funciones-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="subindexitem">continua<span class="indexknowl"> <a href="sec-limites.html#def-continua" class="xref" data-knowl="./knowl/index/def-continua.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.2.13: Función continua">Definición 1.2.13</a></span>
+</div>
+<div class="subindexitem">de clase <span class="process-math">\(C^1\)</span><span class="indexknowl"> <a href="sec-diferenciabilidad.html#subsec-criterio-c1-6" class="xref" data-knowl="./knowl/index/subsec-criterio-c1-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 2.1</a></span>
+</div>
+<div class="subindexitem">de clase <span class="process-math">\(C^2\)</span><span class="indexknowl"> <a href="sec-taylor.html#subsec-iteradas-2" class="xref" data-knowl="./knowl/index/subsec-iteradas-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 3.1</a></span>
+</div>
+<div class="subindexitem">diferenciable<span class="indexknowl"> <a href="sec-diferenciabilidad.html#def-diferenciable-dos" class="xref" data-knowl="./knowl/index/def-diferenciable-dos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.1.5: Función diferenciable de dos variables">Definición 2.1.5</a></span>
+</div>
+<div class="subindexitem">homogénea<span class="indexknowl"> <a href="sec-cadena.html#ejercicios-32-4-3" class="xref" data-knowl="./knowl/index/ejercicios-32-4-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 38">Sección 2.2</a></span>
+</div>
+<div class="subindexitem">implícita<span class="indexknowl"> <a href="sec-implicita.html#teo-implicita" class="xref" data-knowl="./knowl/index/teo-implicita.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 4.2.1: Teorema de la función implícita">Teorema 4.2.1</a></span>
+</div>
+<div class="subindexitem">integrable<span class="indexknowl"> <a href="sec-dobles-rectangulo.html#def-integral-doble" class="xref" data-knowl="./knowl/index/def-integral-doble.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 6.1.1: Integral doble">Definición 6.1.1</a></span>
+</div>
+<div class="subindexitem">inyectiva<span class="indexknowl"> <a href="sec-implicita.html#teo-inversa" class="xref" data-knowl="./knowl/index/teo-inversa.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 4.2.8: Teorema de la función inversa">Teorema 4.2.8</a></span>
+</div>
+<div class="subindexitem">potencial<span class="indexknowl"> <a href="sec-campos.html#subsec-campos-gradiente-2" class="xref" data-knowl="./knowl/index/subsec-campos-gradiente-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.2</a> <a href="sec-conservativos.html#subsec-equivalencias-5" class="xref" data-knowl="./knowl/index/subsec-equivalencias-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.3</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-g">
+<div class="indexitem">gradiente<span class="indexknowl"> <a href="sec-diferenciabilidad.html#subsec-derivada-general-5" class="xref" data-knowl="./knowl/index/subsec-derivada-general-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 2.1</a> <a href="sec-gradiente.html#sec-gradiente-2-2" class="xref" data-knowl="./knowl/index/sec-gradiente-2-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 2.3</a></span>
+</div>
+<div class="subindexitem">dirección de máximo crecimiento<span class="indexknowl"> <a href="sec-gradiente.html#teo-maximo-crecimiento" class="xref" data-knowl="./knowl/index/teo-maximo-crecimiento.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 2.3.6: El gradiente y el crecimiento">Teorema 2.3.6</a></span>
+</div>
+<div class="subindexitem">y conjuntos de nivel<span class="indexknowl"> <a href="sec-gradiente.html#teo-gradiente-normal" class="xref" data-knowl="./knowl/index/teo-gradiente-normal.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 2.3.8: El gradiente es perpendicular a los conjuntos de nivel">Teorema 2.3.8</a></span>
+</div>
+<div class="indexitem">gráfica<span class="indexknowl"> <a href="sec-graficas.html#def-grafica" class="xref" data-knowl="./knowl/index/def-grafica.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.1.3: Gráfica">Definición 1.1.3</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-h">
+<div class="indexitem">hélice<span class="indexknowl"> <a href="sec-trayectorias.html#ejm-helice" class="xref" data-knowl="./knowl/index/ejm-helice.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 5.1.4: Una hélice">Ejemplo 5.1.4</a></span>
+</div>
+<div class="indexitem">hessiano<span class="indexknowl">. <span class="see"><em>Véase</em> matriz hessiana</span></span>
+</div>
+<div class="indexitem">hiperboloide</div>
+<div class="subindexitem">de dos hojas<span class="indexknowl"> <a href="sec-graficas.html#ejm-niveles-tres" class="xref" data-knowl="./knowl/index/ejm-niveles-tres.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.10: Superficies de nivel">Ejemplo 1.1.10</a></span>
+</div>
+<div class="subindexitem">de una hoja<span class="indexknowl"> <a href="sec-graficas.html#ejm-niveles-tres" class="xref" data-knowl="./knowl/index/ejm-niveles-tres.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.10: Superficies de nivel">Ejemplo 1.1.10</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-i">
+<div class="indexitem">identidad</div>
+<div class="subindexitem">de Green<span class="indexknowl"> <a href="sec-green.html#ejercicios-111-4-2" class="xref" data-knowl="./knowl/index/ejercicios-111-4-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 36">Sección 10.1</a> <a href="sec-gauss.html#ej-identidades-green" class="xref" data-knowl="./knowl/index/ej-identidades-green.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 38">Sección 10.4</a></span>
+</div>
+<div class="subindexitem">de Jacobi<span class="indexknowl"> <a href="sec-producto-cruz.html#ejercicios-11-4-3" class="xref" data-knowl="./knowl/index/ejercicios-11-4-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 46">Sección A.6</a></span>
+</div>
+<div class="subindexitem">de Lagrange<span class="indexknowl"> <a href="sec-producto-cruz.html#teo-geometria-cruz" class="xref" data-knowl="./knowl/index/teo-geometria-cruz.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema A.6.3: Geometría del producto cruz">Teorema A.6.3</a></span>
+</div>
+<div class="indexitem">igualdad de las parciales mixtas<span class="indexknowl"> <a href="sec-taylor.html#teo-mixtas" class="xref" data-knowl="./knowl/index/teo-mixtas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 3.1.2: Igualdad de las parciales mixtas">Teorema 3.1.2</a></span>
+</div>
+<div class="indexitem">independencia de la trayectoria<span class="indexknowl"> <a href="sec-conservativos.html#subsec-equivalencias-2" class="xref" data-knowl="./knowl/index/subsec-equivalencias-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.3</a></span>
+</div>
+<div class="indexitem">independencia lineal<span class="indexknowl"> <a href="ap-vectores.html#def-ap-independencia" class="xref" data-knowl="./knowl/index/def-ap-independencia.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.2.1: Independencia lineal">Definición A.2.1</a></span>
+</div>
+<div class="indexitem">integración por partes<span class="indexknowl"> <a href="ap-integrales-una.html#subsec-ap-tecnicas-2" class="xref" title="Párrafo">Sección B.2</a></span>
+</div>
+<div class="indexitem">integral</div>
+<div class="subindexitem">de línea<span class="indexknowl"> <a href="sec-integral-linea.html#def-integral-linea" class="xref" data-knowl="./knowl/index/def-integral-linea.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 8.2.2: Integral de línea">Definición 8.2.2</a></span>
+</div>
+<div class="subindexitem">de superficie<span class="indexknowl"> <a href="sec-superficie-escalar.html#def-integral-superficie" class="xref" data-knowl="./knowl/index/def-integral-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.2.1: Integral de una función sobre una superficie">Definición 9.2.1</a></span>
+</div>
+<div class="subindexitem">de trayectoria<span class="indexknowl"> <a href="sec-integral-trayectoria.html#def-integral-trayectoria" class="xref" data-knowl="./knowl/index/def-integral-trayectoria.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 8.1.1: Integral de trayectoria">Definición 8.1.1</a></span>
+</div>
+<div class="subindexitem">de una función sobre una superficie<span class="indexknowl"> <a href="sec-superficie-escalar.html#def-integral-superficie" class="xref" data-knowl="./knowl/index/def-integral-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.2.1: Integral de una función sobre una superficie">Definición 9.2.1</a></span>
+</div>
+<div class="subindexitem">doble<span class="indexknowl"> <a href="sec-dobles-rectangulo.html#def-integral-doble" class="xref" data-knowl="./knowl/index/def-integral-doble.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 6.1.1: Integral doble">Definición 6.1.1</a></span>
+</div>
+<div class="subindexitem">doble sobre una región<span class="indexknowl"> <a href="sec-dobles-regiones.html#def-integral-region" class="xref" data-knowl="./knowl/index/def-integral-region.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 6.2.2: Integral doble sobre una región">Definición 6.2.2</a></span>
+</div>
+<div class="subindexitem">en una variable<span class="indexknowl"> <a href="ap-integrales-una.html#subsec-ap-integral-2" class="xref" title="Párrafo">Sección B.2</a></span>
+</div>
+<div class="subindexitem">impropia<span class="indexknowl"> <a href="sec-cambio-variables.html#ejm-gaussiana" class="xref" data-knowl="./knowl/index/ejm-gaussiana.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 7.4.7: La integral de la campana">Ejemplo 7.4.7</a></span>
+</div>
+<div class="subindexitem">iterada<span class="indexknowl"> <a href="sec-dobles-rectangulo.html#subsec-fubini-2" class="xref" data-knowl="./knowl/index/subsec-fubini-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 6.1</a></span>
+</div>
+<div class="subindexitem">triple<span class="indexknowl"> <a href="sec-triples.html#def-integral-triple" class="xref" data-knowl="./knowl/index/def-integral-triple.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.1.1: Integral triple">Definición 7.1.1</a></span>
+</div>
+<div class="subsubindexitem">en coordenadas cilíndricas<span class="indexknowl"> <a href="sec-cambio-variables.html#prop-cilindricas-esfericas-2-1-1-1" class="xref" data-knowl="./knowl/index/prop-cilindricas-esfericas-2-1-1-1.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ítem a">Sección 7.4</a></span>
+</div>
+<div class="subsubindexitem">en coordenadas esféricas<span class="indexknowl"> <a href="sec-cambio-variables.html#prop-cilindricas-esfericas-2-1-1-2" class="xref" data-knowl="./knowl/index/prop-cilindricas-esfericas-2-1-1-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ítem b">Sección 7.4</a></span>
+</div>
+<div class="indexitem">interior<span class="indexknowl"> <a href="sec-limites.html#subsec-abiertos-5" class="xref" data-knowl="./knowl/index/subsec-abiertos-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.2</a></span>
+</div>
+<div class="indexitem">isometría<span class="indexknowl"> <a href="sec-cambio-variables.html#ejercicios-82-4-3" class="xref" data-knowl="./knowl/index/ejercicios-82-4-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 41">Sección 7.4</a></span>
+</div>
+<div class="indexitem">isoterma<span class="indexknowl"> <a href="sec-graficas.html#ejercicios-21-3-12" class="xref" data-knowl="./knowl/index/ejercicios-21-3-12.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 42">Sección 1.1</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-j">
+<div class="indexitem">jacobiano<span class="indexknowl"> <a href="sec-implicita.html#subsec-inversa-8" class="xref" data-knowl="./knowl/index/subsec-inversa-8.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 4.2</a></span>
+</div>
+<div class="subindexitem">como factor de escala<span class="indexknowl"> <a href="sec-cambio-variables.html#subsec-factor-area-2" class="xref" data-knowl="./knowl/index/subsec-factor-area-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.4</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-l">
+<div class="indexitem">Lagrange, multiplicador de<span class="indexknowl">. <span class="see"><em>Véase</em> multiplicador de Lagrange</span></span>
+</div>
+<div class="indexitem">laplaciano<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#subsec-identidades-6" class="xref" data-knowl="./knowl/index/subsec-identidades-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.3</a></span>
+</div>
+<div class="indexitem">latitud y longitud<span class="indexknowl"> <a href="sec-coordenadas.html#subsec-geografia-2" class="xref" data-knowl="./knowl/index/subsec-geografia-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.3</a> <a href="sec-coordenadas.html#subsec-geografia-2" class="xref" data-knowl="./knowl/index/subsec-geografia-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.3</a></span>
+</div>
+<div class="indexitem">ley</div>
+<div class="subindexitem">de Ampère<span class="indexknowl"> <a href="sec-stokes.html#ejercicios-112-3-11" class="xref" data-knowl="./knowl/index/ejercicios-112-3-11.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 30">Sección 10.2</a></span>
+</div>
+<div class="subindexitem">de Faraday<span class="indexknowl"> <a href="sec-stokes.html#ejm-faraday" class="xref" data-knowl="./knowl/index/ejm-faraday.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 10.2.9: La ley de Faraday">Ejemplo 10.2.9</a></span>
+</div>
+<div class="subindexitem">de Fourier<span class="indexknowl"> <a href="sec-flujo.html#subsec-flujo-fisica-3" class="xref" data-knowl="./knowl/index/subsec-flujo-fisica-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.3</a></span>
+</div>
+<div class="subindexitem">de Gauss<span class="indexknowl"> <a href="sec-flujo.html#subsec-flujo-fisica-5" class="xref" data-knowl="./knowl/index/subsec-flujo-fisica-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.3</a> <a href="sec-gauss.html#subsec-ley-gauss-4" class="xref" data-knowl="./knowl/index/subsec-ley-gauss-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.4</a></span>
+</div>
+<div class="subindexitem">de gravitación<span class="indexknowl"> <a href="sec-campos.html#ejm-campo-gravitacional" class="xref" data-knowl="./knowl/index/ejm-campo-gravitacional.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 5.2.3: El campo gravitacional">Ejemplo 5.2.3</a></span>
+</div>
+<div class="subindexitem">segunda de Newton<span class="indexknowl"> <a href="sec-trayectorias.html#subsec-newton-2" class="xref" data-knowl="./knowl/index/subsec-newton-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.1</a></span>
+</div>
+<div class="indexitem">límite<span class="indexknowl"> <a href="sec-limites.html#def-limite" class="xref" data-knowl="./knowl/index/def-limite.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.2.3: Límite">Definición 1.2.3</a></span>
+</div>
+<div class="indexitem">línea de flujo<span class="indexknowl"> <a href="sec-campos.html#def-linea-flujo" class="xref" data-knowl="./knowl/index/def-linea-flujo.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.2.8: Línea de flujo">Definición 5.2.8</a></span>
+</div>
+<div class="indexitem">linealización<span class="indexknowl">. <span class="see"><em>Véase</em> aproximación lineal</span></span>
+</div>
+<div class="indexitem">longitud de arco<span class="indexknowl"> <a href="sec-trayectorias.html#def-longitud" class="xref" data-knowl="./knowl/index/def-longitud.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.8: Longitud de arco">Definición 5.1.8</a></span>
+</div>
+<div class="subindexitem">función<span class="indexknowl"> <a href="sec-trayectorias.html#def-parametro-arco" class="xref" data-knowl="./knowl/index/def-parametro-arco.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.11: Función longitud de arco">Definición 5.1.11</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-m">
+<div class="indexitem">mapa de curvas de nivel<span class="indexknowl"> <a href="sec-graficas.html#subsec-niveles-4" class="xref" data-knowl="./knowl/index/subsec-niveles-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="indexitem">masa<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#subsec-centro-masa-2" class="xref" data-knowl="./knowl/index/subsec-centro-masa-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.5</a></span>
+</div>
+<div class="indexitem">matriz<span class="indexknowl"> <a href="ap-matrices.html#ap-matrices-2-2" class="xref" data-knowl="./knowl/index/ap-matrices-2-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.4</a></span>
+</div>
+<div class="subindexitem">hessiana<span class="indexknowl"> <a href="sec-taylor.html#def-hessiano" class="xref" data-knowl="./knowl/index/def-hessiano.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.1.5: Matriz hessiana">Definición 3.1.5</a></span>
+</div>
+<div class="subindexitem">identidad<span class="indexknowl"> <a href="ap-matrices.html#subsec-ap-producto-matrices-5" class="xref" data-knowl="./knowl/index/subsec-ap-producto-matrices-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.4</a></span>
+</div>
+<div class="subindexitem">inversa<span class="indexknowl"> <a href="ap-matrices.html#def-ap-inversa" class="xref" data-knowl="./knowl/index/def-ap-inversa.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.4.4: Matriz inversa">Definición A.4.4</a></span>
+</div>
+<div class="subindexitem">invertible<span class="indexknowl"> <a href="ap-matrices.html#def-ap-inversa" class="xref" data-knowl="./knowl/index/def-ap-inversa.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.4.4: Matriz inversa">Definición A.4.4</a></span>
+</div>
+<div class="subindexitem">jacobiana<span class="indexknowl"> <a href="sec-diferenciabilidad.html#def-derivada" class="xref" data-knowl="./knowl/index/def-derivada.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.1.10: Derivada">Definición 2.1.10</a></span>
+</div>
+<div class="subindexitem">simétrica<span class="indexknowl"> <a href="ap-matrices.html#subsec-ap-inversa-2" class="xref" title="Párrafo">Sección A.4</a></span>
+</div>
+<div class="subindexitem">transpuesta<span class="indexknowl"> <a href="ap-matrices.html#subsec-ap-inversa-2" class="xref" title="Párrafo">Sección A.4</a></span>
+</div>
+<div class="indexitem">máximo</div>
+<div class="subindexitem">global<span class="indexknowl"> <a href="sec-extremos.html#def-globales" class="xref" data-knowl="./knowl/index/def-globales.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.12: Extremos globales">Definición 3.2.12</a></span>
+</div>
+<div class="subindexitem">local<span class="indexknowl"> <a href="sec-extremos.html#def-extremos" class="xref" data-knowl="./knowl/index/def-extremos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.1: Extremos locales">Definición 3.2.1</a></span>
+</div>
+<div class="indexitem">mínimo</div>
+<div class="subindexitem">global<span class="indexknowl"> <a href="sec-extremos.html#def-globales" class="xref" data-knowl="./knowl/index/def-globales.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.12: Extremos globales">Definición 3.2.12</a></span>
+</div>
+<div class="subindexitem">local<span class="indexknowl"> <a href="sec-extremos.html#def-extremos" class="xref" data-knowl="./knowl/index/def-extremos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.1: Extremos locales">Definición 3.2.1</a></span>
+</div>
+<div class="indexitem">momento</div>
+<div class="subindexitem">de una fuerza<span class="indexknowl"> <span class="see">(<em>véase</em> torque)</span></span>
+</div>
+<div class="indexitem">momento de inercia<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#def-momento-inercia" class="xref" data-knowl="./knowl/index/def-momento-inercia.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.5.5: Momento de inercia">Definición 7.5.5</a></span>
+</div>
+<div class="indexitem">multiplicador de Lagrange<span class="indexknowl"> <a href="sec-multiplicadores.html#subsec-una-restriccion-6" class="xref" data-knowl="./knowl/index/subsec-una-restriccion-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 4.1</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-n">
+<div class="indexitem">nabla<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#subsec-divergencia-2" class="xref" data-knowl="./knowl/index/subsec-divergencia-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.3</a></span>
+</div>
+<div class="indexitem">norma<span class="indexknowl"> <a href="ap-vectores.html#def-ap-norma" class="xref" data-knowl="./knowl/index/def-ap-norma.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.2.3: Norma y distancia">Definición A.2.3</a></span>
+</div>
+<div class="indexitem">normal exterior<span class="indexknowl"> <a href="sec-flujo.html#subsec-orientar-4" class="xref" data-knowl="./knowl/index/subsec-orientar-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.3</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-o">
+<div class="indexitem">orientación</div>
+<div class="subindexitem">de una curva<span class="indexknowl"> <a href="sec-integral-linea.html#def-opuesta" class="xref" data-knowl="./knowl/index/def-opuesta.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 8.2.5: Trayectoria opuesta y reparametrización">Definición 8.2.5</a></span>
+</div>
+<div class="subindexitem">de una superficie<span class="indexknowl"> <a href="sec-flujo.html#def-orientacion-superficie" class="xref" data-knowl="./knowl/index/def-orientacion-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.3.1: Superficie orientada">Definición 9.3.1</a> <a href="sec-flujo.html#def-orientacion-superficie" class="xref" data-knowl="./knowl/index/def-orientacion-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.3.1: Superficie orientada">Definición 9.3.1</a></span>
+</div>
+<div class="subindexitem">de una terna<span class="indexknowl"> <a href="sec-producto-cruz.html#def-orientacion" class="xref" data-knowl="./knowl/index/def-orientacion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.6.8: Orientación de una terna">Definición A.6.8</a></span>
+</div>
+<div class="subindexitem">inducida en la frontera<span class="indexknowl"> <a href="sec-stokes.html#def-frontera-inducida" class="xref" data-knowl="./knowl/index/def-frontera-inducida.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 10.2.1: Orientación inducida en la frontera">Definición 10.2.1</a></span>
+</div>
+<div class="subindexitem">positiva<span class="indexknowl"> <a href="sec-integral-linea.html#subsec-orientacion-4" class="xref" data-knowl="./knowl/index/subsec-orientacion-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.2</a> <a href="sec-green.html#def-orientacion-frontera" class="xref" data-knowl="./knowl/index/def-orientacion-frontera.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 10.1.1: Orientación positiva de la frontera">Definición 10.1.1</a></span>
+</div>
+<div class="subindexitem">y determinante<span class="indexknowl"> <a href="ap-lineales.html#subsec-ap-areas-5" class="xref" data-knowl="./knowl/index/subsec-ap-areas-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.7</a></span>
+</div>
+<div class="indexitem">ortogonalidad<span class="indexknowl"> <a href="ap-producto-punto.html#subsec-ap-punto-4" class="xref" data-knowl="./knowl/index/subsec-ap-punto-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.3</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-p">
+<div class="indexitem">paraboloide<span class="indexknowl"> <a href="sec-graficas.html#ejm-paraboloide-trazas" class="xref" data-knowl="./knowl/index/ejm-paraboloide-trazas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.4: Un paraboloide a partir de sus trazas">Ejemplo 1.1.4</a></span>
+</div>
+<div class="subindexitem">hiperbólico<span class="indexknowl"> <a href="sec-graficas.html#ejm-silla-trazas" class="xref" data-knowl="./knowl/index/ejm-silla-trazas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.5: Una silla de montar">Ejemplo 1.1.5</a></span>
+</div>
+<div class="indexitem">paralelepípedo<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-mixto-2" class="xref" data-knowl="./knowl/index/subsec-mixto-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="indexitem">parametrización</div>
+<div class="subindexitem">de una curva<span class="indexknowl"> <a href="sec-trayectorias.html#def-trayectoria" class="xref" data-knowl="./knowl/index/def-trayectoria.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.1: Trayectoria">Definición 5.1.1</a></span>
+</div>
+<div class="subindexitem">de una superficie<span class="indexknowl"> <a href="sec-superficies.html#def-superficie" class="xref" data-knowl="./knowl/index/def-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.1.1: Superficie parametrizada">Definición 9.1.1</a></span>
+</div>
+<div class="indexitem">planímetro<span class="indexknowl"> <a href="sec-green.html#sec-green-2-1" class="xref" data-knowl="./knowl/index/sec-green-2-1.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.1</a></span>
+</div>
+<div class="indexitem">plano</div>
+<div class="subindexitem">coordenado<span class="indexknowl"> <a href="sec-graficas.html#subsec-espacio-2" class="xref" data-knowl="./knowl/index/subsec-espacio-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="subindexitem">ecuación<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-planos-2" class="xref" data-knowl="./knowl/index/subsec-planos-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">parametrización<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-planos-5" class="xref" data-knowl="./knowl/index/subsec-planos-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">tangente<span class="indexknowl"> <a href="sec-diferenciabilidad.html#def-diferenciable-dos" class="xref" data-knowl="./knowl/index/def-diferenciable-dos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.1.5: Función diferenciable de dos variables">Definición 2.1.5</a></span>
+</div>
+<div class="subsubindexitem">a una superficie de nivel<span class="indexknowl"> <a href="sec-gradiente.html#def-plano-tangente-nivel" class="xref" data-knowl="./knowl/index/def-plano-tangente-nivel.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.3.10: Plano tangente a una superficie de nivel">Definición 2.3.10</a></span>
+</div>
+<div class="subindexitem">tangente a una superficie parametrizada<span class="indexknowl"> <a href="sec-superficies.html#def-superficie-regular" class="xref" data-knowl="./knowl/index/def-superficie-regular.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.1.5: Superficie regular y plano tangente">Definición 9.1.5</a></span>
+</div>
+<div class="indexitem">polinomio de Taylor<span class="indexknowl"> <a href="sec-taylor.html#subsec-expansion-taylor-5" class="xref" data-knowl="./knowl/index/subsec-expansion-taylor-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 3.1</a></span>
+</div>
+<div class="indexitem">potencial vectorial<span class="indexknowl"> <a href="sec-conservativos.html#persp-potencial-vector" class="xref" data-knowl="./knowl/index/persp-potencial-vector.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Perspectiva 10.3.8: La otra identidad">Perspectiva 10.3.8</a></span>
+</div>
+<div class="indexitem">principio de Cavalieri<span class="indexknowl"> <a href="sec-triples.html#subsec-orden-triple-4" class="xref" data-knowl="./knowl/index/subsec-orden-triple-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.1</a></span>
+</div>
+<div class="indexitem">producto</div>
+<div class="subindexitem">cruz<span class="indexknowl"> <a href="sec-producto-cruz.html#def-producto-cruz" class="xref" data-knowl="./knowl/index/def-producto-cruz.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.6.1: Producto cruz">Definición A.6.1</a></span>
+</div>
+<div class="subindexitem">de matrices<span class="indexknowl"> <a href="ap-matrices.html#def-ap-producto-matrices" class="xref" data-knowl="./knowl/index/def-ap-producto-matrices.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.4.1: Producto de matrices">Definición A.4.1</a></span>
+</div>
+<div class="subindexitem">escalar<span class="indexknowl"> <span class="see">(<em>véase</em> producto punto)</span></span>
+</div>
+<div class="subindexitem">mixto<span class="indexknowl"> <span class="see">(<em>véase</em> triple producto escalar)</span></span>
+</div>
+<div class="subindexitem">punto<span class="indexknowl"> <a href="ap-producto-punto.html#def-ap-punto" class="xref" data-knowl="./knowl/index/def-ap-punto.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.3.1: Producto punto">Definición A.3.1</a></span>
+</div>
+<div class="subindexitem">vectorial<span class="indexknowl"> <span class="see">(<em>véase</em> producto cruz)</span></span>
+</div>
+<div class="indexitem">proyección<span class="indexknowl"> <a href="ap-producto-punto.html#def-ap-proyeccion" class="xref" data-knowl="./knowl/index/def-ap-proyeccion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.3.4: Proyección">Definición A.3.4</a></span>
+</div>
+<div class="subindexitem">de un sólido<span class="indexknowl"> <a href="sec-triples.html#def-solido-simple" class="xref" data-knowl="./knowl/index/def-solido-simple.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.1.3: Sólido z-simple">Definición 7.1.3</a></span>
+</div>
+<div class="indexitem">punto</div>
+<div class="subindexitem">crítico<span class="indexknowl"> <a href="sec-extremos.html#def-critico" class="xref" data-knowl="./knowl/index/def-critico.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.3: Puntos críticos y puntos de silla">Definición 3.2.3</a></span>
+</div>
+<div class="subindexitem">crítico restringido<span class="indexknowl"> <a href="sec-multiplicadores.html#subsec-una-restriccion-6" class="xref" data-knowl="./knowl/index/subsec-una-restriccion-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 4.1</a></span>
+</div>
+<div class="subindexitem">de silla<span class="indexknowl"> <a href="sec-extremos.html#def-critico" class="xref" data-knowl="./knowl/index/def-critico.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 3.2.3: Puntos críticos y puntos de silla">Definición 3.2.3</a></span>
+</div>
+<div class="subindexitem">final<span class="indexknowl"> <a href="sec-trayectorias.html#def-trayectoria" class="xref" data-knowl="./knowl/index/def-trayectoria.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.1: Trayectoria">Definición 5.1.1</a></span>
+</div>
+<div class="subindexitem">frontera<span class="indexknowl"> <a href="sec-limites.html#subsec-abiertos-5" class="xref" data-knowl="./knowl/index/subsec-abiertos-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.2</a></span>
+</div>
+<div class="subindexitem">inicial<span class="indexknowl"> <a href="sec-trayectorias.html#def-trayectoria" class="xref" data-knowl="./knowl/index/def-trayectoria.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.1: Trayectoria">Definición 5.1.1</a></span>
+</div>
+<div class="subindexitem">interior<span class="indexknowl"> <a href="sec-limites.html#subsec-abiertos-5" class="xref" data-knowl="./knowl/index/subsec-abiertos-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.2</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-r">
+<div class="indexitem">rango<span class="indexknowl"> <a href="sec-graficas.html#subsec-funciones-2" class="xref" data-knowl="./knowl/index/subsec-funciones-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="indexitem">rapidez<span class="indexknowl"> <a href="sec-trayectorias.html#def-velocidad" class="xref" data-knowl="./knowl/index/def-velocidad.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.3: Velocidad, rapidez y aceleración">Definición 5.1.3</a></span>
+</div>
+<div class="indexitem">razón de cambio<span class="indexknowl"> <a href="sec-diferenciabilidad.html#subsec-parciales-7" class="xref" data-knowl="./knowl/index/subsec-parciales-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 2.1</a></span>
+</div>
+<div class="indexitem">recta</div>
+<div class="subindexitem">alabeada con otra<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-rectas-7" class="xref" data-knowl="./knowl/index/subsec-rectas-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">ecuaciones paramétricas<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-rectas-3" class="xref" data-knowl="./knowl/index/subsec-rectas-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">normal<span class="indexknowl"> <a href="sec-gradiente.html#def-plano-tangente-nivel" class="xref" data-knowl="./knowl/index/def-plano-tangente-nivel.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 2.3.10: Plano tangente a una superficie de nivel">Definición 2.3.10</a></span>
+</div>
+<div class="subindexitem">paralela a otra<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-rectas-7" class="xref" data-knowl="./knowl/index/subsec-rectas-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">tangente a una curva<span class="indexknowl"> <a href="sec-trayectorias.html#subsec-trayectorias-6" class="xref" data-knowl="./knowl/index/subsec-trayectorias-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.1</a></span>
+</div>
+<div class="indexitem">región</div>
+<div class="subindexitem">horizontalmente simple<span class="indexknowl"> <a href="sec-dobles-regiones.html#def-regiones-simples" class="xref" data-knowl="./knowl/index/def-regiones-simples.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 6.2.1: Regiones verticalmente y horizontalmente simples">Definición 6.2.1</a></span>
+</div>
+<div class="subindexitem">simple<span class="indexknowl"> <a href="sec-dobles-regiones.html#subsec-regiones-simples-3" class="xref" data-knowl="./knowl/index/subsec-regiones-simples-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 6.2</a></span>
+</div>
+<div class="subindexitem">simplemente conexa<span class="indexknowl"> <a href="sec-conservativos.html#def-simplemente-conexo" class="xref" data-knowl="./knowl/index/def-simplemente-conexo.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 10.3.3: Abierto simplemente conexo">Definición 10.3.3</a></span>
+</div>
+<div class="subindexitem">verticalmente simple<span class="indexknowl"> <a href="sec-dobles-regiones.html#def-regiones-simples" class="xref" data-knowl="./knowl/index/def-regiones-simples.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 6.2.1: Regiones verticalmente y horizontalmente simples">Definición 6.2.1</a></span>
+</div>
+<div class="indexitem">regla de la cadena<span class="indexknowl"> <a href="sec-cadena.html#teo-cadena" class="xref" data-knowl="./knowl/index/teo-cadena.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 2.2.5: Regla de la cadena">Teorema 2.2.5</a></span>
+</div>
+<div class="indexitem">regla de la mano derecha<span class="indexknowl"> <a href="sec-graficas.html#subsec-espacio-2" class="xref" data-knowl="./knowl/index/subsec-espacio-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="indexitem">residuo de Taylor<span class="indexknowl"> <a href="sec-taylor.html#teo-taylor" class="xref" data-knowl="./knowl/index/teo-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 3.1.6: Teorema de Taylor de segundo orden">Teorema 3.1.6</a></span>
+</div>
+<div class="indexitem">restricción<span class="indexknowl"> <a href="sec-multiplicadores.html#subsec-una-restriccion-2" class="xref" data-knowl="./knowl/index/subsec-una-restriccion-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 4.1</a></span>
+</div>
+<div class="indexitem">rotacional<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#def-rotacional" class="xref" data-knowl="./knowl/index/def-rotacional.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.3.6: Rotacional">Definición 5.3.6</a></span>
+</div>
+<div class="subindexitem">escalar<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#subsec-rotacional-6" class="xref" data-knowl="./knowl/index/subsec-rotacional-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.3</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-s">
+<div class="indexitem">segmento<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-rectas-6" class="xref" data-knowl="./knowl/index/subsec-rectas-6.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="indexitem">sólido</div>
+<div class="subindexitem">z-simple<span class="indexknowl"> <a href="sec-triples.html#def-solido-simple" class="xref" data-knowl="./knowl/index/def-solido-simple.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 7.1.3: Sólido z-simple">Definición 7.1.3</a></span>
+</div>
+<div class="indexitem">suma de Riemann<span class="indexknowl"> <a href="ap-integrales-una.html#subsec-ap-integral-2" class="xref" title="Párrafo">Sección B.2</a></span>
+</div>
+<div class="subindexitem">doble<span class="indexknowl"> <a href="sec-dobles-rectangulo.html#subsec-riemann-doble-2" class="xref" data-knowl="./knowl/index/subsec-riemann-doble-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 6.1</a></span>
+</div>
+<div class="indexitem">sumidero<span class="indexknowl"> <a href="sec-gauss.html#subsec-significado-divergencia-3" class="xref" data-knowl="./knowl/index/subsec-significado-divergencia-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.4</a></span>
+</div>
+<div class="indexitem">superficie<span class="indexknowl"> <a href="sec-superficies.html#def-superficie" class="xref" data-knowl="./knowl/index/def-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.1.1: Superficie parametrizada">Definición 9.1.1</a></span>
+</div>
+<div class="subindexitem">cerrada<span class="indexknowl"> <a href="sec-stokes.html#subsec-frontera-superficie-2" class="xref" data-knowl="./knowl/index/subsec-frontera-superficie-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 10.2</a></span>
+</div>
+<div class="subindexitem">cuadrática<span class="indexknowl"> <a href="sec-graficas.html#subsec-cuadricas-2" class="xref" data-knowl="./knowl/index/subsec-cuadricas-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="subindexitem">de nivel<span class="indexknowl"> <a href="sec-graficas.html#def-nivel" class="xref" data-knowl="./knowl/index/def-nivel.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 1.1.6: Conjunto de nivel">Definición 1.1.6</a></span>
+</div>
+<div class="subindexitem">de revolución<span class="indexknowl"> <a href="sec-graficas.html#ejm-paraboloide-trazas" class="xref" data-knowl="./knowl/index/ejm-paraboloide-trazas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 1.1.4: Un paraboloide a partir de sus trazas">Ejemplo 1.1.4</a></span>
+</div>
+<div class="subindexitem">orientable<span class="indexknowl"> <a href="sec-flujo.html#def-orientacion-superficie" class="xref" data-knowl="./knowl/index/def-orientacion-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.3.1: Superficie orientada">Definición 9.3.1</a></span>
+</div>
+<div class="subindexitem">orientada<span class="indexknowl"> <a href="sec-flujo.html#def-orientacion-superficie" class="xref" data-knowl="./knowl/index/def-orientacion-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.3.1: Superficie orientada">Definición 9.3.1</a></span>
+</div>
+<div class="subindexitem">parametrizada<span class="indexknowl"> <a href="sec-superficies.html#def-superficie" class="xref" data-knowl="./knowl/index/def-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.1.1: Superficie parametrizada">Definición 9.1.1</a></span>
+</div>
+<div class="subindexitem">regular<span class="indexknowl"> <a href="sec-superficies.html#def-superficie-regular" class="xref" data-knowl="./knowl/index/def-superficie-regular.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.1.5: Superficie regular y plano tangente">Definición 9.1.5</a></span>
+</div>
+<div class="subindexitem">suave<span class="indexknowl"> <span class="see">(<em>véase</em> superficie regular)</span></span>
+</div>
+<div class="indexitem">sustitución<span class="indexknowl"> <a href="ap-integrales-una.html#subsec-ap-tecnicas-2" class="xref" title="Párrafo">Sección B.2</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-t">
+<div class="indexitem">teorema</div>
+<div class="subindexitem">de cambio de variables<span class="indexknowl"> <a href="sec-cambio-variables.html#teo-cambio-variables" class="xref" data-knowl="./knowl/index/teo-cambio-variables.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 7.4.2: Cambio de variables en integrales dobles">Teorema 7.4.2</a></span>
+</div>
+<div class="subindexitem">de compresión<span class="indexknowl"> <a href="sec-limites.html#teo-compresion" class="xref" data-knowl="./knowl/index/teo-compresion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 1.2.6: Teorema de compresión">Teorema 1.2.6</a></span>
+</div>
+<div class="subindexitem">de Fubini<span class="indexknowl"> <a href="sec-dobles-rectangulo.html#teo-fubini" class="xref" data-knowl="./knowl/index/teo-fubini.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 6.1.5: Teorema de Fubini">Teorema 6.1.5</a></span>
+</div>
+<div class="subindexitem">de Gauss<span class="indexknowl"> <a href="sec-gauss.html#teo-gauss" class="xref" data-knowl="./knowl/index/teo-gauss.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 10.4.1: Teorema de Gauss o de la divergencia">Teorema 10.4.1</a></span>
+</div>
+<div class="subindexitem">de Green<span class="indexknowl"> <a href="sec-green.html#teo-green" class="xref" data-knowl="./knowl/index/teo-green.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 10.1.2: Teorema de Green">Teorema 10.1.2</a></span>
+</div>
+<div class="subindexitem">de la divergencia<span class="indexknowl"> <span class="see">(<em>véase</em> teorema de Gauss)</span></span>
+</div>
+<div class="subindexitem">de la divergencia en el plano<span class="indexknowl"> <a href="sec-green.html#prop-green-divergencia" class="xref" data-knowl="./knowl/index/prop-green-divergencia.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Proposición 10.1.10: Teorema de la divergencia en el plano">Proposición 10.1.10</a></span>
+</div>
+<div class="subindexitem">de la función implícita<span class="indexknowl"> <a href="sec-implicita.html#teo-implicita" class="xref" data-knowl="./knowl/index/teo-implicita.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 4.2.1: Teorema de la función implícita">Teorema 4.2.1</a></span>
+</div>
+<div class="subindexitem">de la función inversa<span class="indexknowl"> <a href="sec-implicita.html#teo-inversa" class="xref" data-knowl="./knowl/index/teo-inversa.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 4.2.8: Teorema de la función inversa">Teorema 4.2.8</a></span>
+</div>
+<div class="subindexitem">de los ejes paralelos<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#ej-ejes-paralelos" class="xref" data-knowl="./knowl/index/ej-ejes-paralelos.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 35">Sección 7.5</a></span>
+</div>
+<div class="subindexitem">de Newton para una bola<span class="indexknowl"> <a href="sec-aplicaciones-integrales.html#teo-newton-bola" class="xref" data-knowl="./knowl/index/teo-newton-bola.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 7.5.7: Teorema de Newton para una bola">Teorema 7.5.7</a></span>
+</div>
+<div class="subindexitem">de Stokes<span class="indexknowl"> <a href="sec-stokes.html#teo-stokes" class="xref" data-knowl="./knowl/index/teo-stokes.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 10.2.2: Teorema de Stokes">Teorema 10.2.2</a></span>
+</div>
+<div class="subindexitem">de Taylor<span class="indexknowl"> <a href="sec-taylor.html#teo-taylor" class="xref" data-knowl="./knowl/index/teo-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 3.1.6: Teorema de Taylor de segundo orden">Teorema 3.1.6</a></span>
+</div>
+<div class="subsubindexitem">en una variable<span class="indexknowl"> <a href="ap-derivadas-una.html#teo-ap-taylor" class="xref" data-knowl="./knowl/index/teo-ap-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.5: Taylor de segundo orden en una variable">Teorema B.1.5</a></span>
+</div>
+<div class="subindexitem">del emparedado<span class="indexknowl"> <span class="see">(<em>véase</em> teorema de compresión)</span></span>
+</div>
+<div class="subindexitem">del valor extremo<span class="indexknowl"> <a href="sec-extremos.html#teo-valor-extremo" class="xref" data-knowl="./knowl/index/teo-valor-extremo.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 3.2.13: Teorema del valor extremo">Teorema 3.2.13</a></span>
+</div>
+<div class="subsubindexitem">en una variable<span class="indexknowl"> <a href="ap-derivadas-una.html#teo-ap-extremo-una" class="xref" data-knowl="./knowl/index/teo-ap-extremo-una.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.2: Teorema del valor extremo en una variable">Teorema B.1.2</a></span>
+</div>
+<div class="subindexitem">del valor intermedio<span class="indexknowl"> <a href="ap-derivadas-una.html#teo-ap-tvi" class="xref" data-knowl="./knowl/index/teo-ap-tvi.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.1: Teorema del valor intermedio">Teorema B.1.1</a></span>
+</div>
+<div class="subindexitem">del valor medio<span class="indexknowl"> <a href="ap-derivadas-una.html#teo-ap-tvm" class="xref" data-knowl="./knowl/index/teo-ap-tvm.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.3: Teorema del valor medio">Teorema B.1.3</a></span>
+</div>
+<div class="subsubindexitem">para integrales<span class="indexknowl"> <a href="ap-integrales-una.html#teo-ap-medio-integral" class="xref" data-knowl="./knowl/index/teo-ap-medio-integral.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.2.2: Teorema del valor medio para integrales">Teorema B.2.2</a></span>
+</div>
+<div class="subsubindexitem">para integrales dobles<span class="indexknowl"> <a href="sec-dobles-regiones.html#teo-valor-medio-doble" class="xref" data-knowl="./knowl/index/teo-valor-medio-doble.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 6.2.9: Teorema del valor medio para integrales dobles">Teorema 6.2.9</a></span>
+</div>
+<div class="subindexitem">fundamental de las integrales de línea<span class="indexknowl"> <a href="sec-integral-linea.html#teo-fundamental-linea" class="xref" data-knowl="./knowl/index/teo-fundamental-linea.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema 8.2.8: Teorema fundamental de las integrales de línea">Teorema 8.2.8</a></span>
+</div>
+<div class="subindexitem">fundamental del cálculo<span class="indexknowl"> <a href="ap-integrales-una.html#teo-ap-fundamental" class="xref" data-knowl="./knowl/index/teo-ap-fundamental.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.2.1: Teorema fundamental del cálculo">Teorema B.2.1</a></span>
+</div>
+<div class="indexitem">teorema espectral<span class="indexknowl"> <a href="ap-cuadraticas.html#subsec-ap-propios-4" class="xref" data-knowl="./knowl/index/subsec-ap-propios-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.8</a></span>
+</div>
+<div class="indexitem">toro<span class="indexknowl"> <a href="sec-superficies.html#ejm-revolucion" class="xref" data-knowl="./knowl/index/ejm-revolucion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 9.1.3: Superficies de revolución">Ejemplo 9.1.3</a></span>
+</div>
+<div class="indexitem">torque<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-momento-2" class="xref" data-knowl="./knowl/index/subsec-momento-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="indexitem">trabajo<span class="indexknowl"> <a href="sec-integral-linea.html#def-integral-linea" class="xref" data-knowl="./knowl/index/def-integral-linea.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 8.2.2: Integral de línea">Definición 8.2.2</a> <a href="ap-producto-punto.html#subsec-ap-proyeccion-5" class="xref" data-knowl="./knowl/index/subsec-ap-proyeccion-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.3</a></span>
+</div>
+<div class="indexitem">transformación lineal<span class="indexknowl"> <a href="ap-lineales.html#def-ap-lineal" class="xref" data-knowl="./knowl/index/def-ap-lineal.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición A.7.1: Transformación lineal">Definición A.7.1</a></span>
+</div>
+<div class="indexitem">trayectoria<span class="indexknowl"> <a href="sec-trayectorias.html#def-trayectoria" class="xref" data-knowl="./knowl/index/def-trayectoria.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.1: Trayectoria">Definición 5.1.1</a></span>
+</div>
+<div class="subindexitem">de clase <span class="process-math">\(C^1\)</span> por tramos<span class="indexknowl"> <a href="sec-trayectorias.html#subsec-longitud-4" class="xref" data-knowl="./knowl/index/subsec-longitud-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 5.1</a></span>
+</div>
+<div class="subindexitem">opuesta<span class="indexknowl"> <a href="sec-integral-linea.html#def-opuesta" class="xref" data-knowl="./knowl/index/def-opuesta.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 8.2.5: Trayectoria opuesta y reparametrización">Definición 8.2.5</a></span>
+</div>
+<div class="subindexitem">regular<span class="indexknowl"> <a href="sec-trayectorias.html#hip-suave" class="xref" data-knowl="./knowl/index/hip-suave.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Advertencia 5.1.12: Una derivada que se anula">Advertencia 5.1.12</a></span>
+</div>
+<div class="indexitem">traza<span class="indexknowl"> <a href="sec-graficas.html#subsec-graficas-5" class="xref" data-knowl="./knowl/index/subsec-graficas-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="indexitem">triple producto escalar<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-mixto-2" class="xref" data-knowl="./knowl/index/subsec-mixto-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+</div>
+<div class="indexletter" id="indexletter-v">
+<div class="indexitem">valor promedio<span class="indexknowl"> <a href="sec-dobles-rectangulo.html#subsec-fubini-11" class="xref" data-knowl="./knowl/index/subsec-fubini-11.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 6.1</a></span>
+</div>
+<div class="subindexitem">sobre una curva<span class="indexknowl"> <a href="sec-integral-trayectoria.html#subsec-aplicaciones-trayectoria-2" class="xref" data-knowl="./knowl/index/subsec-aplicaciones-trayectoria-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.1</a></span>
+</div>
+<div class="subindexitem">sobre una superficie<span class="indexknowl"> <a href="sec-superficie-escalar.html#subsec-def-superficie-escalar-3" class="xref" data-knowl="./knowl/index/subsec-def-superficie-escalar-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 9.2</a></span>
+</div>
+<div class="indexitem">valor propio<span class="indexknowl"> <a href="ap-cuadraticas.html#subsec-ap-propios-2" class="xref" title="Párrafo">Sección A.8</a></span>
+</div>
+<div class="indexitem">vector<span class="indexknowl"> <a href="ap-vectores.html#ap-vectores-2-2" class="xref" data-knowl="./knowl/index/ap-vectores-2-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.2</a></span>
+</div>
+<div class="subindexitem">de posición<span class="indexknowl"> <a href="sec-graficas.html#subsec-espacio-4" class="xref" data-knowl="./knowl/index/subsec-espacio-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="subindexitem">director<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-rectas-3" class="xref" data-knowl="./knowl/index/subsec-rectas-3.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">normal<span class="indexknowl"> <a href="sec-producto-cruz.html#subsec-planos-2" class="xref" data-knowl="./knowl/index/subsec-planos-2.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.6</a></span>
+</div>
+<div class="subindexitem">normal unitario<span class="indexknowl"> <a href="sec-flujo.html#def-orientacion-superficie" class="xref" data-knowl="./knowl/index/def-orientacion-superficie.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 9.3.1: Superficie orientada">Definición 9.3.1</a></span>
+</div>
+<div class="subindexitem">notación<span class="indexknowl"> <a href="sec-graficas.html#subsec-espacio-4" class="xref" data-knowl="./knowl/index/subsec-espacio-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 1.1</a></span>
+</div>
+<div class="subindexitem">propio<span class="indexknowl"> <a href="ap-cuadraticas.html#subsec-ap-propios-2" class="xref" title="Párrafo">Sección A.8</a></span>
+</div>
+<div class="subindexitem">tangente unitario<span class="indexknowl"> <a href="sec-integral-linea.html#subsec-trabajo-5" class="xref" data-knowl="./knowl/index/subsec-trabajo-5.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 8.2</a></span>
+</div>
+<div class="subindexitem">unitario<span class="indexknowl"> <a href="ap-vectores.html#subsec-ap-norma-7" class="xref" data-knowl="./knowl/index/subsec-ap-norma-7.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección A.2</a></span>
+</div>
+<div class="indexitem">velocidad<span class="indexknowl"> <a href="sec-trayectorias.html#def-velocidad" class="xref" data-knowl="./knowl/index/def-velocidad.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Definición 5.1.3: Velocidad, rapidez y aceleración">Definición 5.1.3</a></span>
+</div>
+<div class="indexitem">volumen</div>
+<div class="subindexitem">con una integral triple<span class="indexknowl"> <a href="sec-triples.html#subsec-solidos-simples-4" class="xref" data-knowl="./knowl/index/subsec-solidos-simples-4.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Párrafo">Sección 7.1</a></span>
+</div>
+<div class="subindexitem">de un paralelepípedo<span class="indexknowl"> <a href="sec-producto-cruz.html#teo-mixto" class="xref" data-knowl="./knowl/index/teo-mixto.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema A.6.7: Triple producto escalar y volumen">Teorema A.6.7</a></span>
+</div>
+<div class="indexitem">vórtice<span class="indexknowl"> <a href="sec-divergencia-rotacional.html#ejm-cizalla" class="xref" data-knowl="./knowl/index/ejm-cizalla.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 5.3.8: Girar sin dar vueltas">Ejemplo 5.3.8</a></span>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Índice alfabético: Índice alfabético"><a tabindex="-1" href="#indice" title="Copiar encabezado y enlace permanente para Índice alfabético: Índice alfabético" aria-label="Copiar encabezado y enlace permanente para Índice alfabético: Índice alfabético">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ap-integrales-una.html" title="Anterior"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Ant.</span></a><a class="top-button button" href="#" title="Inicio"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Inicio</span></a><span class="next-button button disabled"><span class="name">Sig.</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABgFBMVEUZlkYjHiBJpFaJu4h1s3cmIySYwpZnrGstmUvW5dOqy6ZGRkZaqWIAAAAhHB2307McFxk4oFA4NzfJ3MVRV1GIiYl2eHbl7eKhxp3B2L1HmVTh6t2qq6oVoUtpaGlOZ1G0tbSSl5M7RTowiUtNdlN+t4BwlnEUmkaNqYwAfwEIp09riGwVl0gUmkcUmkctnErr8ec5dEc8V0FOh1fExcMAf383VTo5ZkZdsWVAPj9BPkBdg2FammFVqlUUmkciIB9/f38Afz8A/wA+P0A+SEFIpllJpVpPqWYDhSUOm0YVqj8A/38A//8pnEYomkc6oVA6oE9gXV9ps3V//3////8QCw0AXAAAagAAfBAAixcAghQLiy4NjC4AjUYVlD8RkCwckjgqYDk/fz8qlTwillE8n1A2pFJAQT9fX2BAn1NCo1ZEq2Z/gYBnrW9rtHZ3wIaAf4CAin+BnX+eoKCAtn+/4b3//wDj8d8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACl+HKkAAAAgHRSTlP+//7+/v/+/v7+///+AP/+//7//v////7////+//7///////////9o/wMH/yyzzWn+/////wL/////////A0v/AgQB//+0y60pEgwCATFLssT/zQIB/wsMLwszFkwSDEps/wRtFr1j///cZMn/3Ln0////////Af8AAAAAAAAAADN3ZZgAAAl5SURBVHjatZqJd9q4FodtjMAgbIyQHSDYxkCAhJC1aSZtX+fNTJeZebMvb9/3fV/+/XclL5JsmfacSe85aU5S5/fdTVeSD4aT27cc57s//OPLL5qWZEdHR02ttSXrFdZovHj+249/wMUyM7LvN45z/Ku/tv7Tubg4YHbYyWzIbTwe97l1cxuNWqkVvuTsxvPzn3BBGQDE8y/6/wP1Q7COZKp+jmiV1C05uOZbL86LIIxM//3nfaZ+kJkKyePISYX7UjKV5DV7n546JwLwX+dnzc6BsHIUhT4A+nJ6BOGoVJ1m4xPn3RzwS2dtHQjvq/oFYdzX578K6LUb5847KeBL58cWFFUJQKs/zmusAZT7i7XUJyANgG877zdBcJ//KUC0UDVDVrl/edOegjgDvOgcdg6Ful5+LOm/JqD32TEAbpzzLkge5tapWuq+BiD0/62NAMpwY3z1o790Cv1OR68/VtdY63VKAPqNP/z6K8P5eb8keHjB/5UAr1jDuiZKARCC8b2XJf2LYRJR6s8K/bGqrwXURND4zU+N7/+tM1QACfE8jyCPTmX9/QHUAhofG+d9FRB4LkL+NAmQGQ3z9CgBiAq0rE17tdHoC8C58bJf0kfI+/1sOp1Nyde40NcF0LK2GIHhbW0JGo1PjT8NZcDGNJHp4SnYDHse7tcGYLU2GBGMCTiEV0c1ATQ+M3rDsdB/QDxkmibkfzYLkIu8oLbCrRWTxzhI/hWYaFsHGBhNEcGQJcg0OcGnkCtAbPpdvb5FmD6hLJuBZ271+gwwFhEMcQZA0EiIhe9FAOjqEkQR0/cCDjBdtNoDyId9Z5bpAwGcBwHkEUvxP99oWgnXh2aeQTvceVCHekC/ACQFABAu4YStdom1Yo/9L3geBQF24WlIUrvSQxzQ1wNMkxGI9zutPq8AqJouJNPjScXKIH0dACcgb8MyPxopS6y18ggmbppMhDiAtDUZKgE2KsCERnxk0n4rU5YAAQCgTNKjAiDrq4BhF5dCAAJCSXFIEYAYQYUVXwpArwrI22jc+UcpBMgSJFdMt2LKYQAoz0I/6QIAQBsAwmiJ4EKDeEFXGp/pkIMJRFylI8zHdYCuDIAkmWnVhG+muR2p07n1T0RUAA+ALwRVnwMkQn/cjWEVuwoDujFQpz8rAVa88DD4vl0uV3qAZN3+hpKUIQjIiy15A7aICoBFuQxgLn2OyfVbir4GAD9aq5gqDDaRk4LQbAVuvgpELyDqJwE2l68A8PUKvxhtthS5ouLIQ7GV52mLhD6bFqybYej5lJikreqXAWycpQMB/t0ESCIALVgx+fZS6DN5aKgomU0D/B6Ese1VAL2RAJRX1EbqWsQQmFJKvEd8CqUrERE4gMwSSnhbPS4lqAToVhYsDE2llmyyMZ9dPs/ZsAqmD8B58h6bixp9Bmh1a/Q5gW9sIgo+2lyXfyESJQ9mPsV868z0dYBROvH7o7I863gLe65bmh8QCshjf8adx9ygXI+bVX0OaKX63ao8I2yIOnUQ00d30ZQ5TzJ5VpRls7cX0NWoc8IqYluWcD6t64NpxDPP7Q55ZqzVlwHZKFNmAreAEZCY4OD81MeF82xrduv0GcBKAVXh3DZxEGRZgpkQzIazCAt10Hdz/X2Aen3LWtEg4J0P+aEHF8NU/lEWA/zSpb0afQGw9lkcBZ97KD1p+NA53G9FH6S0+gVgXwBNa4XTJCG21Wdpz7/n+kCoA1j7AuCn2qM48mmaokwWZemHonuZ/qChBzQYoCaA/FWLRSEENvn44AT5YnVBUPMnqRJYHWA0qneeW2yiIFsMsAw8VKwu+GHeK/TtQR2gtU+92aQYu1EQpY3Ej2N590NRhP82mB7Qspr73kFhGiGTZgDI0l3W/fwwNCn0OaASBACaVqu5x9owGEBaApBsuKn6XN42jIEGYO3Vj3zWinmK+IGSsPSwil+X/DfA7Cpgv34CznokkOcRWNq0k6p+icAA9epNWGFMn98CiHQ7ye9Bc0U/AyiEfQDQJ/6G6UMFAmpWDRaxRl8h7AFw/YQXk+mjyr6WE+yBKq8QagFtpp9wfU/VR6VDdcO2KwBB0AP4Wz3Q97k+Tm9h0gFJPlW6lGfIKJktAG2tsfxwfZf4Un3ZEY8oxwDkzieDin5BqANAfwZc33RhHcsHPHI9WWJTIaDYDsMaQg0gX1/5lVm6VPHWXypMhOa3i0GoJdRFMKd+riHSzxIUp5FP5nkQbJH4sMnNf7Eox2FzwEAXAMU+8pCmK7PhMxk0aEaAVe77fvLnCDa5+e3SNiTIoAbQXD4KdPog9jAbPvZgEBcxUJ8h/Igd+Nz5pSETGKBXtieZPhJXwXSQvm0uxfAUBA/7qUE7wLNzqacGAKjot9kRHbHiisMWctPx/2QgZsNgWWQpDcJP/o7ZCzOFUAU0nhCXH9G9Yj6L/SuVz2aPILgedB03ynoiDpU0la1HPZddA6Iof3uUHc+hxg1b6EM9CwIg7lJEZIJni72AxiSmNEbRrHixkL6bA9eu8smWDYcwNt8u7okI1iYvBHKvBnsBzK7xLCoaCcLmJywzLuTzNM9daUi5mEUBNwqykAGTyaQKuPKnyrWAFVkCiMUk70MmIIIELkXeZSgtt8mkipjMpwkp7wAFQMpweJsnKUsUYZPdjY0yoMRY0qkaQQpYViezrfrBEmXWAARj0niIpzNaAaDr6mBWQ0g3bNgkbD0gYwwYYOqXJ4WLNHPfWCC3OlJiGWBXjQOmpfdfyH1m6OxZ9RZqXkqAgQYweEgA4KsbPfgVavTDZTmVUGmpTbUAe4mS6VRaCenEWWgjWJQPHMi8lf9fC7Dn7KV0gpSt8SrUAux5KZXKtDPO9IAF3FZnMgDitg29XcqbR2manhk7PQAIhGLlvdpljb5hXxWHADbj53Imd8a6BgAErxh2iF3l6wJgBMRfwiD27VZZ6GvjNDSq4uLP+G4GX+iyXh8evZzDHGKPPSw1wqnx4S6s/bMFJdwvQuPFPn2OiOmzymPh7kPDWYd7/sxeXF8vFob9Cvn02eoJMlw7xkcnZ6Hxhiw8O/nIuNkbwjcErJ0bwzk+flMhhGfHxw4AnFPjjRBC49RhAOc7ztM3E8FTkOYfGnjHWd9/DKGxzj804DjvQgzhfes/FR97cJwT53QX3iMiDHfKBzcY4Xh9dl+IMDxbH2f6xYdnjh3ng/XuPhIVGrv1B1xQAbAgnJPT9e7sm8mf7danJ07uPtj/AWFeRaMe9pxOAAAAAElFTkSuQmCC"></a>
+</div>
+<script src="external/libro.js"></script>
+</body>
+</html>

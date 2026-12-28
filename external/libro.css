@@ -1,0 +1,54 @@
+/* Paleta «Atardecer en Monserrate», la del libro de Matemáticas para Ciencia de Datos. */
+/* Columna de lectura algo más ancha que la del tema, para que quepan las fórmulas. */
+.ptx-main > .ptx-content { padding-left: 60px; padding-right: 60px; }
+@media (max-width: 1240px) { .ptx-main > .ptx-content { max-width: 760px; padding-left: 20px; padding-right: 20px; } }
+.ptx-content img { max-width: 100%; height: auto; }
+/* Igual que en el papel: definiciones y teoremas en caja y letra redonda; ejemplos sin caja; notas sobre crema. */
+.ptx-content .theorem-like .para, .ptx-content .definition-like .para { font-style: normal; }
+.ptx-content .terminology { font-style: normal; font-weight: 700; }
+.ptx-content .example-like { border: 0; background: none; }
+.ptx-content .example-like:not(#x) > .heading { background: none; color: #95601E; padding-left: 0; margin-left: 0; margin-bottom: 0.5em; }
+.ptx-content .example-like:not(#x) > .heading * { color: inherit; }
+.ptx-content .remark-like { background: #FAF0DA; border: 0; border-left: 3px solid #95601E; }
+.ptx-content .remark-like:not(#x) > .heading { background: none; color: #185D6B; }
+.ptx-content .remark-like:not(#x) > .heading * { color: inherit; }
+.ptx-content .subexercises > .heading { font-size: 1rem; color: #185D6B; }
+/* Portada: las partes del libro, alineadas con sus capítulos. */
+.ptx-content #portada > h2.heading { font-size: 1.25rem; text-align: left; margin: 1.8em 0 0.5em; }
+.ptx-content #portada .date { margin-bottom: 2.5em; }
+.ptx-content #portada .entrada { display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 2.2rem; align-items: center; margin: 1rem 0 2.5rem; }
+.ptx-content #portada .entrada .date { margin: 0; text-align: left; font-size: .9rem; }
+.ptx-content #portada .entrada .heading { display: block; margin: 0 0 1.2rem; font-size: 2rem; line-height: 1.15; }
+.ptx-content #portada .entrada .heading .title { display: block; }
+.ptx-content #portada .entrada .heading .subtitle { display: block; margin-top: .4rem; font-size: 1.1rem; font-weight: 400; }
+.ptx-content #portada .entrada .author { margin: 0 0 1.2rem; text-align: left; }
+.ptx-content #portada .cubierta { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 2px 6px rgb(0 0 0 / .2), 0 14px 34px rgb(0 0 0 / .22); }
+@media (max-width: 640px) { .ptx-content #portada .entrada { grid-template-columns: 1fr; gap: 1.6rem; } .ptx-content #portada .cubierta { max-width: 19rem; margin: 0 auto; } }
+/* Modo oscuro: las figuras y el recurso interactivo van sobre un panel crema. */
+:root.dark-mode .ptx-content .image-box img { background: #F6F1E7; border-radius: 6px; padding: 8px; box-sizing: border-box; }
+:root.dark-mode iframe[id^="int-"] { padding: 10px; box-sizing: border-box; background: #F6F1E7; border-radius: 6px; }
+:root.dark-mode .ptx-content .example-like:not(#x) > .heading { color: #E0B67A; }
+:root.dark-mode .ptx-content .remark-like { background: #2A2720; border-left-color: #E0B67A; }
+:root.dark-mode .ptx-content .remark-like:not(#x) > .heading, :root.dark-mode .ptx-content .subexercises > .heading { color: #A8D4DA; }
+/* El recurso interactivo tiene altura propia (dibujo, deslizadores y lecturas), no una proporción fija. */
+iframe[id^="int-"] { aspect-ratio: auto !important; height: 660px; border: 0; }
+.interactive-iframe-container__opener { display: none; }
+/* Celular: las fórmulas largas se desplazan dentro de su caja, no la página; figuras a todo el ancho; botones altos. */
+@media (max-width: 600px) {
+  .ptx-content .displaymath mjx-container { font-size: 92% !important; }
+  .ptx-content .displaymath { overflow-x: auto; overflow-y: hidden; padding-bottom: 2px; }
+  .ptx-content .image-box { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+  .ptx-content details > summary { padding: 12px 16px 12px 0; }
+  .ptx-content .exercisegroup-exercises { display: block !important; }
+}
+
+/* La dedicatoria va centrada, sin título ni adornos */
+.ptx-content #dedicatoria { min-height: 50vh; display: grid; place-content: center; text-align: center; font-size: 1.25rem; font-style: italic; line-height: 1.8; }
+.ptx-content #dedicatoria > .heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Demostraciones para una segunda lectura: plegadas, con el rótulo a la vista */
+.ptx-content details.proof { margin: 1rem 0 1.5rem; padding-left: 14px; border-left: 2px solid #c9d6d6; }
+.ptx-content details.proof > summary { cursor: pointer; padding: 10px 0; font-weight: 600; font-style: italic; color: #11606B; }
+.ptx-content details.proof[open] > summary { margin-bottom: .3rem; }
+:root.dark-mode .ptx-content details.proof { border-left-color: #4a5a5c; }
+:root.dark-mode .ptx-content details.proof > summary { color: #A8D4DA; }

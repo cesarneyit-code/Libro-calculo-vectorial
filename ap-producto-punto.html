@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="es-ES" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: denver                         *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Producto punto, normas y desigualdades</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="estaticos/pretext/fonts/material-symbols-outlined.css">
+<link href="estaticos/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+</style>
+<link rel="stylesheet" type="text/css" href="external/libro.css">
+<script type="module">import { startMathJax } from './estaticos/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "es-ES",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Cálculo vectorial">
+<meta property="og:title" content="Cálculo vectorial">
+<meta property="book:title" content="Cálculo vectorial">
+<meta name="twitter:description" content="Notas para MATE-1207">
+<meta property="og:description" content="Notas para MATE-1207">
+<meta name="twitter:card" content="summary">
+<script src="estaticos/pretext/js/jquery.min.js"></script><script src="estaticos/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="estaticos/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = 'dev';
+</script>
+<!--*** Runestone Services ***-->
+
+
+<script src="estaticos/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="estaticos/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluar (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Salta al contenido principal</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="index.html"><span class="title">Cálculo vectorial</span> <span class="subtitle">Notas para MATE-1207</span></a></div>
+<p class="byline">César Galindo</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contenido"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contenido</span></button><a class="index-button button" href="indice.html" title="Índice alfabético"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe88e;</span><span class="name">Índice alfabético</span></a><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Buscar en el libro"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Buscar en el libro</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Cerrar" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Resultados de la búsqueda: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>Sin resultados.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Ajustes de lectura"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Ajustes de lectura</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Ajustes de lectura</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Cerrar"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Interlineado</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Tamaño de letra</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Tema</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>Del sistema</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Claro</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Oscuro</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Tecnologías de apoyo</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Mostrar enlaces permanentes</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Restablecer</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="ap-vectores.html" title="Anterior"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Ant.</span></a><a class="up-button button" href="ap-algebra.html" title="Arriba"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Subir</span></a><a class="next-button button" href="ap-matrices.html" title="Siguiente"><span class="name">Sig.</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\vu}{\mathbf{u}}
+\newcommand{\vv}{\mathbf{v}}
+\newcommand{\vw}{\mathbf{w}}
+\newcommand{\vi}{\mathbf{i}}
+\newcommand{\vj}{\mathbf{j}}
+\newcommand{\vk}{\mathbf{k}}
+\newcommand{\vn}{\mathbf{n}}
+\newcommand{\vm}{\mathbf{m}}
+\newcommand{\vr}{\mathbf{r}}
+\newcommand{\va}{\mathbf{a}}
+\newcommand{\vb}{\mathbf{b}}
+\newcommand{\vc}{\mathbf{c}}
+\newcommand{\vd}{\mathbf{d}}
+\newcommand{\vx}{\mathbf{x}}
+\newcommand{\vy}{\mathbf{y}}
+\newcommand{\vz}{\mathbf{z}}
+\newcommand{\ve}{\mathbf{e}}
+\newcommand{\vh}{\mathbf{h}}
+\newcommand{\vF}{\mathbf{F}}
+\newcommand{\vG}{\mathbf{G}}
+\newcommand{\vH}{\mathbf{H}}
+\newcommand{\vT}{\mathbf{T}}
+\newcommand{\vS}{\mathbf{S}}
+\newcommand{\vs}{\mathbf{s}}
+\newcommand{\vf}{\mathbf{f}}
+\newcommand{\vg}{\mathbf{g}}
+\newcommand{\vB}{\mathbf{B}}
+\newcommand{\vE}{\mathbf{E}}
+\newcommand{\vJ}{\mathbf{J}}
+\newcommand{\vp}{\mathbf{p}}
+\newcommand{\vq}{\mathbf{q}}
+\newcommand{\vtau}{\boldsymbol{\tau}}
+\newcommand{\vomega}{\boldsymbol{\omega}}
+\newcommand{\vPhi}{\boldsymbol{\Phi}}
+\newcommand{\vzero}{\mathbf{0}}
+\newcommand{\T}{^{\mathsf{T}}}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\pdm}[3]{\frac{\partial^2 #1}{\partial #2\,\partial #3}}
+\def\sen{\operatorname{sen}}
+\def\arcsen{\operatorname{arcsen}}
+\def\senh{\operatorname{senh}}
+\newcommand{\dive}{\operatorname{div}}
+\newcommand{\rot}{\operatorname{rot}}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contenido" class="ptx-toc depth3 parts focused" data-preexpanded-levels="0" data-max-levels="3"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="index.html" class="internal"><span class="title">Portada y contenido</span></a></div>
+<ul id="ptx-toc-group-portada" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="licencia.html" class="internal"><span class="title">Derechos y licencia</span></a></div></li>
+<li class="toc-item toc-dedication"><div class="toc-title-box"><a href="dedicatoria.html" class="internal"><span class="title">Dedicatoria</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="prefacio.html" class="internal"><span class="title">Prefacio</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="uso.html" class="internal"><span class="title">Cómo usar este libro</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="introduccion.html" class="internal"><span class="title">De qué trata el cálculo vectorial</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="parte-1.html" class="internal"><span class="codenumber">I</span> <span class="title">Derivadas</span></a></div>
+<ul id="ptx-toc-group-parte-1" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-funciones.html" class="internal"><span class="codenumber">1</span> <span class="title">Funciones de varias variables</span></a></div>
+<ul id="ptx-toc-group-cap-funciones" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-graficas.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Gráficas y conjuntos de nivel</span></a></div>
+<ul id="ptx-toc-group-sec-graficas" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-espacio" class="internal"><span class="title">El plano, el espacio y sus puntos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-funciones" class="internal"><span class="title">Funciones de varias variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-graficas" class="internal"><span class="title">La gráfica</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-niveles" class="internal"><span class="title">Curvas y superficies de nivel</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-tres-variables" class="internal"><span class="title">Funciones de tres variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-cuadricas" class="internal"><span class="title">Superficies cuadráticas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-graficas.html#subsec-resumen-21" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-graficas.html#ejercicios-21" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-limites.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Límites y continuidad</span></a></div>
+<ul id="ptx-toc-group-sec-limites" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-abiertos" class="internal"><span class="title">Discos, bolas y conjuntos abiertos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-limite" class="internal"><span class="title">La definición de límite</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-caminos" class="internal"><span class="title">Cuando el límite no existe</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-polares-limite" class="internal"><span class="title">Límites con coordenadas polares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-continuidad" class="internal"><span class="title">Continuidad</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-limites.html#subsec-resumen-22" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-limites.html#ejercicios-22" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-derivada.html" class="internal"><span class="codenumber">2</span> <span class="title">La derivada</span></a></div>
+<ul id="ptx-toc-group-cap-derivada" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-diferenciabilidad.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Derivadas parciales y diferenciabilidad</span></a></div>
+<ul id="ptx-toc-group-sec-diferenciabilidad" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-parciales" class="internal"><span class="title">Derivadas parciales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-plano-tangente" class="internal"><span class="title">El plano tangente</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-derivada-general" class="internal"><span class="title">La derivada como matriz</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-criterio-c1" class="internal"><span class="title">Cuándo es diferenciable</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#subsec-resumen-31" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-diferenciabilidad.html#ejercicios-31" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-cadena.html" class="internal"><span class="codenumber">2.2</span> <span class="title">La regla de la cadena</span></a></div>
+<ul id="ptx-toc-group-sec-cadena" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-algebra-derivadas" class="internal"><span class="title">Sumas, productos y cocientes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-cadena-trayectoria" class="internal"><span class="title">A lo largo de una curva</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-cadena-general" class="internal"><span class="title">El teorema general</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-cadena-usos" class="internal"><span class="title">Dos usos de la regla</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cadena.html#subsec-resumen-32" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-cadena.html#ejercicios-32" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gradiente.html" class="internal"><span class="codenumber">2.3</span> <span class="title">El gradiente y las derivadas direccionales</span></a></div>
+<ul id="ptx-toc-group-sec-gradiente" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-direccional" class="internal"><span class="title">Derivadas direccionales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-maximo-crecimiento" class="internal"><span class="title">La dirección de máximo crecimiento</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-gradiente-niveles" class="internal"><span class="title">El gradiente y los conjuntos de nivel</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gradiente.html#subsec-resumen-33" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-gradiente.html#ejercicios-33" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-extremos.html" class="internal"><span class="codenumber">3</span> <span class="title">Extremos</span></a></div>
+<ul id="ptx-toc-group-cap-extremos" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-taylor.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Derivadas parciales iteradas y teorema de Taylor</span></a></div>
+<ul id="ptx-toc-group-sec-taylor" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-taylor.html#subsec-iteradas" class="internal"><span class="title">Derivadas de orden superior</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-taylor.html#subsec-expansion-taylor" class="internal"><span class="title">La expansión de segundo orden</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-taylor.html#subsec-resumen-41" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-taylor.html#ejercicios-41" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-extremos.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Máximos, mínimos y puntos de silla</span></a></div>
+<ul id="ptx-toc-group-sec-extremos" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-criticos" class="internal"><span class="title">Extremos locales y puntos críticos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-segunda" class="internal"><span class="title">El criterio de la segunda derivada</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-globales" class="internal"><span class="title">Extremos globales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-extremos.html#subsec-resumen-42" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-extremos.html#ejercicios-42" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-restricciones.html" class="internal"><span class="codenumber">4</span> <span class="title">Restricciones y funciones implícitas</span></a></div>
+<ul id="ptx-toc-group-cap-restricciones" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-multiplicadores.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Extremos restringidos y multiplicadores de Lagrange</span></a></div>
+<ul id="ptx-toc-group-sec-multiplicadores" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-una-restriccion" class="internal"><span class="title">Una restricción</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-interior-frontera" class="internal"><span class="title">Regiones con interior y frontera</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-dos-restricciones" class="internal"><span class="title">Dos restricciones</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-resumen-51" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-multiplicadores.html#ejercicios-51" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-implicita.html" class="internal"><span class="codenumber">4.2</span> <span class="title">El teorema de la función implícita</span></a></div>
+<ul id="ptx-toc-group-sec-implicita" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-dos-variables-implicita" class="internal"><span class="title">Despejar una variable</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-conjuntos-nivel" class="internal"><span class="title">Los conjuntos de nivel son superficies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-inversa" class="internal"><span class="title">Sistemas de ecuaciones y función inversa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-implicita.html#subsec-resumen-52" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-implicita.html#ejercicios-52" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-repaso-1.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Repaso de la Parte I</span></a></div>
+<ul id="ptx-toc-group-sec-repaso-1" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-repaso-1.html#subsec-herramientas-1" class="internal"><span class="title">Lo esencial de la Parte I</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-repaso-1.html#ejercicios-r1" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="parte-2.html" class="internal"><span class="codenumber">II</span> <span class="title">Curvas, campos e integrales múltiples</span></a></div>
+<ul id="ptx-toc-group-parte-2" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-curvas-campos.html" class="internal"><span class="codenumber">5</span> <span class="title">Curvas y campos vectoriales</span></a></div>
+<ul id="ptx-toc-group-cap-curvas-campos" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-trayectorias.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Trayectorias y longitud de arco</span></a></div>
+<ul id="ptx-toc-group-sec-trayectorias" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-trayectorias" class="internal"><span class="title">Trayectorias, velocidad y aceleración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-newton" class="internal"><span class="title">Fuerza y movimiento</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-longitud" class="internal"><span class="title">La longitud de arco</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-trayectorias.html#subsec-resumen-61" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-trayectorias.html#ejercicios-61" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-campos.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Campos vectoriales</span></a></div>
+<ul id="ptx-toc-group-sec-campos" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-campos" class="internal"><span class="title">Definición y ejemplos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-campos-gradiente" class="internal"><span class="title">Campos gradiente</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-lineas-flujo" class="internal"><span class="title">Líneas de flujo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-campos.html#subsec-resumen-62" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-campos.html#ejercicios-62" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-divergencia-rotacional.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Divergencia y rotacional</span></a></div>
+<ul id="ptx-toc-group-sec-divergencia-rotacional" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-divergencia" class="internal"><span class="title">La divergencia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-rotacional" class="internal"><span class="title">El rotacional</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-identidades" class="internal"><span class="title">Dos identidades</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#subsec-resumen-63" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-divergencia-rotacional.html#ejercicios-63" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-dobles.html" class="internal"><span class="codenumber">6</span> <span class="title">Integrales dobles</span></a></div>
+<ul id="ptx-toc-group-cap-dobles" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-dobles-rectangulo.html" class="internal"><span class="codenumber">6.1</span> <span class="title">La integral doble sobre un rectángulo</span></a></div>
+<ul id="ptx-toc-group-sec-dobles-rectangulo" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#subsec-riemann-doble" class="internal"><span class="title">Sumas de Riemann</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#subsec-fubini" class="internal"><span class="title">Integrales iteradas y el teorema de Fubini</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#subsec-resumen-71" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-dobles-rectangulo.html#ejercicios-71" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-dobles-regiones.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Regiones más generales y cambio en el orden de integración</span></a></div>
+<ul id="ptx-toc-group-sec-dobles-regiones" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-regiones-simples" class="internal"><span class="title">Regiones simples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-cambio-orden" class="internal"><span class="title">Cambiar el orden de integración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-valor-medio-dobles" class="internal"><span class="title">Estimaciones y valor medio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-dobles-regiones.html#subsec-resumen-72" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-dobles-regiones.html#ejercicios-72" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-triples.html" class="internal"><span class="codenumber">7</span> <span class="title">Integrales triples y cambio de variables</span></a></div>
+<ul id="ptx-toc-group-cap-triples" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-triples.html" class="internal"><span class="codenumber">7.1</span> <span class="title">La integral triple</span></a></div>
+<ul id="ptx-toc-group-sec-triples" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-triple-caja" class="internal"><span class="title">La integral sobre una caja</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-solidos-simples" class="internal"><span class="title">Sólidos entre dos superficies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-orden-triple" class="internal"><span class="title">El orden de integración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-triples.html#subsec-resumen-81" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-triples.html#ejercicios-81" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-coordenadas-plano.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Coordenadas polares y cambios lineales</span></a></div>
+<ul id="ptx-toc-group-sec-coordenadas-plano" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#subsec-polares" class="internal"><span class="title">Coordenadas polares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#subsec-cambios-lineales" class="internal"><span class="title">Cambios lineales de coordenadas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#subsec-resumen-plano" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-coordenadas-plano.html#ejercicios-plano" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-coordenadas.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Coordenadas cilíndricas y esféricas</span></a></div>
+<ul id="ptx-toc-group-sec-coordenadas" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-cilindricas" class="internal"><span class="title">Coordenadas cilíndricas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-esfericas" class="internal"><span class="title">Coordenadas esféricas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-geografia" class="internal"><span class="title">Latitud, longitud y distancia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-coordenadas.html#subsec-resumen-12" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-coordenadas.html#ejercicios-12" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-cambio-variables.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Cambio de variables</span></a></div>
+<ul id="ptx-toc-group-sec-cambio-variables" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-transformaciones-plano" class="internal"><span class="title">Transformaciones del plano</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-factor-area" class="internal"><span class="title">El factor de escala de las áreas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-polares-integral" class="internal"><span class="title">Integrales en coordenadas polares</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-cambio-triples" class="internal"><span class="title">Cambio de variables en el espacio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-cambio-variables.html#subsec-resumen-82" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-cambio-variables.html#ejercicios-82" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-aplicaciones-integrales.html" class="internal"><span class="codenumber">7.5</span> <span class="title">Aplicaciones de las integrales dobles y triples</span></a></div>
+<ul id="ptx-toc-group-sec-aplicaciones-integrales" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-centro-masa" class="internal"><span class="title">Masa y centro de masa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-momento-inercia" class="internal"><span class="title">Momento de inercia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-gravedad" class="internal"><span class="title">El potencial gravitacional de una bola</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#subsec-resumen-83" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-aplicaciones-integrales.html#ejercicios-83" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-repaso-2.html" class="internal"><span class="codenumber">7.6</span> <span class="title">Repaso de la Parte II</span></a></div>
+<ul id="ptx-toc-group-sec-repaso-2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-repaso-2.html#subsec-herramientas-2" class="internal"><span class="title">Lo esencial de la Parte II</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-repaso-2.html#ejercicios-r2" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-part">
+<div class="toc-title-box"><a href="parte-3.html" class="internal"><span class="codenumber">III</span> <span class="title">Integrales sobre curvas y superficies</span></a></div>
+<ul id="ptx-toc-group-parte-3" class="structural toc-item-list">
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-integrales-curvas.html" class="internal"><span class="codenumber">8</span> <span class="title">Integrales sobre curvas</span></a></div>
+<ul id="ptx-toc-group-cap-integrales-curvas" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-integral-trayectoria.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Integrales de trayectoria</span></a></div>
+<ul id="ptx-toc-group-sec-integral-trayectoria" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-def-trayectoria" class="internal"><span class="title">Definición</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-independencia-param" class="internal"><span class="title">La parametrización no importa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-aplicaciones-trayectoria" class="internal"><span class="title">Masa y promedio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#subsec-resumen-91" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-integral-trayectoria.html#ejercicios-91" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-integral-linea.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Integrales de línea</span></a></div>
+<ul id="ptx-toc-group-sec-integral-linea" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-trabajo" class="internal"><span class="title">El trabajo de una fuerza</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-orientacion" class="internal"><span class="title">El sentido importa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-fundamental-linea" class="internal"><span class="title">El teorema fundamental de las integrales de línea</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-integral-linea.html#subsec-resumen-92" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-integral-linea.html#ejercicios-92" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-integrales-superficies.html" class="internal"><span class="codenumber">9</span> <span class="title">Integrales sobre superficies</span></a></div>
+<ul id="ptx-toc-group-cap-integrales-superficies" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-superficies.html" class="internal"><span class="codenumber">9.1</span> <span class="title">Superficies parametrizadas y área</span></a></div>
+<ul id="ptx-toc-group-sec-superficies" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-parametrizar" class="internal"><span class="title">Parametrizar una superficie</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-plano-tangente-sup" class="internal"><span class="title">Vectores tangentes y plano tangente</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-area-superficie" class="internal"><span class="title">El área</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficies.html#subsec-resumen-101" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-superficies.html#ejercicios-101" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-superficie-escalar.html" class="internal"><span class="codenumber">9.2</span> <span class="title">Integrales de funciones sobre superficies</span></a></div>
+<ul id="ptx-toc-group-sec-superficie-escalar" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-def-superficie-escalar" class="internal"><span class="title">Definición y cálculo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-factor-inclinacion" class="internal"><span class="title">El factor de inclinación</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-independencia-superficie" class="internal"><span class="title">La parametrización no importa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-aplicaciones-superficie" class="internal"><span class="title">Masa, centro de masa y promedios</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-superficie-escalar.html#subsec-resumen-102" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-superficie-escalar.html#ejercicios-102" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-flujo.html" class="internal"><span class="codenumber">9.3</span> <span class="title">Flujo de un campo vectorial</span></a></div>
+<ul id="ptx-toc-group-sec-flujo" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-orientar" class="internal"><span class="title">Superficies orientadas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-definir-flujo" class="internal"><span class="title">El flujo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-flujo-fisica" class="internal"><span class="title">Caudal, calor y electricidad</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-flujo.html#subsec-resumen-103" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-flujo.html#ejercicios-103" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="cap-teoremas-integrales.html" class="internal"><span class="codenumber">10</span> <span class="title">Los teoremas del cálculo vectorial</span></a></div>
+<ul id="ptx-toc-group-cap-teoremas-integrales" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-green.html" class="internal"><span class="codenumber">10.1</span> <span class="title">El teorema de Green</span></a></div>
+<ul id="ptx-toc-group-sec-green" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-frontera-green" class="internal"><span class="title">La frontera y su orientación</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-rectangulo-green" class="internal"><span class="title">La circulación en un rectángulo pequeño</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-teorema-green" class="internal"><span class="title">El teorema</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-area-green" class="internal"><span class="title">Un área desde la frontera</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-huecos-green" class="internal"><span class="title">Regiones con huecos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-green-vectorial" class="internal"><span class="title">Las dos formas vectoriales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-green.html#subsec-resumen-111" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-green.html#ejercicios-111" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-stokes.html" class="internal"><span class="codenumber">10.2</span> <span class="title">El teorema de Stokes</span></a></div>
+<ul id="ptx-toc-group-sec-stokes" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-frontera-superficie" class="internal"><span class="title">Orientar la frontera de una superficie</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-teorema-stokes" class="internal"><span class="title">El teorema</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-misma-frontera" class="internal"><span class="title">Cambiar de superficie</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-significado-rotacional" class="internal"><span class="title">Qué mide el rotacional</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-stokes.html#subsec-resumen-112" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-stokes.html#ejercicios-112" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-conservativos.html" class="internal"><span class="codenumber">10.3</span> <span class="title">Campos conservativos</span></a></div>
+<ul id="ptx-toc-group-sec-conservativos" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-conservativos.html#subsec-equivalencias" class="internal"><span class="title">Tres maneras de decir lo mismo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-conservativos.html#subsec-simplemente-conexas" class="internal"><span class="title">El rotacional y la forma del dominio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-conservativos.html#subsec-resumen-113" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-conservativos.html#ejercicios-113" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-gauss.html" class="internal"><span class="codenumber">10.4</span> <span class="title">El teorema de Gauss</span></a></div>
+<ul id="ptx-toc-group-sec-gauss" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-teorema-gauss" class="internal"><span class="title">El teorema</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-significado-divergencia" class="internal"><span class="title">Qué mide la divergencia</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-ley-gauss" class="internal"><span class="title">La ley de Gauss</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-una-sola-idea" class="internal"><span class="title">Una sola idea</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-gauss.html#subsec-resumen-114" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-gauss.html#ejercicios-114" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-repaso-3.html" class="internal"><span class="codenumber">10.5</span> <span class="title">Repaso de la Parte III</span></a></div>
+<ul id="ptx-toc-group-sec-repaso-3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-repaso-3.html#subsec-herramientas-3" class="internal"><span class="title">Cómo escoger la herramienta</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-repaso-3.html#ejercicios-r3" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter contains-active">
+<div class="toc-title-box"><a href="final.html" class="internal"><span class="title">Apéndices</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-final">
+<li class="toc-item toc-appendix contains-active">
+<div class="toc-title-box"><a href="ap-algebra.html" class="internal"><span class="codenumber">A.</span> <span class="title">Álgebra lineal</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ap-algebra">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-diagnostico.html" class="internal"><span class="codenumber">A.1</span> <span class="title">¿Qué recuerda del álgebra lineal?</span></a></div>
+<ul id="ptx-toc-group-ap-diagnostico" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-diagnostico.html#subsec-ap-donde" class="internal"><span class="title">Dónde se usa cada tema</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-diagnostico.html#ejercicios-diagnostico" class="internal"><span class="title">Diagnóstico</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-vectores.html" class="internal"><span class="codenumber">A.2</span> <span class="title">Vectores en <span class="process-math">\(\R^n\)</span></span></a></div>
+<ul id="ptx-toc-group-ap-vectores" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-vectores.html#subsec-ap-operaciones" class="internal"><span class="title">Operaciones y combinaciones lineales</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-vectores.html#subsec-ap-norma" class="internal"><span class="title">Norma y distancia</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-vectores.html#ejercicios-a1" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="ap-producto-punto.html" class="internal"><span class="codenumber">A.3</span> <span class="title">Producto punto, normas y desigualdades</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-ap-producto-punto">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-producto-punto.html#subsec-ap-punto" class="internal"><span class="title">El producto punto y el ángulo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-producto-punto.html#subsec-ap-proyeccion" class="internal"><span class="title">Proyección</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-producto-punto.html#subsec-ap-desigualdades" class="internal"><span class="title">Dos desigualdades</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-producto-punto.html#ejercicios-a2" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-matrices.html" class="internal"><span class="codenumber">A.4</span> <span class="title">Matrices</span></a></div>
+<ul id="ptx-toc-group-ap-matrices" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-producto-matrices" class="internal"><span class="title">El producto</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Transpuesta e inversa</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-matrices.html#ejercicios-a3" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-determinantes.html" class="internal"><span class="codenumber">A.5</span> <span class="title">Determinantes</span></a></div>
+<ul id="ptx-toc-group-ap-determinantes" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-determinantes.html#subsec-ap-det2" class="internal"><span class="title">Matrices de <span class="process-math">\(2\times2\)</span> y áreas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-determinantes.html#subsec-ap-det3" class="internal"><span class="title">Matrices de <span class="process-math">\(3\times3\)</span> y más grandes</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-determinantes.html#ejercicios-a4" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-producto-cruz.html" class="internal"><span class="codenumber">A.6</span> <span class="title">Producto cruz, rectas y planos</span></a></div>
+<ul id="ptx-toc-group-sec-producto-cruz" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-cruz" class="internal"><span class="title">El producto cruz</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-mixto" class="internal"><span class="title">El triple producto escalar y el volumen</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-momento" class="internal"><span class="title">De vuelta a la llave con el torque</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-rectas" class="internal"><span class="title">Rectas en el espacio</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-planos" class="internal"><span class="title">Planos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-producto-cruz.html#subsec-resumen-11" class="internal"><span class="title">Resumen</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-producto-cruz.html#ejercicios-11" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-lineales.html" class="internal"><span class="codenumber">A.7</span> <span class="title">Transformaciones lineales</span></a></div>
+<ul id="ptx-toc-group-ap-lineales" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-lineales.html#subsec-ap-matriz-de" class="internal"><span class="title">La matriz de una transformación lineal</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-lineales.html#subsec-ap-areas" class="internal"><span class="title">Cómo cambian las áreas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-lineales.html#subsec-ap-cota" class="internal"><span class="title">Una cota para el tamaño</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-lineales.html#ejercicios-a5" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-cuadraticas.html" class="internal"><span class="codenumber">A.8</span> <span class="title">Formas cuadráticas</span></a></div>
+<ul id="ptx-toc-group-ap-cuadraticas" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-cuadraticas.html#subsec-ap-signo" class="internal"><span class="title">Una forma cuadrática y su signo</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-cuadraticas.html#subsec-ap-criterio" class="internal"><span class="title">El criterio de los determinantes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-cuadraticas.html#subsec-ap-propios" class="internal"><span class="title">Valores propios</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-cuadraticas.html#ejercicios-a6" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="ap-calculo.html" class="internal"><span class="codenumber">B.</span> <span class="title">Cálculo en una variable</span></a></div>
+<ul id="ptx-toc-group-ap-calculo" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-derivadas-una.html" class="internal"><span class="codenumber">B.1</span> <span class="title">Derivadas</span></a></div>
+<ul id="ptx-toc-group-ap-derivadas-una" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-derivadas-una.html#subsec-ap-teoremas-continuas" class="internal"><span class="title">Funciones continuas y derivables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-derivadas-una.html#subsec-ap-reglas" class="internal"><span class="title">Reglas y derivadas básicas</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-derivadas-una.html#subsec-ap-taylor" class="internal"><span class="title">El teorema de Taylor</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-derivadas-una.html#ejercicios-ap-derivadas" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="ap-integrales-una.html" class="internal"><span class="codenumber">B.2</span> <span class="title">Integrales</span></a></div>
+<ul id="ptx-toc-group-ap-integrales-una" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-integrales-una.html#subsec-ap-integral" class="internal"><span class="title">La integral y el teorema fundamental</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-integrales-una.html#subsec-ap-tecnicas" class="internal"><span class="title">Técnicas de integración</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-integrales-una.html#subsec-ap-tabla" class="internal"><span class="title">Integrales que aparecen a menudo</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-integrales-una.html#ejercicios-ap-integrales" class="internal"><span class="title">Ejercicios</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-index"><div class="toc-title-box"><a href="indice.html" class="internal"><span class="title">Índice alfabético</span></a></div></li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="ap-producto-punto">
+<h1 class="heading hide-type">
+<span class="type">Sección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Producto punto, normas y desigualdades</span>
+</h1>
+<section class="introduction" id="ap-producto-punto-2">
+<div class="para" id="ap-producto-punto-2-1">La norma mide un vector; el producto punto relaciona dos. Con él se miden ángulos, se reconoce la perpendicularidad y se calcula el trabajo de una fuerza.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ap-producto-punto-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div></section>
+<section class="subsection" id="subsec-ap-punto">
+<h2 class="heading hide-type">
+<span class="type">Subsección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">El producto punto y el ángulo</span>
+</h2>
+<article class="definition definition-like" id="def-ap-punto"><h3 class="heading">
+<span class="type">Definición</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Producto punto.</span>
+</h3>
+<div class="para logical" id="def-ap-punto-2-1">
+<div class="para">El <dfn class="terminology">producto punto</dfn> (o <em class="emphasis">producto escalar</em>) de <span class="process-math">\(\vx,\vy\in\R^n\)</span> es el número</div>
+<div class="displaymath process-math" id="def-ap-punto-2-1-6">
+\begin{equation*}
+\vx\cdot\vy=x_1y_1+x_2y_2+\dots+x_ny_n .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#def-ap-punto-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definición A.3.1: Producto punto"><a tabindex="-1" href="#def-ap-punto" title="Copiar encabezado y enlace permanente para Definición A.3.1: Producto punto" aria-label="Copiar encabezado y enlace permanente para Definición A.3.1: Producto punto">🔗</a></div>
+</article>
+<article class="proposition theorem-like" id="prop-ap-punto"><h3 class="heading">
+<span class="type">Proposición</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Propiedades del producto punto.</span>
+</h3>
+<div class="para" id="prop-ap-punto-2-1">Para todos <span class="process-math">\(\vx,\vy,\vz\in\R^n\)</span> y todo <span class="process-math">\(t\in\R\)</span> se cumple lo siguiente.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div> 
+<div class="para logical" id="prop-ap-punto-2-2">
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prop-ap-punto-2-2-1">
+<li id="prop-ap-punto-2-2-1-1">
+<div class="para" id="prop-ap-punto-2-2-1-1-1">
+<span class="process-math">\(\vx\cdot\vy=\vy\cdot\vx\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-2-2-1-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ítem a"><a tabindex="-1" href="#prop-ap-punto-2-2-1-1" title="Copiar encabezado y enlace permanente para Ítem a" aria-label="Copiar encabezado y enlace permanente para Ítem a">🔗</a></div>
+</li>
+<li id="prop-ap-punto-2-2-1-2">
+<div class="para" id="prop-ap-punto-2-2-1-2-1">
+<span class="process-math">\(\vx\cdot(\vy+\vz)=\vx\cdot\vy+\vx\cdot\vz\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-2-2-1-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ítem b"><a tabindex="-1" href="#prop-ap-punto-2-2-1-2" title="Copiar encabezado y enlace permanente para Ítem b" aria-label="Copiar encabezado y enlace permanente para Ítem b">🔗</a></div>
+</li>
+<li id="prop-ap-punto-2-2-1-3">
+<div class="para" id="prop-ap-punto-2-2-1-3-1">
+<span class="process-math">\((t\vx)\cdot\vy=t(\vx\cdot\vy)=\vx\cdot(t\vy)\text{;}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-2-2-1-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ítem c"><a tabindex="-1" href="#prop-ap-punto-2-2-1-3" title="Copiar encabezado y enlace permanente para Ítem c" aria-label="Copiar encabezado y enlace permanente para Ítem c">🔗</a></div>
+</li>
+<li id="prop-ap-punto-2-2-1-4">
+<div class="para" id="prop-ap-punto-2-2-1-4-1">
+<span class="process-math">\(\vx\cdot\vx=\norm{\vx}^2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-2-2-1-4-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ítem d"><a tabindex="-1" href="#prop-ap-punto-2-2-1-4" title="Copiar encabezado y enlace permanente para Ítem d" aria-label="Copiar encabezado y enlace permanente para Ítem d">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-2-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposición A.3.2: Propiedades del producto punto"><a tabindex="-1" href="#prop-ap-punto" title="Copiar encabezado y enlace permanente para Proposición A.3.2: Propiedades del producto punto" aria-label="Copiar encabezado y enlace permanente para Proposición A.3.2: Propiedades del producto punto">🔗</a></div>
+</article>
+<article class="proof" id="prop-ap-punto-3"><h3 class="heading"><span class="type">Demostración<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="prop-ap-punto-3-1">Cada una se comprueba término a término, con las propiedades conmutativa, distributiva y asociativa de los números; la última es la definición de norma.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#prop-ap-punto-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Demostración A.3.2.1"><a tabindex="-1" href="#prop-ap-punto-3" title="Copiar encabezado y enlace permanente para Demostración A.3.2.1" aria-label="Copiar encabezado y enlace permanente para Demostración A.3.2.1">🔗</a></div>
+</article>
+<div class="para logical" id="subsec-ap-punto-4">
+<div class="para">Con estas propiedades, los productos punto se desarrollan como los productos de números. Por ejemplo,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ec-ap-expansion.html" id="ec-ap-expansion">
+\begin{equation}
+\norm{\vx\pm\vy}^2=(\vx\pm\vy)\cdot(\vx\pm\vy)=\norm{\vx}^2\pm2\,\vx\cdot\vy+\norm{\vy}^2 .\tag{A.3.1}
+\end{equation}
+</div>
+<div class="para">Sean ahora <span class="process-math">\(\vx\)</span> e <span class="process-math">\(\vy\)</span> no nulos, en el plano o en el espacio, y sea <span class="process-math">\(\theta\in[0,\pi]\)</span> el ángulo entre ellos. En el triángulo de lados <span class="process-math">\(\vx\text{,}\)</span> <span class="process-math">\(\vy\)</span> y <span class="process-math">\(\vx-\vy\text{,}\)</span> la ley de los cosenos dice que</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ec-ap-expansion.html" id="subsec-ap-punto-4-8">
+\begin{equation*}
+\norm{\vx-\vy}^2=\norm{\vx}^2+\norm{\vy}^2-2\norm{\vx}\norm{\vy}\cos\theta .
+\end{equation*}
+</div>
+<div class="para">Al comparar con <a href="ap-producto-punto.html#ec-ap-expansion" class="xref" data-knowl="./knowl/xref/ec-ap-expansion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación A.3.1">(A.3.1)</a> resulta</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ec-ap-expansion.html" id="ec-ap-coseno">
+\begin{equation}
+\vx\cdot\vy=\norm{\vx}\,\norm{\vy}\cos\theta .\tag{A.3.2}
+\end{equation}
+</div>
+<div class="para">Si los vectores son paralelos no hay triángulo, pero la igualdad se comprueba de inmediato con <span class="process-math">\(\vy=t\vx\text{.}\)</span> Así, el ángulo es agudo, recto u obtuso según <span class="process-math">\(\vx\cdot\vy\)</span> sea positivo, cero o negativo. En cualquier dimensión decimos que <span class="process-math">\(\vx\)</span> e <span class="process-math">\(\vy\)</span> son <dfn class="terminology">ortogonales</dfn> si <span class="process-math">\(\vx\cdot\vy=0\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-ap-punto-4" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<article class="example example-like" id="ejm-ap-angulo"><h3 class="heading">
+<span class="type">Ejemplo</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="ejm-ap-angulo-1-1">Halle el ángulo entre <span class="process-math">\(\vx=\langle1,1,0\rangle\)</span> e <span class="process-math">\(\vy=\langle1,0,-1\rangle\text{,}\)</span> y todos los valores de <span class="process-math">\(c\)</span> para los que <span class="process-math">\(\langle1,c,2\rangle\)</span> es ortogonal a <span class="process-math">\(\vx+\vy\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-ap-angulo-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ejm-ap-angulo-2">
+<h4 class="heading">
+<span class="type">Solución</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para" id="ejm-ap-angulo-2-1">El coseno del ángulo es <span class="process-math">\(\cos\theta=1/(\sqrt2\sqrt2)=\tfrac12\text{,}\)</span> así que <span class="process-math">\(\theta=\pi/3\text{.}\)</span> Además <span class="process-math">\(\vx+\vy=\langle2,1,-1\rangle\)</span> y <span class="process-math">\(\langle1,c,2\rangle\cdot\langle2,1,-1\rangle=2+c-2=c\text{,}\)</span> que es cero solo para <span class="process-math">\(c=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-ap-angulo-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solución A.3.3.1"><a tabindex="-1" href="#ejm-ap-angulo-2" title="Copiar encabezado y enlace permanente para Solución A.3.3.1" aria-label="Copiar encabezado y enlace permanente para Solución A.3.3.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejemplo A.3.3"><a tabindex="-1" href="#ejm-ap-angulo" title="Copiar encabezado y enlace permanente para Ejemplo A.3.3" aria-label="Copiar encabezado y enlace permanente para Ejemplo A.3.3">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsección: El producto punto y el ángulo"><a tabindex="-1" href="#subsec-ap-punto" title="Copiar encabezado y enlace permanente para Subsección: El producto punto y el ángulo" aria-label="Copiar encabezado y enlace permanente para Subsección: El producto punto y el ángulo">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-ap-proyeccion">
+<h2 class="heading hide-type">
+<span class="type">Subsección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Proyección</span>
+</h2>
+<div class="para" id="subsec-ap-proyeccion-2">Con frecuencia hace falta separar un vector en dos partes, una en la dirección de <span class="process-math">\(\vy\)</span> y otra perpendicular. Si la primera es <span class="process-math">\(t\vy\text{,}\)</span> la segunda es <span class="process-math">\(\vx-t\vy\text{,}\)</span> y es perpendicular a <span class="process-math">\(\vy\)</span> cuando <span class="process-math">\(\vx\cdot\vy-t\norm{\vy}^2=0\text{.}\)</span> Eso determina <span class="process-math">\(t\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-ap-proyeccion-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<article class="definition definition-like" id="def-ap-proyeccion"><h3 class="heading">
+<span class="type">Definición</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Proyección.</span>
+</h3>
+<div class="para logical" id="def-ap-proyeccion-2-1">
+<div class="para">La <dfn class="terminology">proyección</dfn> de <span class="process-math">\(\vx\)</span> sobre <span class="process-math">\(\vy\neq\vzero\)</span> es el vector</div>
+<div class="displaymath process-math" id="def-ap-proyeccion-2-1-5">
+\begin{equation*}
+\operatorname{proy}_{\vy}\vx=\frac{\vx\cdot\vy}{\norm{\vy}^2}\,\vy .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#def-ap-proyeccion-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definición A.3.4: Proyección"><a tabindex="-1" href="#def-ap-proyeccion" title="Copiar encabezado y enlace permanente para Definición A.3.4: Proyección" aria-label="Copiar encabezado y enlace permanente para Definición A.3.4: Proyección">🔗</a></div>
+</article>
+<figure class="figure figure-like" id="fig-ap-proyeccion"><div class="image-box" style="width: 48%; margin-left: 26%; margin-right: 26%;"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWxuczppbmtzY2FwZT0iaHR0cDovL3d3dy5pbmtzY2FwZS5vcmcvbmFtZXNwYWNlcy9pbmtzY2FwZSIgdmVyc2lvbj0iMS4xIiB3aWR0aD0iMTU2IiBoZWlnaHQ9Ijg3IiB2aWV3Qm94PSIwIDAgMTU2IDg3Ij4KPGRlZnM+CjxwYXRoIGlkPSJmb250XzFfMiIgZD0iTS41MDU5OTY3IC4zNzYzMTIyN0MuNTEzMDAwNSAuMzkwMzE5ODMgLjUxNTk5MTIgLjM5NzMyMzYgLjU3OTk4NjYgLjM5NzMyMzZWLjQ0NDMzNTk1Qy41NTU5OTk3OCAuNDQyMzIxNzkgLjUyNjAwMSAuNDQxMzI5OTcgLjUwMDk5MTggLjQ0MTMyOTk3IC40NzU5OTc5MyAuNDQxMzI5OTcgLjQzMDk5OTc3IC40NDMzMjg4NyAuNDA5OTg4NCAuNDQ0MzM1OTVWLjM5NzMyMzZDLjQxMTk4NzMgLjM5NzMyMzYgLjQ1NzAwMDc0IC4zOTczMjM2IC40NTcwMDA3NCAuMzg1MzE0OTUgLjQ1NzAwMDc0IC4zODQzMDc4NyAuNDUyOTg3NjggLjM3NDI5ODEgLjQ1MTk5NTg2IC4zNzMzMDYyOEwuMzM2OTkwMzcgLjEyNzA3NTIgLjIwOTk5MTQ2IC4zOTczMjM2SC4yNjM5OTIzVi40NDQzMzU5NUMuMjMwOTg3NTUgLjQ0MjMyMTc5IC4xNDA5OTEyMSAuNDQxMzI5OTcgLjEzOTk5OTM5IC40NDEzMjk5NyAuMTExOTk5NTEgLjQ0MTMyOTk3IC4wNjY5ODYwODcgLjQ0MzMyODg3IC4wMjU5ODU3MTggLjQ0NDMzNTk1Vi4zOTczMjM2SC4wODk5OTYzNEwuMjc2OTkyOC0uMDAwMDQ1Nzc2MzY5IC4yNTM5OTc4LS4wNDgwOTU3MDRDLjIzMTk5NDYzLS4wOTYxNDU2MyAuMTk5OTk2OTUtLjE2NDE5OTgzIC4xMjg5OTc4LS4xNjQxOTk4MyAuMTE0OTkwMjM4LS4xNjQxOTk4MyAuMTEyOTkxMzMtLjE2MzIwODAxIC4xMDQ5OTU3My0uMTYwMjAyMDMgLjExMzk5ODQxLS4xNTYxODg5NyAuMTM2OTkzNDEtLjE0MjE4MTQgLjEzNjk5MzQxLS4xMDcxNDcyMiAuMTM2OTkzNDEtLjA3NDExMTk0IC4xMTI5OTEzMy0uMDUwMDk0NjA2IC4wNzg5OTQ3NS0uMDUwMDk0NjA2IC4wNTA5OTQ4NzQtLjA1MDA5NDYwNiAuMDIxOTg3OTE1LS4wNjkxMDcwNTkgLjAyMTk4NzkxNS0uMTA4MTU0MyAuMDIxOTg3OTE1LS4xNTkxOTQ5NSAuMDY4OTg0OTg5LS4yMDAxOTUzMSAuMTI4OTk3OC0uMjAwMTk1MzEgLjIwNTk5MzY1LS4yMDAxOTUzMSAuMjYzOTkyMy0uMTM4MTgzNiAuMjkxMDAwMzgtLjA4MTEzMDk4TC41MDU5OTY3IC4zNzYzMTIyN1oiLz4KPHBhdGggaWQ9ImZvbnRfMV8xIiBkPSJNLjM0NTk5MzA1IC4yNDYxODUzIC40NjI5OTc0NSAuMzc2MzEyMjdDLjQ3NTk5NzkzIC4zOTAzMTk4MyAuNDgxOTk0NjQgLjM5NzMyMzYgLjU2NDk4NzIgLjM5NzMyMzZWLjQ0NDMzNTk1Qy41Mjk5OTg4IC40NDIzMjE3OSAuNDc3OTk2ODQgLjQ0MTMyOTk3IC40NzI5OTE5NSAuNDQxMzI5OTcgLjQ0Nzk5ODA2IC40NDEzMjk5NyAuMzk3OTk1IC40NDMzMjg4NyAuMzY5OTk1MTMgLjQ0NDMzNTk1Vi4zOTczMjM2Qy4zODM5ODc0NCAuMzk3MzIzNiAuMzk1OTk2MSAuMzk1MzI0NyAuNDA3OTg5NSAuMzg4MzIwOTMgLjQwMzk5MTcgLjM4MjMwODk3IC40MDM5OTE3IC4zODAzMTAwNyAuMzk5OTkzOSAuMzc2MzEyMjdMLjMxNTk5NDI3IC4yODIyMTEzIC4yMTc5ODcwNiAuMzk3MzIzNkguMjU3OTk1NlYuNDQ0MzM1OTVDLjIzMTk5NDYzIC40NDMzMjg4NyAuMTY4OTkxMDkgLjQ0MTMyOTk3IC4xMzY5OTM0MSAuNDQxMzI5OTcgLjEwNDk5NTczIC40NDEzMjk5NyAuMDU5OTk3NTYgLjQ0MzMyODg3IC4wMjY5OTI3OTggLjQ0NDMzNTk1Vi4zOTczMjM2SC4wOTc5OTE5NEwuMjUzOTk3OCAuMjEzMTUwMDMgLjEyMjk4NTg0IC4wNjYwMDk1MkMuMTA1OTg3NTUgLjA0Njk5NzA3IC4wNjk5OTIwNjkgLjA0Njk5NzA3IC4wMjE5ODc5MTUgLjA0Njk5NzA3VjBDLjA1Njk5MTU3OSAuMDAxOTk4OTAxNCAuMTA4OTkzNTMgLjAwMjk5MDcyMjcgLjExMzk5ODQxIC4wMDI5OTA3MjI3IC4xMzg5OTIzMSAuMDAyOTkwNzIyNyAuMTk2OTkwOTcgLjAwMDk5MTgyMTMgLjIxNjk5NTI0IDBWLjA0Njk5NzA3Qy4xOTg5ODk4NyAuMDQ2OTk3MDcgLjE3OTk5MjY4IC4wNTIwMDE5NTQgLjE3OTk5MjY4IC4wNTc5OTg2NTkgLjE3OTk5MjY4IC4wNTkwMDU3MzkgLjE3OTk5MjY4IC4wNTk5OTc1NiAuMTg2OTk2NDYgLjA2ODAwODQyTC4yODM5OTY1OSAuMTc3MTI0MDMgLjM5Mzk5NzIgLjA0Njk5NzA3SC4zNTQ5OTU3NFYwQy4zODA5OTY3IC4wMDA5OTE4MjEzIC40NDE5ODYwOSAuMDAyOTkwNzIyNyAuNDc0OTkwODUgLjAwMjk5MDcyMjcgLjUwNjk4ODUgLjAwMjk5MDcyMjcgLjU1MTk4NjcgLjAwMDk5MTgyMTMgLjU4NDk5MTQ4IDBWLjA0Njk5NzA3SC41MTM5OTIzTC4zNDU5OTMwNSAuMjQ2MTg1M1oiLz4KPHBhdGggaWQ9ImZvbnRfMl8xIiBkPSJNLjY1ODk5NjYgLjIzMDQ2ODc1Qy42NzU5OTQ5IC4yMzA0Njg3NSAuNjk0MDAwMjcgLjIzMDQ2ODc1IC42OTQwMDAyNyAuMjUwNDU3NzcgLjY5NDAwMDI3IC4yNzA0NjIwNSAuNjc1OTk0OSAuMjcwNDYyMDUgLjY1ODk5NjYgLjI3MDQ2MjA1SC4xMTc5OTYyMTlDLjEwMDk5NzkyOCAuMjcwNDYyMDUgLjA4Mjk5MjU1IC4yNzA0NjIwNSAuMDgyOTkyNTUgLjI1MDQ1Nzc3IC4wODI5OTI1NSAuMjMwNDY4NzUgLjEwMDk5NzkyOCAuMjMwNDY4NzUgLjExNzk5NjIxOSAuMjMwNDY4NzVILjY1ODk5NjZaIi8+CjxwYXRoIGlkPSJmb250XzNfMiIgZD0iTS4xNzE5OTcwNyAuMzc2MzU4MDRWLjQ0MjM4MjhMLjAyNzk5OTg3OCAuNDMxMzgxMjRWLjQwMDM3NTM4Qy4wOTg5OTkwMiAuNDAwMzc1MzggLjEwNTk4NzU1IC4zOTQzNjM0IC4xMDU5ODc1NSAuMzUwMzU3MDdWLS4xMTgxNjQwNkMuMTA1OTg3NTUtLjE2MzM0NTM0IC4wOTQ5ODU5Ni0uMTYzMzQ1MzQgLjAyNzk5OTg3OC0uMTYzMzQ1MzRWLS4xOTQzMzU5NEMuMDYxOTk2NDYtLjE5MzM0NDEyIC4xMTM5OTg0MS0uMTkxMzQ1MjIgLjEzOTk5OTM5LS4xOTEzNDUyMiAuMTY2OTkyMTktLjE5MTM0NTIyIC4yMTc5ODcwNi0uMTkzMzQ0MTIgLjI1Mjk5MDczLS4xOTQzMzU5NFYtLjE2MzM0NTM0Qy4xODU5ODkzOC0uMTYzMzQ1MzQgLjE3NDk4NzgtLjE2MzM0NTM0IC4xNzQ5ODc4LS4xMTgxNjQwNlYuMDUwMjYyNDUgLjA1OTI2NTEzOEMuMTc5OTkyNjggLjA0MzI1ODY2OCAuMjIyMDAwMTItLjAxMDc0MjE4NzkgLjI5Nzk4ODktLjAxMDc0MjE4NzkgLjQxNjk5MjItLjAxMDc0MjE4NzkgLjUyMDk5NjEgLjA4NzI4MDI3IC41MjA5OTYxIC4yMTYzMDg2IC41MjA5OTYxIC4zNDMzNTMyOCAuNDIzOTk1OTggLjQ0MjM4MjggLjMxMTk5NjQ3IC40NDIzODI4IC4yMzM5OTM1MyAuNDQyMzgyOCAuMTkxOTg2MDkgLjM5ODM3NjQ3IC4xNzE5OTcwNyAuMzc2MzU4MDRNLjE3NDk4NzggLjExNDI4ODMzVi4zMzczNTY1OEMuMjAzOTk0NzUgLjM4ODM2NjcgLjI1Mjk5MDczIC40MTczNzM2NyAuMzAzOTg1NiAuNDE3MzczNjcgLjM3Njk5ODkgLjQxNzM3MzY3IC40Mzc5ODgyOSAuMzI5MzQ1NyAuNDM3OTg4MjkgLjIxNjMwODYgLjQzNzk4ODI5IC4wOTUyNzU4OCAuMzY3OTk2MjMgLjAxMTI0NTcyOCAuMjkzOTkxMSAuMDExMjQ1NzI4IC4yNTM5OTc4IC4wMTEyNDU3MjggLjIxNTk4ODE2IC4wMzEyNSAuMTg4OTk1MzYgLjA3MjI2NTYyOCAuMTc0OTg3OCAuMDkzMjc2OTggLjE3NDk4NzggLjA5NDI2ODggLjE3NDk4NzggLjExNDI4ODMzWiIvPgo8cGF0aCBpZD0iZm9udF8zXzMiIGQ9Ik0uMTY2OTkyMTkgLjMzMjMwNTlWLjQ0MjM4MjhMLjAyNzk5OTg3OCAuNDMxMzgxMjRWLjQwMDM3NTM4Qy4wOTc5OTE5NCAuNDAwMzc1MzggLjEwNTk4NzU1IC4zOTMzNzE1OSAuMTA1OTg3NTUgLjM0NDMxNDU5Vi4wNzYwMzQ1NDlDLjEwNTk4NzU1IC4wMzA5OTA2IC4wOTQ5ODU5NiAuMDMwOTkwNiAuMDI3OTk5ODc4IC4wMzA5OTA2VjBDLjA2Njk4NjA4NyAuMDAwOTkxODIxMyAuMTEzOTk4NDEgLjAwMjk5MDcyMjcgLjE0MTk5ODI5IC4wMDI5OTA3MjI3IC4xODE5OTE1OCAuMDAyOTkwNzIyNyAuMjI4OTg4NjUgLjAwMjk5MDcyMjcgLjI2ODk5NzIgMFYuMDMwOTkwNkguMjQ3OTg1ODRDLjE3Mzk5NTk3IC4wMzA5OTA2IC4xNzE5OTcwNyAuMDQyMDA3NDQ4IC4xNzE5OTcwNyAuMDc4MDMzNDVWLjIzMjE5M0MuMTcxOTk3MDcgLjMzMTI4MzU4IC4yMTM5ODkyNiAuNDIwMzc5NjUgLjI4OTk5MzMgLjQyMDM3OTY1IC4yOTY5OTcwOCAuNDIwMzc5NjUgLjI5ODk5NTk4IC40MjAzNzk2NSAuMzAwOTk0ODggLjQxOTM3MjU3IC4yOTc5ODg5IC40MTgzODA3NSAuMjc3OTk5ODkgLjQwNjM1NjggLjI3Nzk5OTg5IC4zODAzNDA1OSAuMjc3OTk5ODkgLjM1MjMxMDE5IC4yOTg5OTU5OCAuMzM3Mjk1NTQgLjMyMDk5OTE2IC4zMzcyOTU1NCAuMzM4OTg5MjcgLjMzNzI5NTU0IC4zNjM5OTg0IC4zNDkzMDQyIC4zNjM5OTg0IC4zODEzMzI0IC4zNjM5OTg0IC40MTMzNzU4NiAuMzMyOTkyNTYgLjQ0MjM4MjggLjI4OTk5MzMgLjQ0MjM4MjggLjIxNjk5NTI0IC40NDIzODI4IC4xODA5OTk3NiAuMzc1MzUwOTYgLjE2Njk5MjE5IC4zMzIzMDU5WiIvPgo8cGF0aCBpZD0iZm9udF8zXzEiIGQ9Ik0uNDcwOTkzMDUgLjIxNDI0ODY2Qy40NzA5OTMwNSAuMzQyMjM5MzkgLjM3MDk4Njk1IC40NDgyNDIyIC4yNSAuNDQ4MjQyMiAuMTI1IC40NDgyNDIyIC4wMjc5OTk4NzggLjMzOTIzMzQgLjAyNzk5OTg3OCAuMjE0MjQ4NjYgLjAyNzk5OTg3OCAuMDg1MjUwODU4IC4xMzE5ODg1My0uMDEwNzQyMTg3OSAuMjQ4OTkyOTItLjAxMDc0MjE4NzkgLjM2OTk5NTEzLS4wMTA3NDIxODc5IC40NzA5OTMwNSAuMDg3MjQ5NzU5IC40NzA5OTMwNSAuMjE0MjQ4NjZNLjI1IC4wMTQyNTE3MDlDLjIwNjk4NTQ4IC4wMTQyNTE3MDkgLjE2Mjk5NDM5IC4wMzUyNDc4MDQgLjEzNTk4NjMzIC4wODEyNTMwNSAuMTEwOTkyNDMgLjEyNTI0NDE0IC4xMTA5OTI0MyAuMTg2MjQ4NzggLjExMDk5MjQzIC4yMjIyNDQyNyAuMTEwOTkyNDMgLjI2MTI0NTc0IC4xMTA5OTI0MyAuMzE1MjMxMzMgLjEzNDk5NDUgLjM1OTIzNzY4IC4xNjE5ODczIC40MDUyMjc2NyAuMjA4OTk5NjQgLjQyNjIzOSAuMjQ4OTkyOTIgLjQyNjIzOSAuMjkyOTk5MjggLjQyNjIzOSAuMzM1OTk4NTUgLjQwNDIzNTg1IC4zNjE5OTk1IC4zNjEyMzY1OCAuMzg4MDAwNSAuMzE4MjM3MyAuMzg4MDAwNSAuMjYwMjM4NjYgLjM4ODAwMDUgLjIyMjI0NDI3IC4zODgwMDA1IC4xODYyNDg3OCAuMzg4MDAwNSAuMTMyMjQ3OTMgLjM2NTk5NzMgLjA4ODI0MTU4IC4zNDM5OTQxNSAuMDQzMjQzNDEgLjI5OTk4NzggLjAxNDI1MTcwOSAuMjUgLjAxNDI1MTcwOVoiLz4KPHBhdGggaWQ9ImZvbnRfM180IiBkPSJNLjQxNDk5MzMgLjMzNTY5MzM3Qy40NDA5OTQyNyAuMzk4NjY2MzkgLjQ5MTk4OTE1IC4zOTk2NTgyIC41MDc5OTU2IC4zOTk2NTgyVi40MzA2NjQwN0MuNDg1MDAwNiAuNDI4NjQ5OSAuNDU1OTkzNjYgLjQyNzY1ODA5IC40MzI5OTg2NyAuNDI3NjU4MDkgLjQxNDk5MzMgLjQyNzY1ODA5IC4zNjc5OTYyMyAuNDI5NjU2OTkgLjM0NTk5MzA1IC40MzA2NjQwN1YuMzk5NjU4MkMuMzc2OTk4OSAuMzk4NjY2MzkgLjM5Mjk5MDEgLjM4MTY2ODEgLjM5Mjk5MDEgLjM1NjY4OTQ2IC4zOTI5OTAxIC4zNDY2OTQ5NiAuMzkxOTk4MyAuMzQ0Njk2MDUgLjM4Njk5MzQgLjMzMjcwMjY1TC4yODU5OTU0OSAuMDg2ODM3NzcgLjE3NDk4NzggLjM1NTY4MjM4Qy4xNzA5ODk5OSAuMzY1Njc2ODkgLjE2ODk5MTA5IC4zNjk2NzQ2OSAuMTY4OTkxMDkgLjM3MzY3MjUgLjE2ODk5MTA5IC4zOTk2NTgyIC4yMDU5OTM2NSAuMzk5NjU4MiAuMjI0OTkwODUgLjM5OTY1ODJWLjQzMDY2NDA3Qy4xOTg5ODk4NyAuNDI5NjU2OTkgLjEzMjk5NTYgLjQyNzY1ODA5IC4xMTU5OTczMTggLjQyNzY1ODA5IC4wODg5ODkyNiAuNDI3NjU4MDkgLjA0ODk5NTk3IC40Mjg2NDk5IC4wMTg5OTcxOTMgLjQzMDY2NDA3Vi4zOTk2NTgyQy4wNjY5ODYwODcgLjM5OTY1ODIgLjA4NTk5ODUzOCAuMzk5NjU4MiAuMDk5OTkwODQ4IC4zNjQ2ODUwN0wuMjUtLjAwMDEwNjgxMTUyQy4yNDQ5OTUxMi0uMDEzMTA3MyAuMjMwOTg3NTUtLjA0NjA4MTU0NCAuMjI0OTkwODUtLjA1OTA4MjAzIC4yMDI5ODc2Ny0uMTE0MDU5NDUgLjE3NDk4NzgtLjE4MzA5MDIxIC4xMTA5OTI0My0uMTgzMDkwMjEgLjEwNTk4NzU1LS4xODMwOTAyMSAuMDgyOTkyNTUtLjE4MzA5MDIxIC4wNjM5OTUzNi0uMTY1MDY5NTggLjA5NDk4NTk2LS4xNjEwNTY1MiAuMTAyOTk2ODI5LS4xMzkwNjg2IC4xMDI5OTY4MjktLjEyMzA2MjEzNyAuMTAyOTk2ODI5LS4wOTcwNjExNiAuMDgzOTk5NjM3LS4wODEwNTQ2OSAuMDYwOTg5MzgtLjA4MTA1NDY5IC4wNDA5ODUxMDktLjA4MTA1NDY5IC4wMTg5OTcxOTMtLjA5NDA1NTE3OSAuMDE4OTk3MTkzLS4xMjQwNjkyMTcgLjAxODk5NzE5My0uMTY5MDY3MzkgLjA2MDk4OTM4LS4yMDUwNzgxMyAuMTEwOTkyNDMtLjIwNTA3ODEzIC4xNzM5OTU5Ny0uMjA1MDc4MTMgLjIxNDk5NjM0LS4xNDgwNTYwMyAuMjM4OTk4NDItLjA5MTA2NDQ1TC40MTQ5OTMzIC4zMzU2OTMzN1oiLz4KPHBhdGggaWQ9ImZvbnRfNF8xIiBkPSJNLjU3MDk5OTE3IC4zNjkzMDg0OEMuNTc4OTk0NzggLjM4MzMxNjA1IC41Nzk5ODY2IC4zODQzMjMxMyAuNjAwOTk3OSAuMzg3MzI5MSAuNjEyOTkxMzYgLjM4ODMyMDkzIC42NDE5OTgzIC4zODgzMjA5MyAuNjQ1OTk2MSAuMzg4MzIwOTNWLjQ0NDMzNTk1Qy42MTc5OTYyIC40NDIzMjE3OSAuNTg5OTk2MzYgLjQ0MDMyMjg5IC41NjE5OTY0OCAuNDQwMzIyODkgLjUzMTk5NzcgLjQ0MDMyMjg5IC40OTI5OTYyMyAuNDQxMzI5OTcgLjQ2Mjk5NzQ1IC40NDQzMzU5NVYuMzg4MzIwOTNDLjQ4Njk5OTUgLjM4ODMyMDkzIC40OTA5OTczIC4zODczMjkxIC41MDU5OTY3IC4zODIzMjQyM0wuMzc2OTk4OSAuMTMwMDM1NCAuMjM4OTk4NDIgLjM4ODMyMDkzSC4yODQ5ODg0Vi40NDQzMzU5NUMuMjgxOTk3NjkgLjQ0NDMzNTk1IC4yMDA5ODg3NyAuNDQwMzIyODkgLjE1Mzk5MTcgLjQ0MDMyMjg5IC4xMDg5OTM1MyAuNDQwMzIyODkgLjAzODk4NjIwNyAuNDQ0MzM1OTUgLjAzNTk5NTQ4NSAuNDQ0MzM1OTVWLjM4ODMyMDkzSC4xMDE5ODk3NDlMLjMwODk5MDQ5LS4wMDAxMjIwNzAzMUMuMzAyOTkzNzgtLjAxMzEzNzgxNyAuMjcyOTk1LS4wNzExNjY5OSAuMjY5OTg5LS4wNzYxNTY2MTkgLjIzNjk5OTUxLS4xMzYxNjk0NCAuMTgyOTk4NjYtLjE1NDIwNTMyIC4xNDc5OTUtLjE1NDIwNTMyIC4xMzg5OTIzMS0uMTU0MjA1MzIgLjEzNjk5MzQxLS4xNTQyMDUzMiAuMTMyOTk1Ni0uMTUzMTk4MjQgLjE0OTk5MzktLjE0MTE1OTA2IC4xNTg5OTY1OC0uMTIyMTYxODY4IC4xNTg5OTY1OC0uMTAwMTU4NjkgLjE1ODk5NjU4LS4wNTcxNTk0MjUgLjEyNjk5ODktLjAzNTE1NjI1IC4wOTM5OTQxNC0uMDM1MTU2MjUgLjA2MDk4OTM4LS4wMzUxNTYyNSAuMDI4OTkxNy0uMDU3MTU5NDI1IC4wMjg5OTE3LS4xMDAxNTg2OSAuMDI4OTkxNy0uMTU2MjA0MjMgLjA4MDk5MzY1LS4yMDAxOTUzMSAuMTQ2OTg3OTItLjIwMDE5NTMxIC4yMjA5OTMwNC0uMjAwMTk1MzEgLjI5ODk5NTk4LS4xNTgyMDMxMyAuMzQzOTk0MTUtLjA3MTE2Njk5TC41NzA5OTkxNyAuMzY5MzA4NDhaIi8+CjwvZGVmcz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEuMDAwMDYsMTMuNTY4MDAxLDc5LjAwNjg0KSIgc3Ryb2tlLXdpZHRoPSIuMzk4NSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1kYXNoYXJyYXk9IjIuOTg4ODMsMi45ODg4MyIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBmaWxsPSJub25lIiBzdHJva2U9IiM2ZTc4NzkiIGQ9Ik0tMTIuNDcyNDYtMy4xMTgzNSAxNDMuNDM1OCAzNS44NTg2OSIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMS4wMDAwNiwxMy41NjgwMDEsNzkuMDA2ODQpIiBzdHJva2Utd2lkdGg9Ii43OTcwMSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA0NjVmIiBkPSJNMCAwIDEyMS4zMzIzNyAzMC4zMzMxOSIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCguOTcwMTQsLS4yNDI1MjQ1NSwtLjI0MjUxLC0uOTcwMTk4MTgsMTMyLjc5NDYsNDkuMTk4MjU5KSIgZD0iTTQuNTM0NCAwIDEuMjg2OSAxLjIzMDgzIDIuMzY5ODMgMCAxLjI4NjktMS4yMzA4M1oiIGZpbGw9IiMwMDQ2NWYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoLjk3MDE0LC0uMjQyNTI0NTUsLS4yNDI1MSwtLjk3MDE5ODE4LDEzMi43OTQ2LDQ5LjE5ODI1OSkiIHN0cm9rZS13aWR0aD0iLjc5NzAxIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDQ2NWYiIGQ9Ik00LjUzNDQgMCAxLjI4NjkgMS4yMzA4MyAyLjM2OTgzIDAgMS4yODY5LTEuMjMwODNaIi8+Cjx1c2UgZGF0YS10ZXh0PSJ5IiB4bGluazpocmVmPSIjZm9udF8xXzIiIHRyYW5zZm9ybT0ibWF0cml4KDkuOTYyNiwwLDAsLTkuOTYzMTk3LDEzNS4xOTIsNTUuOTcwNDY0KSIgZmlsbD0iIzAwNDY1ZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMS4wMDAwNiwxMy41NjgwMDEsNzkuMDA2ODQpIiBzdHJva2Utd2lkdGg9Ii43OTcwMSIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDA0NjVmIiBkPSJNMCAwIDYwLjE3Nzc2IDc1LjIyMjI0Ii8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KC42MjQ2NiwtLjc4MDg2Njg5LC0uNzgwODIsLS42MjQ2OTc0Nyw3Mi4zODk4Nyw1LjQ3NTA0NDQpIiBkPSJNNC41MzQ0IDAgMS4yODY5IDEuMjMwODMgMi4zNjk4MyAwIDEuMjg2OS0xLjIzMDgzWiIgZmlsbD0iIzAwNDY1ZiIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCguNjI0NjYsLS43ODA4NjY4OSwtLjc4MDgyLC0uNjI0Njk3NDcsNzIuMzg5ODcsNS40NzUwNDQ0KSIgc3Ryb2tlLXdpZHRoPSIuNzk3MDEiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwNDY1ZiIgZD0iTTQuNTM0NCAwIDEuMjg2OSAxLjIzMDgzIDIuMzY5ODMgMCAxLjI4NjktMS4yMzA4M1oiLz4KPHVzZSBkYXRhLXRleHQ9IngiIHhsaW5rOmhyZWY9IiNmb250XzFfMSIgdHJhbnNmb3JtPSJtYXRyaXgoOS45NjI2LDAsMCwtOS45NjMxOTcsMzguMTAyLDM4LjM0MzQwOCkiIGZpbGw9IiMwMDQ2NWYiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEuMDAwMDYsMTMuNTY4MDAxLDc5LjAwNjg0KSIgc3Ryb2tlLXdpZHRoPSIxLjI5NTE1IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5ZjM0MmYiIGQ9Ik0wIDAgNzMuMDQwNzEgMTguMjU4NzkiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoLjk3MDE0LC0uMjQyNTE0NTUsLS4yNDI1LC0uOTcwMTk4MTgsODQuMDA1MjQsNjEuMzk3NzYpIiBkPSJNNS4xNjg0MyAwIDEuODUzNzEgMS4yNjE4MyAyLjk3MDYgMCAxLjg1MzcxLTEuMjYxODNaIiBmaWxsPSIjOWYzNDJmIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KC45NzAxNCwtLjI0MjUxNDU1LC0uMjQyNSwtLjk3MDE5ODE4LDg0LjAwNTI0LDYxLjM5Nzc2KSIgc3Ryb2tlLXdpZHRoPSIxLjE0ODAzIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBmaWxsPSJub25lIiBzdHJva2U9IiM5ZjM0MmYiIGQ9Ik01LjE2ODQzIDAgMS44NTM3MSAxLjI2MTgzIDIuOTcwNiAwIDEuODUzNzEtMS4yNjE4M1oiLz4KPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEuMDAwMDYsMTMuNTY4MDAxLDc5LjAwNjg0KSIgc3Ryb2tlLXdpZHRoPSIuODk2NjQiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZlNzg3OSIgZD0iTTc3LjAzNzMgMTkuMjU3NzUgNjMuMjk0NjUgNzQuMjI4NCIvPgo8cGF0aCB0cmFuc2Zvcm09Im1hdHJpeCgtLjI0MjUxLC0uOTcwMTk4MTgsLS45NzAxNCwuMjQyNTI0NTUsNzcuNDQzNjY4LDcuMDk4NDM0NikiIGQ9Ik00Ljk1OTQ5IDAgMS40NDc3OCAxLjMzMTU3IDIuNjIgMCAxLjQ0Nzc4LTEuMzMxNTdaIiBmaWxsPSIjNmU3ODc5Ii8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KC0uMjQyNTEsLS45NzAxOTgxOCwtLjk3MDE0LC4yNDI1MjQ1NSw3Ny40NDM2NjgsNy4wOTg0MzQ2KSIgc3Ryb2tlLXdpZHRoPSIuODk2NjQiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZlNzg3OSIgZD0iTTQuOTU5NDkgMCAxLjQ0Nzc4IDEuMzMxNTcgMi42MiAwIDEuNDQ3NzgtMS4zMzE1N1oiLz4KPHVzZSBkYXRhLXRleHQ9IngiIHhsaW5rOmhyZWY9IiNmb250XzFfMSIgdHJhbnNmb3JtPSJtYXRyaXgoOS45NjI2LDAsMCwtOS45NjMxOTcsODcuMDM3LDMxLjQwNzk5KSIvPgo8dXNlIGRhdGEtdGV4dD0iJiN4MjIxMjsiIHhsaW5rOmhyZWY9IiNmb250XzJfMSIgdHJhbnNmb3JtPSJtYXRyaXgoOS45NjI2LDAsMCwtOS45NjMxOTcsOTUuMjk4MDA3LDMxLjQwNzk5KSIvPgo8dXNlIGRhdGEtdGV4dD0icCIgeGxpbms6aHJlZj0iI2ZvbnRfM18yIiB0cmFuc2Zvcm09Im1hdHJpeCg5Ljk2MjYsMCwwLC05Ljk2MzE5NywxMDUuMjYsMzEuNDA3OTkpIi8+Cjx1c2UgZGF0YS10ZXh0PSJyIiB4bGluazpocmVmPSIjZm9udF8zXzMiIHRyYW5zZm9ybT0ibWF0cml4KDkuOTYyNiwwLDAsLTkuOTYzMTk3LDExMC43ODkyNDksMzEuNDA3OTkpIi8+Cjx1c2UgZGF0YS10ZXh0PSJvIiB4bGluazpocmVmPSIjZm9udF8zXzEiIHRyYW5zZm9ybT0ibWF0cml4KDkuOTYyNiwwLDAsLTkuOTYzMTk3LDExNC42ODQ2MiwzMS40MDc5OSkiLz4KPHVzZSBkYXRhLXRleHQ9InkiIHhsaW5rOmhyZWY9IiNmb250XzNfNCIgdHJhbnNmb3JtPSJtYXRyaXgoOS45NjI2LDAsMCwtOS45NjMxOTcsMTE5LjM5NjkzLDMxLjQwNzk5KSIvPgo8dXNlIGRhdGEtdGV4dD0ieSIgeGxpbms6aHJlZj0iI2ZvbnRfNF8xIiB0cmFuc2Zvcm09Im1hdHJpeCg2Ljk3MzgsMCwwLC02Ljk3NDIxODYsMTI0Ljc5OCwzMy44NDMxMzMpIi8+Cjx1c2UgZGF0YS10ZXh0PSJ4IiB4bGluazpocmVmPSIjZm9udF8xXzEiIHRyYW5zZm9ybT0ibWF0cml4KDkuOTYyNiwwLDAsLTkuOTYzMTk3LDEzMC4xODIsMzEuNDA3OTkpIi8+CjxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLjAwMDA2LDEzLjU2ODAwMSw3OS4wMDY4NCkiIHN0cm9rZS13aWR0aD0iLjM5ODUiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMDAwMCIgZD0iTTgzLjY5MTc0IDIwLjkyMzAzIDgyLjAwNzkgMjcuNTY0NjcgNzUuMzY2MjkgMjUuOTExNzQiLz4KPHVzZSBkYXRhLXRleHQ9InAiIHhsaW5rOmhyZWY9IiNmb250XzNfMiIgdHJhbnNmb3JtPSJtYXRyaXgoOS45NjI2LDAsMCwtOS45NjMxOTcsNDcuOTc1MDA0LDgxLjM0MTk4KSIvPgo8dXNlIGRhdGEtdGV4dD0iciIgeGxpbms6aHJlZj0iI2ZvbnRfM18zIiB0cmFuc2Zvcm09Im1hdHJpeCg5Ljk2MjYsMCwwLC05Ljk2MzE5Nyw1My41MDQyNDcsODEuMzQxOTgpIi8+Cjx1c2UgZGF0YS10ZXh0PSJvIiB4bGluazpocmVmPSIjZm9udF8zXzEiIHRyYW5zZm9ybT0ibWF0cml4KDkuOTYyNiwwLDAsLTkuOTYzMTk3LDU3LjM5OTYyNSw4MS4zNDE5OCkiLz4KPHVzZSBkYXRhLXRleHQ9InkiIHhsaW5rOmhyZWY9IiNmb250XzNfNCIgdHJhbnNmb3JtPSJtYXRyaXgoOS45NjI2LDAsMCwtOS45NjMxOTcsNjIuMTExOTM2LDgxLjM0MTk4KSIvPgo8dXNlIGRhdGEtdGV4dD0ieSIgeGxpbms6aHJlZj0iI2ZvbnRfNF8xIiB0cmFuc2Zvcm09Im1hdHJpeCg2Ljk3MzgsMCwwLC02Ljk3NDIxODYsNjcuNTEzLDgzLjc3NzEzKSIvPgo8dXNlIGRhdGEtdGV4dD0ieCIgeGxpbms6aHJlZj0iI2ZvbnRfMV8xIiB0cmFuc2Zvcm09Im1hdHJpeCg5Ljk2MjYsMCwwLC05Ljk2MzE5Nyw3Mi44OTYwMSw4MS4zNDE5OCkiLz4KPC9zdmc+Cg==" role="img" class="contained" alt="Vector x, vector y, la proyección de x sobre y y la diferencia, perpendicular a y."></div>
+<figcaption><span class="type">Figura</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>La proyección es el múltiplo de <span class="process-math">\(\vy\)</span> más cercano a <span class="process-math">\(\vx\text{,}\)</span> y la diferencia es perpendicular a <span class="process-math">\(\vy\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figura A.2"><a tabindex="-1" href="#fig-ap-proyeccion" title="Copiar encabezado y enlace permanente para Figura A.2" aria-label="Copiar encabezado y enlace permanente para Figura A.2">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="subsec-ap-proyeccion-5">Su norma, <span class="process-math">\(\abs{\vx\cdot\vy}/\norm{\vy}\text{,}\)</span> es la longitud de la sombra de <span class="process-math">\(\vx\)</span> sobre la recta de <span class="process-math">\(\vy\text{.}\)</span> Si <span class="process-math">\(\vF\)</span> es una fuerza constante y <span class="process-math">\(\vd\)</span> un desplazamiento, solo la componente de <span class="process-math">\(\vF\)</span> a lo largo de <span class="process-math">\(\vd\)</span> hace trabajo, y el <dfn class="terminology">trabajo</dfn> es <span class="process-math">\(\vF\cdot\vd\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-ap-proyeccion-5" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<article class="example example-like" id="ejm-ap-rampa"><h3 class="heading">
+<span class="type">Ejemplo</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Un bloque en una rampa.</span>
+</h3>
+<div class="para" id="ejm-ap-rampa-2-1">Un bloque que pesa <span class="process-math">\(100\)</span> N se desliza <span class="process-math">\(5\)</span> m hacia abajo por una rampa inclinada <span class="process-math">\(30^\circ\text{.}\)</span> Halle la componente del peso a lo largo de la rampa y el trabajo del peso.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-ap-rampa-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solution solution-like" id="ejm-ap-rampa-3">
+<h4 class="heading">
+<span class="type">Solución</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para" id="ejm-ap-rampa-3-1">Con el eje <span class="process-math">\(y\)</span> vertical, el peso es <span class="process-math">\(\vF=\langle0,-100\rangle\text{,}\)</span> y un vector unitario que baja por la rampa es <span class="process-math">\(\vu=\left\langle\frac{\sqrt3}2,-\frac12\right\rangle\text{.}\)</span> La componente es <span class="process-math">\(\vF\cdot\vu=50\)</span> N, y el trabajo es <span class="process-math">\(\vF\cdot(5\vu)=250\)</span> J. La otra parte del peso, perpendicular a la rampa, no hace trabajo.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-ap-rampa-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solución A.3.5.1"><a tabindex="-1" href="#ejm-ap-rampa-3" title="Copiar encabezado y enlace permanente para Solución A.3.5.1" aria-label="Copiar encabezado y enlace permanente para Solución A.3.5.1">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejemplo A.3.5: Un bloque en una rampa"><a tabindex="-1" href="#ejm-ap-rampa" title="Copiar encabezado y enlace permanente para Ejemplo A.3.5: Un bloque en una rampa" aria-label="Copiar encabezado y enlace permanente para Ejemplo A.3.5: Un bloque en una rampa">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsección: Proyección"><a tabindex="-1" href="#subsec-ap-proyeccion" title="Copiar encabezado y enlace permanente para Subsección: Proyección" aria-label="Copiar encabezado y enlace permanente para Subsección: Proyección">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-ap-desigualdades">
+<h2 class="heading hide-type">
+<span class="type">Subsección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Dos desigualdades</span>
+</h2>
+<div class="para" id="subsec-ap-desigualdades-2">En <span class="process-math">\(\R^2\)</span> y <span class="process-math">\(\R^3\text{,}\)</span> la ecuación <a href="ap-producto-punto.html#ec-ap-coseno" class="xref" data-knowl="./knowl/xref/ec-ap-coseno.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación A.3.2">(A.3.2)</a> implica <span class="process-math">\(\abs{\vx\cdot\vy}\le\norm{\vx}\norm{\vy}\text{,}\)</span> porque <span class="process-math">\(\abs{\cos\theta}\le1\text{.}\)</span> La desigualdad es cierta en cualquier dimensión, y la prueba no necesita ángulos.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-ap-desigualdades-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="teo-ap-cauchy"><h3 class="heading">
+<span class="type">Teorema</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Desigualdad de Cauchy–Schwarz.</span>
+</h3>
+<div class="para logical" id="teo-ap-cauchy-2-1">
+<div class="para">Para todos <span class="process-math">\(\vx,\vy\in\R^n\)</span>,</div>
+<div class="displaymath process-math" id="ec-ap-cauchy">
+\begin{equation}
+\abs{\vx\cdot\vy}\le\norm{\vx}\,\norm{\vy},\tag{A.3.3}
+\end{equation}
+</div>
+<div class="para">y la igualdad se cumple si y solo si uno de los vectores es múltiplo del otro.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-ap-cauchy-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Teorema A.3.6: Desigualdad de Cauchy–Schwarz"><a tabindex="-1" href="#teo-ap-cauchy" title="Copiar encabezado y enlace permanente para Teorema A.3.6: Desigualdad de Cauchy–Schwarz" aria-label="Copiar encabezado y enlace permanente para Teorema A.3.6: Desigualdad de Cauchy–Schwarz">🔗</a></div>
+</article>
+<article class="proof" id="teo-ap-cauchy-3"><h3 class="heading"><span class="type">Demostración<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="teo-ap-cauchy-3-1">
+<div class="para">Si <span class="process-math">\(\vy=\vzero\text{,}\)</span> los dos lados son <span class="process-math">\(0\)</span> e <span class="process-math">\(\vy=0\,\vx\text{.}\)</span> Supongamos <span class="process-math">\(\vy\neq\vzero\)</span> y sea <span class="process-math">\(t_0=\vx\cdot\vy/\norm{\vy}^2\text{,}\)</span> el coeficiente de la proyección. Por <a href="ap-producto-punto.html#ec-ap-expansion" class="xref" data-knowl="./knowl/xref/ec-ap-expansion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación A.3.1">(A.3.1)</a>,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ec-ap-expansion.html" id="teo-ap-cauchy-3-1-7">
+\begin{equation*}
+0\le\norm{\vx-t_0\vy}^2=\norm{\vx}^2-2t_0\,\vx\cdot\vy+t_0^2\norm{\vy}^2=\norm{\vx}^2-\frac{(\vx\cdot\vy)^2}{\norm{\vy}^2} .
+\end{equation*}
+</div>
+<div class="para">Entonces <span class="process-math">\((\vx\cdot\vy)^2\le\norm{\vx}^2\norm{\vy}^2\text{,}\)</span> y basta tomar raíces. Si hay igualdad, <span class="process-math">\(\norm{\vx-t_0\vy}=0\)</span> y <span class="process-math">\(\vx=t_0\vy\text{.}\)</span> Recíprocamente, si <span class="process-math">\(\vx=t\vy\text{,}\)</span> los dos lados valen <span class="process-math">\(\abs t\norm{\vy}^2\text{;}\)</span> el caso <span class="process-math">\(\vy=t\vx\)</span> es igual.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-ap-cauchy-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Demostración A.3.6.1"><a tabindex="-1" href="#teo-ap-cauchy-3" title="Copiar encabezado y enlace permanente para Demostración A.3.6.1" aria-label="Copiar encabezado y enlace permanente para Demostración A.3.6.1">🔗</a></div>
+</article>
+<article class="theorem theorem-like" id="teo-ap-triangular"><h3 class="heading">
+<span class="type">Teorema</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">A.3.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Desigualdad triangular.</span>
+</h3>
+<div class="para logical" id="teo-ap-triangular-2-1">
+<div class="para">Para todos <span class="process-math">\(\vx,\vy\in\R^n\)</span>,</div>
+<div class="displaymath process-math" id="teo-ap-triangular-2-1-3">
+\begin{equation*}
+\norm{\vx+\vy}\le\norm{\vx}+\norm{\vy} .
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-ap-triangular-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Teorema A.3.7: Desigualdad triangular"><a tabindex="-1" href="#teo-ap-triangular" title="Copiar encabezado y enlace permanente para Teorema A.3.7: Desigualdad triangular" aria-label="Copiar encabezado y enlace permanente para Teorema A.3.7: Desigualdad triangular">🔗</a></div>
+</article>
+<article class="proof" id="teo-ap-triangular-3"><h3 class="heading"><span class="type">Demostración<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para logical" id="teo-ap-triangular-3-1">
+<div class="para">Por <a href="ap-producto-punto.html#ec-ap-expansion" class="xref" data-knowl="./knowl/xref/ec-ap-expansion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación A.3.1">(A.3.1)</a> y <a href="ap-producto-punto.html#ec-ap-cauchy" class="xref" data-knowl="./knowl/xref/ec-ap-cauchy.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación A.3.3">(A.3.3)</a>,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/ec-ap-expansion.html ./knowl/xref/ec-ap-cauchy.html" id="teo-ap-triangular-3-1-3">
+\begin{equation*}
+\begin{aligned}\norm{\vx+\vy}^2\amp =\norm{\vx}^2+2\,\vx\cdot\vy+\norm{\vy}^2\\ \amp \le\norm{\vx}^2+2\norm{\vx}\norm{\vy}+\norm{\vy}^2=(\norm{\vx}+\norm{\vy})^2 .\end{aligned}
+\end{equation*}
+</div>
+<div class="para">Los dos lados son cuadrados de números no negativos, y al tomar raíces se conserva la desigualdad.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-ap-triangular-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Demostración A.3.7.1"><a tabindex="-1" href="#teo-ap-triangular-3" title="Copiar encabezado y enlace permanente para Demostración A.3.7.1" aria-label="Copiar encabezado y enlace permanente para Demostración A.3.7.1">🔗</a></div>
+</article>
+<div class="para" id="subsec-ap-desigualdades-5">Leída con puntos, la desigualdad triangular dice que un lado de un triángulo no mide más que la suma de los otros dos, <span class="process-math">\(\norm{Q-P}\le\norm{Q-R}+\norm{R-P}\text{.}\)</span> En el libro la usamos cada vez que hay que acotar un error que es suma de varios.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-ap-desigualdades-5" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsección: Dos desigualdades"><a tabindex="-1" href="#subsec-ap-desigualdades" title="Copiar encabezado y enlace permanente para Subsección: Dos desigualdades" aria-label="Copiar encabezado y enlace permanente para Subsección: Dos desigualdades">🔗</a></div>
+</section>
+<section class="exercises" id="ejercicios-a2">
+<h2 class="heading hide-type">
+<span class="type">Ejercicios</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Ejercicios</span>
+</h2>
+<article class="exercise exercise-like" id="ejercicios-a2-2"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-2-1-1">Calcule <span class="process-math">\(\langle2,-1,3\rangle\cdot\langle1,4,1\rangle\)</span> y diga si el ángulo entre los vectores es agudo, recto u obtuso.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-2-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ejercicios-a2-2-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Respuesta</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ejercicios-a2-2-2-1">
+<span class="process-math">\(2-4+3=1\gt 0\text{,}\)</span> y el ángulo es agudo.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-2-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Respuesta 1.1"><a tabindex="-1" href="#ejercicios-a2-2-2" title="Copiar encabezado y enlace permanente para Respuesta 1.1" aria-label="Copiar encabezado y enlace permanente para Respuesta 1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 1"><a tabindex="-1" href="#ejercicios-a2-2" title="Copiar encabezado y enlace permanente para Ejercicio 1" aria-label="Copiar encabezado y enlace permanente para Ejercicio 1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-3"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-3-1-1">Halle el ángulo entre la diagonal de un cubo y una de sus aristas.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-3-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 2"><a tabindex="-1" href="#ejercicios-a2-3" title="Copiar encabezado y enlace permanente para Ejercicio 2" aria-label="Copiar encabezado y enlace permanente para Ejercicio 2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-4"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-4-1-1">Halle la proyección de <span class="process-math">\(\langle3,1,2\rangle\)</span> sobre <span class="process-math">\(\langle1,0,1\rangle\)</span> y compruebe que la diferencia es perpendicular.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-4-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ejercicios-a2-4-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Respuesta</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ejercicios-a2-4-2-1">
+<span class="process-math">\(\tfrac52\langle1,0,1\rangle\text{.}\)</span> La diferencia es <span class="process-math">\(\left\langle\tfrac12,1,-\tfrac12\right\rangle\text{,}\)</span> y su producto punto con <span class="process-math">\(\langle1,0,1\rangle\)</span> es <span class="process-math">\(0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-4-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Respuesta 3.1"><a tabindex="-1" href="#ejercicios-a2-4-2" title="Copiar encabezado y enlace permanente para Respuesta 3.1" aria-label="Copiar encabezado y enlace permanente para Respuesta 3.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 3"><a tabindex="-1" href="#ejercicios-a2-4" title="Copiar encabezado y enlace permanente para Ejercicio 3" aria-label="Copiar encabezado y enlace permanente para Ejercicio 3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-5"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-5-1-1">Una fuerza <span class="process-math">\(\langle3,-1,2\rangle\text{,}\)</span> en newtons, mueve un objeto de <span class="process-math">\((0,0,1)\)</span> a <span class="process-math">\((4,2,1)\text{,}\)</span> en metros. Halle el trabajo.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-5-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 4"><a tabindex="-1" href="#ejercicios-a2-5" title="Copiar encabezado y enlace permanente para Ejercicio 4" aria-label="Copiar encabezado y enlace permanente para Ejercicio 4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-6"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-6-1-1">Si <span class="process-math">\(\norm{\vx}=3\text{,}\)</span> <span class="process-math">\(\norm{\vy}=2\)</span> y <span class="process-math">\(\vx\cdot\vy=-1\text{,}\)</span> calcule <span class="process-math">\(\norm{\vx+2\vy}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-6-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ejercicios-a2-6-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Respuesta</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ejercicios-a2-6-2-1">
+<span class="process-math">\(\norm{\vx}^2+4\,\vx\cdot\vy+4\norm{\vy}^2=9-4+16=21\text{;}\)</span> la norma es <span class="process-math">\(\sqrt{21}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-6-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Respuesta 5.1"><a tabindex="-1" href="#ejercicios-a2-6-2" title="Copiar encabezado y enlace permanente para Respuesta 5.1" aria-label="Copiar encabezado y enlace permanente para Respuesta 5.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 5"><a tabindex="-1" href="#ejercicios-a2-6" title="Copiar encabezado y enlace permanente para Ejercicio 5" aria-label="Copiar encabezado y enlace permanente para Ejercicio 5">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-7"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-7-1-1">Muestre que las diagonales de un paralelogramo son perpendiculares si y solo si sus lados tienen la misma longitud.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-7-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ejercicios-a2-7-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Sugerencia</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<div class="para" id="ejercicios-a2-7-2-1">Desarrolle <span class="process-math">\((\vx+\vy)\cdot(\vx-\vy)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-7-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Sugerencia 6.1"><a tabindex="-1" href="#ejercicios-a2-7-2" title="Copiar encabezado y enlace permanente para Sugerencia 6.1" aria-label="Copiar encabezado y enlace permanente para Sugerencia 6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 6"><a tabindex="-1" href="#ejercicios-a2-7" title="Copiar encabezado y enlace permanente para Ejercicio 6" aria-label="Copiar encabezado y enlace permanente para Ejercicio 6">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-8"><h3 class="heading"><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-8-1-1">Use la desigualdad de Cauchy–Schwarz para hallar el valor máximo de <span class="process-math">\(x+2y+2z\)</span> entre los puntos con <span class="process-math">\(x^2+y^2+z^2=1\text{,}\)</span> y diga dónde se alcanza.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-8-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ejercicios-a2-8-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Respuesta</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="answer solution-like knowl__content">
+<div class="para" id="ejercicios-a2-8-2-1">
+<span class="process-math">\(\langle1,2,2\rangle\cdot\langle x,y,z\rangle\le3\cdot1=3\text{,}\)</span> con igualdad cuando <span class="process-math">\(\langle x,y,z\rangle\)</span> es un múltiplo positivo de <span class="process-math">\(\langle1,2,2\rangle\text{,}\)</span> es decir, en <span class="process-math">\(\left(\tfrac13,\tfrac23,\tfrac23\right)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-8-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Respuesta 7.1"><a tabindex="-1" href="#ejercicios-a2-8-2" title="Copiar encabezado y enlace permanente para Respuesta 7.1" aria-label="Copiar encabezado y enlace permanente para Respuesta 7.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 7"><a tabindex="-1" href="#ejercicios-a2-8" title="Copiar encabezado y enlace permanente para Ejercicio 7" aria-label="Copiar encabezado y enlace permanente para Ejercicio 7">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="ejercicios-a2-9"><h3 class="heading"><span class="codenumber">8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="para" id="ejercicios-a2-9-1-1">Demuestre que <span class="process-math">\(\bigl|\norm{\vx}-\norm{\vy}\bigr|\le\norm{\vx-\vy}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-9-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="ejercicios-a2-9-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Sugerencia</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="hint solution-like knowl__content">
+<div class="para" id="ejercicios-a2-9-2-1">Escriba <span class="process-math">\(\vx=(\vx-\vy)+\vy\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-a2-9-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Sugerencia 8.1"><a tabindex="-1" href="#ejercicios-a2-9-2" title="Copiar encabezado y enlace permanente para Sugerencia 8.1" aria-label="Copiar encabezado y enlace permanente para Sugerencia 8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Ejercicio 8"><a tabindex="-1" href="#ejercicios-a2-9" title="Copiar encabezado y enlace permanente para Ejercicio 8" aria-label="Copiar encabezado y enlace permanente para Ejercicio 8">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Ejercicios: Ejercicios"><a tabindex="-1" href="#ejercicios-a2" title="Copiar encabezado y enlace permanente para Ejercicios: Ejercicios" aria-label="Copiar encabezado y enlace permanente para Ejercicios: Ejercicios">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Sección A.3: Producto punto, normas y desigualdades"><a tabindex="-1" href="#ap-producto-punto" title="Copiar encabezado y enlace permanente para Sección A.3: Producto punto, normas y desigualdades" aria-label="Copiar encabezado y enlace permanente para Sección A.3: Producto punto, normas y desigualdades">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="ap-vectores.html" title="Anterior"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Ant.</span></a><a class="top-button button" href="#" title="Inicio"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Inicio</span></a><a class="next-button button" href="ap-matrices.html" title="Siguiente"><span class="name">Sig.</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+<script src="external/libro.js"></script>
+</body>
+</html>
