@@ -35,12 +35,19 @@ iframe[id^="int-"] { aspect-ratio: auto !important; height: 660px; border: 0; }
 .interactive-iframe-container__opener { display: none; }
 /* Celular: las fórmulas largas se desplazan dentro de su caja, no la página; figuras a todo el ancho; botones altos. */
 @media (max-width: 600px) {
-  .ptx-content .displaymath mjx-container { font-size: 92% !important; }
   .ptx-content .displaymath { overflow-x: auto; overflow-y: hidden; padding-bottom: 2px; }
   .ptx-content .image-box { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
   .ptx-content details > summary { padding: 12px 16px 12px 0; }
   .ptx-content .exercisegroup-exercises { display: block !important; }
+  .ptx-content .exercisegroup-exercises > .exercise-like { width: auto; min-width: 0; margin-right: 0; }
 }
+
+/* La caja de una fórmula que sigue hacia la derecha se desvanece por ese lado; las fórmulas cortas de los renglones no se parten. */
+.ptx-content .displaymath.sigue { -webkit-mask-image: linear-gradient(to left, transparent, #000 32px); mask-image: linear-gradient(to left, transparent, #000 32px); }
+.ptx-content mjx-container.corta, .ptx-content mjx-container.corta mjx-break { white-space: nowrap !important; }
+/* Con letra de menos de 16 px, el iPhone amplía la página al tocar el buscador. */
+.ptx-search-terms, #ptx-search-terms { font-size: 16px; }
+@media (max-width: 800px) { .ptx-toc a.internal { padding-block: 8px; } .ptx-toc .toc-expander { min-height: 40px; } }
 
 /* La dedicatoria va en la portada, sin título */
 .ptx-content #portada .dedicatoria { margin: 0 0 2.5rem; text-align: center; font-style: italic; font-size: 1.1rem; line-height: 1.8; }
@@ -53,3 +60,36 @@ iframe[id^="int-"] { aspect-ratio: auto !important; height: 660px; border: 0; }
 :root.dark-mode .ptx-content details.proof > summary { color: #A8D4DA; }
 /* En el celular, las tablas de texto caben en la pantalla. */
 @media (max-width: 640px) { .ptx-content table.tabular { font-size: .85rem; } .ptx-content table.tabular :is(td, th) { padding-left: 5px; padding-right: 5px; } }
+
+/* Práctica dentro de la lectura (assets/practica.js): preguntas de comprobación */
+.ptx-content .project-like { border: 0; border-left: 3px solid #185D6B; background: #EEF4F4; padding: 14px 18px; margin: 1.5rem 0; }
+.ptx-content .project-like:not(#x) > .heading { background: none; color: #185D6B; padding: 0; margin: 0 0 .4em; }
+.ptx-content .project-like:not(#x) > .heading * { color: inherit; }
+.ptx-content .project-like .exercise-statement { margin-left: 0; }
+.opciones { display: grid; gap: 8px; margin: 12px 0 0; }
+.opciones .opcion { display: flex; gap: 12px; align-items: baseline; width: 100%; min-height: 44px; padding: 9px 14px; font: inherit; text-align: left; color: inherit; background: #fff; border: 1px solid #6E8B8F; border-radius: 6px; cursor: pointer; }
+.opciones .opcion:hover { border-color: #185D6B; }
+.opciones .texto { min-width: 0; } .opciones .texto .para, .respuesta .para { display: inline; margin: 0; }
+.opciones mjx-container { pointer-events: none; }
+.opciones .letra { flex: none; font-weight: 600; color: #185D6B; }
+.opciones .elegida.bien { border-color: #1F6F82; box-shadow: inset 0 0 0 1px #1F6F82; background: #DCECEE; }
+.opciones .elegida.mal { border-color: #B23A32; box-shadow: inset 0 0 0 1px #B23A32; background: #FBEDEB; }
+.opciones .elegida::after { margin-left: auto; font-weight: 700; }
+.opciones .elegida.bien::after { content: "✓"; color: #185D6B; } .opciones .elegida.mal::after { content: "✗"; color: #B23A32; }
+.respuesta .nota { margin-top: 12px; scroll-margin-bottom: 52px; } .respuesta strong { margin-right: .4em; }
+.respuesta .bien strong { color: #185D6B; } .respuesta .mal strong { color: #B23A32; }
+.opciones button:focus-visible { outline: 3px solid #8A5A12; outline-offset: 2px; }
+:root.dark-mode .opciones .opcion { background: #232526; border-color: #7E979A; }
+:root.dark-mode .opciones .elegida.bien { background: #1F3D43; border-color: #A8D4DA; } :root.dark-mode .opciones .elegida.mal { background: #43231F; border-color: #E79A92; }
+:root.dark-mode .ptx-content .project-like { background: #1D2A2C; }
+:root.dark-mode .ptx-content .project-like:not(#x) > .heading, :root.dark-mode .opciones .letra, :root.dark-mode .respuesta .bien strong { color: #A8D4DA; }
+:root.dark-mode .respuesta .mal strong { color: #E79A92; }
+:root.dark-mode .opciones button:focus-visible { outline-color: #E0B67A; }
+:root.dark-mode .opciones .elegida.bien::after { color: #A8D4DA; } :root.dark-mode .opciones .elegida.mal::after { color: #E79A92; }
+
+/* Impresión desde el navegador, que no imprime los fondos */
+@media print {
+  .ptx-content :is(.theorem-like, .definition-like):not(#x) > .heading, .ptx-content :is(.theorem-like, .definition-like):not(#x) > .heading * { color: #185D6B !important; background: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .ptx-content .displaymath { overflow: visible; -webkit-mask-image: none !important; mask-image: none !important; }
+  .ptx-content .project-like, .opciones .opcion { break-inside: avoid; }
+}

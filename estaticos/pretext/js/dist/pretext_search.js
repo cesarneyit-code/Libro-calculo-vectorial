@@ -144,11 +144,11 @@ function addResultToPage(searchterms, result, docs, numUnshown, resultArea) {
   if (len == 0) {
     document.getElementById("ptx-search-empty").style.display = "block";
     document.getElementById("ptx-search-dialog").style.display = null;
-    searchStatus.innerHTML = window.i18next.t('No results found for "{{terms}}".', { terms: searchterms });
+    searchStatus.innerHTML = window.i18next.t('No hay resultados para «{{terms}}».', { terms: searchterms });
     return;
   }
   document.getElementById("ptx-search-empty").style.display = "none";
-  searchStatus.innerHTML = window.i18next.t("{{count}} results found.", { count: len });
+  searchStatus.innerHTML = window.i18next.t("Resultados: {{count}}.", { count: len });
   let allScores = result.map(function(r) {
     return r.score;
   });
