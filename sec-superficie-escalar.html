@@ -277,7 +277,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="sec-multiplicadores.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Extremos restringidos y multiplicadores de Lagrange</span></a></div>
 <ul id="ptx-toc-group-sec-multiplicadores" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-una-restriccion" class="internal"><span class="title">Una restricción</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador de Lagrange</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-interior-frontera" class="internal"><span class="title">Regiones con interior y frontera</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-dos-restricciones" class="internal"><span class="title">Dos restricciones</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-resumen-51" class="internal"><span class="title">Resumen</span></a></div></li>
@@ -596,7 +596,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="ap-matrices.html" class="internal"><span class="codenumber">A.4</span> <span class="title">Matrices</span></a></div>
 <ul id="ptx-toc-group-ap-matrices" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-producto-matrices" class="internal"><span class="title">El producto</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Transpuesta e inversa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Matriz transpuesta y matriz inversa</span></a></div></li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-matrices.html#ejercicios-a3" class="internal"><span class="title">Ejercicios</span></a></div></li>
 </ul>
 </li>
@@ -867,7 +867,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="para" id="comp-superficie-escalar-2-3-4-1-1"><span class="process-math">\(5\pi\)</span></div>
 </li>
 <li data-component="feedback" id="rs-comp-superficie-escalar-2_opt_d">
-<div class="para" id="comp-superficie-escalar-2-3-4-2-1">El factor es una raíz, y dentro de ella las parciales van al cuadrado.</div>
+<div class="para" id="comp-superficie-escalar-2-3-4-2-1">El factor es una raíz, y dentro de ella las derivadas parciales van al cuadrado.</div>
 </li>
 </ul>
 </div></div>
@@ -901,7 +901,7 @@ dS=\frac{dA}{\cos\alpha} .\tag{9.2.3}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-factor-inclinacion-6" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
-<div class="para" id="subsec-factor-inclinacion-7">Cuanto más inclinada está la superficie, mayor es el área que hay sobre cada metro cuadrado de suelo. Por eso un terreno en ladera tiene más superficie que la que se mide en el mapa. La fórmula se usa cuando el ángulo se conoce de antemano. En el plano <span class="process-math">\(z=1-x-y\text{,}\)</span> por ejemplo, la normal unitaria es <span class="process-math">\(\langle1,1,1\rangle/\sqrt3\text{,}\)</span> de modo que <span class="process-math">\(\cos\alpha=1/\sqrt3\)</span> y <span class="process-math">\(dS=\sqrt3\,dA\)</span> sin derivar nada.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-factor-inclinacion-7" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-factor-inclinacion-7">Cuanto más inclinada está la superficie, mayor es el área que hay sobre cada metro cuadrado de suelo. Por eso un terreno en ladera tiene más superficie que la que se mide en el mapa. La fórmula se usa cuando el ángulo se conoce de antemano. En el plano <span class="process-math">\(z=1-x-y\text{,}\)</span> por ejemplo, el vector normal unitario es <span class="process-math">\(\langle1,1,1\rangle/\sqrt3\text{,}\)</span> de modo que <span class="process-math">\(\cos\alpha=1/\sqrt3\)</span> y <span class="process-math">\(dS=\sqrt3\,dA\)</span> sin derivar nada.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-factor-inclinacion-7" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Subsección: El factor de inclinación"><a tabindex="-1" href="#subsec-factor-inclinacion" title="Copiar encabezado y enlace permanente para Subsección: El factor de inclinación" aria-label="Copiar encabezado y enlace permanente para Subsección: El factor de inclinación">🔗</a></div>
 </section>
@@ -909,7 +909,7 @@ dS=\frac{dA}{\cos\alpha} .\tag{9.2.3}
 <h2 class="heading hide-type">
 <span class="type">Subsección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">La parametrización no importa</span>
 </h2>
-<div class="para" id="subsec-independencia-superficie-2">Al cambiar los parámetros, el vector normal queda multiplicado por el jacobiano del cambio, y su norma, por el valor absoluto del jacobiano, que es el factor por el que cambian las áreas en el plano de los parámetros. Los dos efectos se compensan, y el elemento de área <span class="process-math">\(dS\)</span> es el mismo.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-independencia-superficie-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-independencia-superficie-2">Al cambiar los parámetros, el vector normal queda multiplicado por el determinante jacobiano del cambio, y su norma, por el valor absoluto del determinante jacobiano, que es el factor por el que cambian las áreas en el plano de los parámetros. Los dos efectos se compensan, y el elemento de área <span class="process-math">\(dS\)</span> es el mismo.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-independencia-superficie-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <article class="proposition theorem-like" id="prop-independencia-superficie"><h3 class="heading">
 <span class="type">Proposición</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.2.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Independencia de la parametrización.</span>
@@ -927,7 +927,7 @@ dS=\frac{dA}{\cos\alpha} .\tag{9.2.3}
 \vPhi^*_s\times\vPhi^*_t=\left(\pd us\pd vt-\pd vs\pd ut\right)\vT_u\times\vT_v=\pd{(u,v)}{(s,t)}\;\vT_u\times\vT_v .\tag{9.2.4}
 \end{equation}
 </div>
-<div class="para">Al tomar normas aparece el valor absoluto del jacobiano, y el teorema de cambio de variables dice que</div>
+<div class="para">Al tomar normas aparece el valor absoluto del determinante jacobiano, y el teorema de cambio de variables dice que</div>
 <div class="displaymath process-math" id="prop-independencia-superficie-3-2-8">
 \begin{equation*}
 \iint_{\cD^*}f(\vPhi^*)\left|\pd{(u,v)}{(s,t)}\right|\norm{\vT_u\times\vT_v}\,ds\,dt=\iint_{\cD}f(\vPhi)\,\norm{\vT_u\times\vT_v}\,du\,dv .
@@ -984,7 +984,7 @@ dS=\frac{dA}{\cos\alpha} .\tag{9.2.3}
 <div class="para" id="ejm-simetria-esfera-3-1">La esfera no cambia al intercambiar los ejes, de modo que las integrales de <span class="process-math">\(x^2\text{,}\)</span> <span class="process-math">\(y^2\)</span> y <span class="process-math">\(z^2\)</span> son iguales. Su suma es <span class="process-math">\(\iint_Sa^2\,dS=a^2\cdot4\pi a^2\text{,}\)</span> y cada una vale <span class="process-math">\(\frac43\pi a^4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-simetria-esfera-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para logical" id="ejm-simetria-esfera-3-2">
-<div class="para">La densidad es <span class="process-math">\(\delta=m/(4\pi a^2)\text{,}\)</span> y el momento respecto del eje <span class="process-math">\(z\)</span> es</div>
+<div class="para">La densidad es <span class="process-math">\(\delta=m/(4\pi a^2)\text{,}\)</span> y el momento de inercia respecto del eje <span class="process-math">\(z\)</span> es</div>
 <div class="displaymath process-math" id="ejm-simetria-esfera-3-2-3">
 \begin{equation*}
 I_z=\iint_S(x^2+y^2)\,\delta\,dS=\frac m{4\pi a^2}\cdot\frac83\pi a^4=\tfrac23ma^2 .
@@ -1081,7 +1081,7 @@ I_z=\iint_S(x^2+y^2)\,\delta\,dS=\frac m{4\pi a^2}\cdot\frac83\pi a^4=\tfrac23ma
 <div class="autopermalink" aria-hidden="true" data-description="Ítem"><a tabindex="-1" href="#subsec-resumen-102-2-1-1" title="Copiar encabezado y enlace permanente para Ítem" aria-label="Copiar encabezado y enlace permanente para Ítem">🔗</a></div>
 </li>
 <li id="subsec-resumen-102-2-1-2">
-<div class="para" id="subsec-resumen-102-2-1-2-1">En una gráfica, <span class="process-math">\(dS=\sqrt{1+g_x^2+g_y^2}\,dA=dA/\cos\alpha\text{,}\)</span> donde <span class="process-math">\(\alpha\)</span> es el ángulo entre la normal y la vertical.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-resumen-102-2-1-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-resumen-102-2-1-2-1">En una gráfica, <span class="process-math">\(dS=\sqrt{1+g_x^2+g_y^2}\,dA=dA/\cos\alpha\text{,}\)</span> donde <span class="process-math">\(\alpha\)</span> es el ángulo entre el vector normal y la vertical.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-resumen-102-2-1-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Ítem"><a tabindex="-1" href="#subsec-resumen-102-2-1-2" title="Copiar encabezado y enlace permanente para Ítem" aria-label="Copiar encabezado y enlace permanente para Ítem">🔗</a></div>
 </li>
@@ -1381,7 +1381,7 @@ I_z=\iint_S(x^2+y^2)\,\delta\,dS=\frac m{4\pi a^2}\cdot\frac83\pi a^4=\tfrac23ma
 <div class="autopermalink" aria-hidden="true" data-description="Grupo de ejercicios 20–23"><a tabindex="-1" href="#ejercicios-102-3-4" title="Copiar encabezado y enlace permanente para Grupo de ejercicios 20–23" aria-label="Copiar encabezado y enlace permanente para Grupo de ejercicios 20–23">🔗</a></div>
 </div>
 <article class="exercise exercise-like" id="ejercicios-102-3-5"><h4 class="heading"><span class="codenumber">24<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
-<div class="para" id="ejercicios-102-3-5-1-1">Calcule de nuevo la integral <span class="process-math">\(\iint_Sz\,dS\)</span> del ejemplo <a href="sec-superficie-escalar.html#ejm-centroide-semiesfera" class="xref" data-knowl="./knowl/xref/ejm-centroide-semiesfera.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 9.2.5: El centroide de un domo">9.2.5</a>, esta vez con la semiesfera como gráfica sobre el disco <span class="process-math">\(x^2+y^2\le a^2\text{.}\)</span> Use <a href="sec-superficie-escalar.html#ec-inclinacion" class="xref" data-knowl="./knowl/xref/ec-inclinacion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación 9.2.3">(9.2.3)</a> y que la normal unitaria es <span class="process-math">\(\vx/a\text{,}\)</span> de modo que <span class="process-math">\(\cos\alpha=z/a\text{.}\)</span> ¿Cuál de los dos caminos es más corto?<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-102-3-5-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="ejercicios-102-3-5-1-1">Calcule de nuevo la integral <span class="process-math">\(\iint_Sz\,dS\)</span> del ejemplo <a href="sec-superficie-escalar.html#ejm-centroide-semiesfera" class="xref" data-knowl="./knowl/xref/ejm-centroide-semiesfera.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejemplo 9.2.5: El centroide de un domo">9.2.5</a>, esta vez con la semiesfera como gráfica sobre el disco <span class="process-math">\(x^2+y^2\le a^2\text{.}\)</span> Use <a href="sec-superficie-escalar.html#ec-inclinacion" class="xref" data-knowl="./knowl/xref/ec-inclinacion.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación 9.2.3">(9.2.3)</a> y que el vector normal unitario es <span class="process-math">\(\vx/a\text{,}\)</span> de modo que <span class="process-math">\(\cos\alpha=z/a\text{.}\)</span> ¿Cuál de los dos caminos es más corto?<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-102-3-5-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Ejercicio 24"><a tabindex="-1" href="#ejercicios-102-3-5" title="Copiar encabezado y enlace permanente para Ejercicio 24" aria-label="Copiar encabezado y enlace permanente para Ejercicio 24">🔗</a></div>
 </article>
@@ -1543,7 +1543,7 @@ I_z=\iint_S(x^2+y^2)\,\delta\,dS=\frac m{4\pi a^2}\cdot\frac83\pi a^4=\tfrac23ma
 \iint_S\frac{dS}d=2\pi a^2\int_0^\pi\frac{\sen\varphi\,d\varphi}{\sqrt{a^2+R^2-2aR\cos\varphi}}=\frac{2\pi a}R\Bigl[\sqrt{a^2+R^2-2aR\cos\varphi}\Bigr]_0^\pi .
 \end{equation*}
 </div>
-<div class="para">El corchete es <span class="process-math">\((a+R)-\abs{a-R}\text{.}\)</span> Si <span class="process-math">\(R\gt a\)</span> la integral es <span class="process-math">\(4\pi a^2/R\text{,}\)</span> y si <span class="process-math">\(R\lt a\)</span> es <span class="process-math">\(4\pi a\text{.}\)</span> Se multiplica por <span class="process-math">\(-G\delta=-GM/(4\pi a^2)\text{.}\)</span> Dentro del cascarón el potencial es constante, y no hay fuerza.</div>
+<div class="para">El corchete es <span class="process-math">\((a+R)-\abs{a-R}\text{.}\)</span> Si <span class="process-math">\(R\gt a\)</span> la integral es <span class="process-math">\(4\pi a^2/R\text{,}\)</span> y si <span class="process-math">\(R\lt a\)</span> es <span class="process-math">\(4\pi a\text{.}\)</span> Se multiplica por <span class="process-math">\(-G\delta=-GM/(4\pi a^2)\text{.}\)</span> Dentro del cascarón el potencial gravitacional es constante, y no hay fuerza.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-102-4-3-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solución 39.1"><a tabindex="-1" href="#ejercicios-102-4-3-2" title="Copiar encabezado y enlace permanente para Solución 39.1" aria-label="Copiar encabezado y enlace permanente para Solución 39.1">🔗</a></div>

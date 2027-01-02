@@ -20,7 +20,7 @@
   });
   A.retos([
     { texto: "Duplique las áreas sin usar ceros en la matriz.", listo: v => Math.abs(Math.abs(v.det) - 2) < 1e-9 && v.a && v.b && v.c && v.d, bien: "El valor absoluto del determinante es 2. Todas las regiones, no solo el cuadrado, duplican su área." },
-    { texto: "Aplaste el círculo hasta que quede un segmento, sin anular toda la matriz.", listo: v => v.det === 0 && (v.a || v.b || v.c || v.d), bien: "El determinante es cero. Las columnas son paralelas y la transformación no tiene inversa." },
+    { texto: "Aplaste el círculo hasta que quede un segmento, sin anular toda la matriz.", listo: v => v.det === 0 && (v.a || v.b || v.c || v.d), bien: "El determinante es cero. Las columnas son paralelas y la transformación no tiene transformación inversa." },
     { texto: "Con la segunda fila igual a 0.5, 1.5 y la primera igual a 1.5, 0.5, gire <b>v</b> hasta que su imagen apunte en la misma dirección que <b>v</b>.", listo: v => v.a === 1.5 && v.b === 0.5 && v.c === 0.5 && v.d === 1.5 && Math.abs(v.cruz) < 1e-9 && v.m > 0, bien: v => `Ese <b>v</b> es un vector propio, y su imagen es ${num(v.m)} veces <b>v</b>. Hay otro en la dirección perpendicular.` }
   ]);
 })();

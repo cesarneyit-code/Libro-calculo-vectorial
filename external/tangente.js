@@ -7,7 +7,7 @@
     silla: { f: (x, y) => 1.3 + 0.4 * (x * x - y * y), g: (x, y) => [0.8 * x, -0.8 * y] },
     cono: { f: (x, y) => 2 - 0.9 * Math.hypot(x, y), g: (x, y) => { const r = Math.hypot(x, y); return r > 1e-9 ? [-0.9 * x / r, -0.9 * y / r] : null; } }
   };
-  A.opciones("s", "Superficie", [["cumbre", "Cumbre"], ["silla", "Silla"], ["cono", "Cono"]], "cumbre");
+  A.opciones("s", "Superficie", [["cumbre", "Cumbre"], ["silla", "Silla de montar"], ["cono", "Cono"]], "cumbre");
   A.deslizador("x", "<i>x</i><sub>0</sub>", -1.2, 1.2, 0.1, 0.8, v => num(v, 1));
   A.deslizador("y", "<i>y</i><sub>0</sub>", -1.2, 1.2, 0.1, 0.6, v => num(v, 1));
   A.deslizador("h", "Distancia <i>d</i>", 0.05, 0.8, 0.05, 0.6);
@@ -28,12 +28,12 @@
       const e = Math.max(...Array.from({ length: 72 }, (_, k) => { const a = x0 + h * Math.cos(k * Math.PI / 36), b = y0 + h * Math.sin(k * Math.PI / 36); return Math.abs(F.f(a, b) - T(a, b)); }));
       v.c = e / h;
       A.lectura(`Las pendientes son <i>f<sub>x</sub></i> = <b>${num(g[0])}</b> y <i>f<sub>y</sub></i> = <b>${num(g[1])}</b>, y el gradiente, en rojo, es ⟨${num(g[0])}, ${num(g[1])}⟩.<br>A distancia <i>d</i> = ${num(h)} del punto, el mayor error del plano es <b>${num(e, 3)}</b>. Dividido por <i>d</i>, es <b>${num(e / h, 3)}</b>. Arrastre el dibujo para girarlo.`);
-    } else { v.c = null; A.lectura("En el vértice del cono no existen las parciales. La pendiente cambia de signo al cruzarlo, y ningún plano se parece a la superficie cerca de él."); }
+    } else { v.c = null; A.lectura("En el vértice del cono no existen las derivadas parciales. La pendiente cambia de signo al cruzarlo, y ningún plano se parece a la superficie cerca de él."); }
     return s + V.punto([x0, y0, z0]);
   });
   A.retos([
     { texto: "En la cumbre, lleve el punto al lugar donde el plano tangente es horizontal.", listo: v => v.s === "cumbre" && v.g && Math.hypot(...v.g) < 0.01, bien: "Las dos pendientes son cero, y el gradiente también." },
-    { texto: "En la silla, acerque <i>d</i> a cero. ¿Qué pasa con el error dividido por <i>d</i>?", opciones: [["Tiende a cero", true, "Correcto. El error es mucho menor que la distancia. Eso es ser diferenciable."], ["Se queda igual", false, "Mire la lectura mientras reduce <i>d</i>."], ["Crece", false, "Reduzca <i>d</i> paso a paso y compare los valores."]] },
+    { texto: "En la silla de montar, acerque <i>d</i> a cero. ¿Qué pasa con el error dividido por <i>d</i>?", opciones: [["Tiende a cero", true, "Correcto. El error es mucho menor que la distancia. Eso es ser diferenciable."], ["Se queda igual", false, "Mire la lectura mientras reduce <i>d</i>."], ["Crece", false, "Reduzca <i>d</i> paso a paso y compare los valores."]] },
     { texto: "Busque una superficie y un punto sin plano tangente.", listo: v => v.s === "cono" && !v.g, bien: "Es el vértice del cono. Por más que se acerque, la punta sigue siendo una punta." }
   ]);
 })();

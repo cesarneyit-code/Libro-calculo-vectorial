@@ -277,7 +277,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="sec-multiplicadores.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Extremos restringidos y multiplicadores de Lagrange</span></a></div>
 <ul id="ptx-toc-group-sec-multiplicadores" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-una-restriccion" class="internal"><span class="title">Una restricción</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador de Lagrange</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-interior-frontera" class="internal"><span class="title">Regiones con interior y frontera</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-dos-restricciones" class="internal"><span class="title">Dos restricciones</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-resumen-51" class="internal"><span class="title">Resumen</span></a></div></li>
@@ -596,7 +596,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="ap-matrices.html" class="internal"><span class="codenumber">A.4</span> <span class="title">Matrices</span></a></div>
 <ul id="ptx-toc-group-ap-matrices" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-producto-matrices" class="internal"><span class="title">El producto</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Transpuesta e inversa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Matriz transpuesta y matriz inversa</span></a></div></li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-matrices.html#ejercicios-a3" class="internal"><span class="title">Ejercicios</span></a></div></li>
 </ul>
 </li>
@@ -728,7 +728,7 @@ eBookConfig.runestone_version = 'dev';
 \vPhi(u,v)=\bigl(x(u,v),\,y(u,v),\,z(u,v)\bigr).\tag{9.1.1}
 \end{equation}
 </div>
-<div class="para">Su imagen <span class="process-math">\(S=\vPhi(\cD)\)</span> es la <dfn class="terminology">superficie</dfn>, y <span class="process-math">\(\vPhi\)</span> es una <dfn class="terminology">parametrización</dfn> de <span class="process-math">\(S\text{.}\)</span> Decimos que <span class="process-math">\(\vPhi\)</span> es de clase <span class="process-math">\(C^1\)</span> si lo es en un abierto que contiene a <span class="process-math">\(\cD\text{.}\)</span>
+<div class="para">Su imagen <span class="process-math">\(S=\vPhi(\cD)\)</span> es la <dfn class="terminology">superficie</dfn>, y <span class="process-math">\(\vPhi\)</span> es una <dfn class="terminology">parametrización</dfn> de <span class="process-math">\(S\text{.}\)</span> Decimos que <span class="process-math">\(\vPhi\)</span> es de clase <span class="process-math">\(C^1\)</span> si lo es en un conjunto abierto que contiene a <span class="process-math">\(\cD\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#def-superficie-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
@@ -756,7 +756,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="para" id="ejm-parametrizaciones-3-2">(a) <span class="process-math">\(\vPhi(x,y)=(x,\,y,\,f(x,y))\text{,}\)</span> con <span class="process-math">\((x,y)\in\cD\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-parametrizaciones-3-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para logical" id="ejm-parametrizaciones-3-3">
-<div class="para">(b) En cilíndricas <span class="process-math">\(r=a\)</span> es constante, y resulta</div>
+<div class="para">(b) En coordenadas cilíndricas <span class="process-math">\(r=a\)</span> es constante, y resulta</div>
 <div class="displaymath process-math" id="ejm-parametrizaciones-3-3-2">
 \begin{equation*}
 \vPhi(\theta,z)=(a\cos\theta,\,a\sen\theta,\,z),\qquad 0\le\theta\le2\pi,\quad 0\le z\le H .
@@ -765,7 +765,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-parametrizaciones-3-3" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para logical" id="ejm-parametrizaciones-3-4">
-<div class="para">(c) En esféricas <span class="process-math">\(\rho=a\)</span> es constante, y resulta</div>
+<div class="para">(c) En coordenadas esféricas <span class="process-math">\(\rho=a\)</span> es constante, y resulta</div>
 <div class="displaymath process-math" id="ejm-parametrizaciones-3-4-2">
 \begin{equation*}
 \vPhi(\varphi,\theta)=(a\sen\varphi\cos\theta,\,a\sen\varphi\sen\theta,\,a\cos\varphi),\qquad 0\le\varphi\le\pi,\quad 0\le\theta\le2\pi .
@@ -774,7 +774,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejm-parametrizaciones-3-4" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para logical" id="ejm-parametrizaciones-3-5">
-<div class="para">(d) En cilíndricas <span class="process-math">\(z=r\text{,}\)</span> y resulta</div>
+<div class="para">(d) En coordenadas cilíndricas <span class="process-math">\(z=r\text{,}\)</span> y resulta</div>
 <div class="displaymath process-math" id="ejm-parametrizaciones-3-5-2">
 \begin{equation*}
 \vPhi(r,\theta)=(r\cos\theta,\,r\sen\theta,\,r),\qquad 0\le r\le H,\quad 0\le\theta\le2\pi .
@@ -1058,7 +1058,7 @@ A=\int_0^{2\pi}\int_0^\pi a^2\sen\varphi\,d\varphi\,d\theta=2\pi a^2\cdot2=4\pi 
 <span class="type">Proposición</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Área de una gráfica.</span>
 </h3>
 <div class="para logical" id="prop-area-grafica-2-1">
-<div class="para">Si <span class="process-math">\(f\)</span> es de clase <span class="process-math">\(C^1\)</span> en un abierto que contiene a <span class="process-math">\(\cD\text{,}\)</span> el área de su gráfica sobre <span class="process-math">\(\cD\)</span> es</div>
+<div class="para">Si <span class="process-math">\(f\)</span> es de clase <span class="process-math">\(C^1\)</span> en un conjunto abierto que contiene a <span class="process-math">\(\cD\text{,}\)</span> el área de su gráfica sobre <span class="process-math">\(\cD\)</span> es</div>
 <div class="displaymath process-math" id="ec-area-grafica">
 \begin{equation}
 A=\iint_{\cD}\sqrt{1+f_x^2+f_y^2}\,dA .\tag{9.1.6}
@@ -1073,7 +1073,7 @@ A=\iint_{\cD}\sqrt{1+f_x^2+f_y^2}\,dA .\tag{9.1.6}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Demostración 9.1.10.1"><a tabindex="-1" href="#prop-area-grafica-3" title="Copiar encabezado y enlace permanente para Demostración 9.1.10.1" aria-label="Copiar encabezado y enlace permanente para Demostración 9.1.10.1">🔗</a></div>
 </article>
-<div class="para" id="subsec-area-superficie-9">El número <span class="process-math">\(1\)</span> de la raíz es la parte horizontal. Si la gráfica es horizontal, <span class="process-math">\(f_x=f_y=0\)</span> y el área es la de <span class="process-math">\(\cD\text{.}\)</span> Cuanto más empinada es, mayores son las parciales y mayor es el área respecto de su sombra.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-area-superficie-9" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-area-superficie-9">El número <span class="process-math">\(1\)</span> de la raíz es la parte horizontal. Si la gráfica es horizontal, <span class="process-math">\(f_x=f_y=0\)</span> y el área es la de <span class="process-math">\(\cD\text{.}\)</span> Cuanto más empinada es, mayores son las derivadas parciales y mayor es el área respecto de su sombra.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-area-superficie-9" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <article class="example example-like" id="ejm-area-paraboloide"><h3 class="heading">
 <span class="type">Ejemplo</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Una antena parabólica.</span>
@@ -1085,7 +1085,7 @@ A=\iint_{\cD}\sqrt{1+f_x^2+f_y^2}\,dA .\tag{9.1.6}
 <span class="type">Solución</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
 <div class="para logical" id="ejm-area-paraboloide-3-1">
-<div class="para">Aquí <span class="process-math">\(f_x=\frac x2\text{,}\)</span> <span class="process-math">\(f_y=\frac y2\)</span> y <span class="process-math">\(\sqrt{1+f_x^2+f_y^2}=\sqrt{1+\frac{r^2}4}\text{.}\)</span> En polares,</div>
+<div class="para">Aquí <span class="process-math">\(f_x=\frac x2\text{,}\)</span> <span class="process-math">\(f_y=\frac y2\)</span> y <span class="process-math">\(\sqrt{1+f_x^2+f_y^2}=\sqrt{1+\frac{r^2}4}\text{.}\)</span> En coordenadas polares,</div>
 <div class="displaymath process-math" id="ejm-area-paraboloide-3-1-4">
 \begin{equation*}
 A=\int_0^{2\pi}\int_0^2\sqrt{1+\tfrac{r^2}4}\;r\,dr\,d\theta=2\pi\left[\tfrac43\left(1+\tfrac{r^2}4\right)^{3/2}\right]_0^2=\tfrac{8\pi}3\left(2\sqrt2-1\right)\approx15.3\text{ m}^2 .

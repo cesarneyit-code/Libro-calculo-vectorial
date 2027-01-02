@@ -277,7 +277,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="sec-multiplicadores.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Extremos restringidos y multiplicadores de Lagrange</span></a></div>
 <ul id="ptx-toc-group-sec-multiplicadores" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-una-restriccion" class="internal"><span class="title">Una restricción</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador de Lagrange</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-interior-frontera" class="internal"><span class="title">Regiones con interior y frontera</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-dos-restricciones" class="internal"><span class="title">Dos restricciones</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-resumen-51" class="internal"><span class="title">Resumen</span></a></div></li>
@@ -596,7 +596,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="ap-matrices.html" class="internal"><span class="codenumber">A.4</span> <span class="title">Matrices</span></a></div>
 <ul id="ptx-toc-group-ap-matrices" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-producto-matrices" class="internal"><span class="title">El producto</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Transpuesta e inversa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Matriz transpuesta y matriz inversa</span></a></div></li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-matrices.html#ejercicios-a3" class="internal"><span class="title">Ejercicios</span></a></div></li>
 </ul>
 </li>
@@ -918,7 +918,7 @@ eBookConfig.runestone_version = 'dev';
 \pd Qx-\pd Py
 \end{equation*}
 </div>
-<div class="para">es el <dfn class="terminology">rotacional escalar</dfn> del campo. Es justamente la cantidad que se anula cuando <span class="process-math">\(\langle P,Q\rangle\)</span> es un gradiente.</div>
+<div class="para">es el <dfn class="terminology">rotacional escalar</dfn> del campo. Es justamente la cantidad que se anula cuando <span class="process-math">\(\langle P,Q\rangle\)</span> es un campo gradiente.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-rotacional-6" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para logical" id="subsec-rotacional-7">
@@ -1012,12 +1012,12 @@ eBookConfig.runestone_version = 'dev';
 <h2 class="heading hide-type">
 <span class="type">Subsección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Dos identidades</span>
 </h2>
-<div class="para" id="subsec-identidades-2">Al aplicar el rotacional a un gradiente, o la divergencia a un rotacional, aparecen parciales mixtas. Cada una sale dos veces, con signos contrarios, y todo se cancela.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-identidades-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-identidades-2">Al aplicar el rotacional a un gradiente, o la divergencia a un rotacional, aparecen derivadas parciales mixtas. Cada una sale dos veces, con signos contrarios, y todo se cancela.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-identidades-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <article class="theorem theorem-like" id="teo-identidades"><h3 class="heading">
 <span class="type">Teorema</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.3.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Rotacional de un gradiente y divergencia de un rotacional.</span>
 </h3>
-<div class="para" id="teo-identidades-2-1">En un abierto de <span class="process-math">\(\R^3\)</span> se cumple lo siguiente.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-identidades-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="teo-identidades-2-1">En un conjunto abierto de <span class="process-math">\(\R^3\)</span> se cumple lo siguiente.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-identidades-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div> 
 <div class="para logical" id="teo-identidades-2-2">
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="teo-identidades-2-2-1">
@@ -1037,7 +1037,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="autopermalink" aria-hidden="true" data-description="Teorema 5.3.9: Rotacional de un gradiente y divergencia de un rotacional"><a tabindex="-1" href="#teo-identidades" title="Copiar encabezado y enlace permanente para Teorema 5.3.9: Rotacional de un gradiente y divergencia de un rotacional" aria-label="Copiar encabezado y enlace permanente para Teorema 5.3.9: Rotacional de un gradiente y divergencia de un rotacional">🔗</a></div>
 </article>
 <article class="proof" id="teo-identidades-3"><h3 class="heading"><span class="type">Demostración<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
-<div class="para" id="teo-identidades-3-1">(a) La primera componente de <span class="process-math">\(\nabla\times\nabla f\)</span> es <span class="process-math">\(\pd{}y\pd fz-\pd{}z\pd fy=0\text{,}\)</span> por la igualdad de las parciales mixtas. Las otras dos se anulan por la misma razón.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-identidades-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="teo-identidades-3-1">(a) La primera componente de <span class="process-math">\(\nabla\times\nabla f\)</span> es <span class="process-math">\(\pd{}y\pd fz-\pd{}z\pd fy=0\text{,}\)</span> por la igualdad de las derivadas parciales mixtas. Las otras dos se anulan por la misma razón.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-identidades-3-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para logical" id="teo-identidades-3-2">
 <div class="para">(b) Al derivar cada componente de <a href="sec-divergencia-rotacional.html#ec-rotacional" class="xref" data-knowl="./knowl/xref/ec-rotacional.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ecuación 5.3.2">(5.3.2)</a> y sumar,</div>
@@ -1046,14 +1046,14 @@ eBookConfig.runestone_version = 'dev';
 \pdm Rxy-\pdm Qxz+\pdm Pyz-\pdm Ryx+\pdm Qzx-\pdm Pzy=0,
 \end{equation*}
 </div>
-<div class="para">porque, por la igualdad de las parciales mixtas, los términos se cancelan por parejas.</div>
+<div class="para">porque, por la igualdad de las derivadas parciales mixtas, los términos se cancelan por parejas.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-identidades-3-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Demostración 5.3.9.1"><a tabindex="-1" href="#teo-identidades-3" title="Copiar encabezado y enlace permanente para Demostración 5.3.9.1" aria-label="Copiar encabezado y enlace permanente para Demostración 5.3.9.1">🔗</a></div>
 </article>
 <div class="para" id="subsec-identidades-4">La primera identidad tiene una lectura sencilla. Un gradiente señala siempre hacia arriba en una superficie. Para que una ruedita girara en él, tendría que haber un camino cerrado muy pequeño que subiera todo el tiempo, y eso no existe. La segunda dice que un campo que describe giros no tiene fuentes. El campo del giro entra en cada región tanto como sale.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-identidades-4" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
-<div class="para" id="subsec-identidades-5">Las dos identidades recuerdan las del producto cruz, <span class="process-math">\(\va\times\va=\vzero\)</span> y <span class="process-math">\(\va\cdot(\va\times\vb)=0\text{.}\)</span> Sirven para descartar, porque un campo con rotacional no nulo no es un gradiente, y un campo con divergencia no nula no es el rotacional de otro.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-identidades-5" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-identidades-5">Las dos identidades recuerdan las del producto cruz, <span class="process-math">\(\va\times\va=\vzero\)</span> y <span class="process-math">\(\va\cdot(\va\times\vb)=0\text{.}\)</span> Sirven para descartar, porque un campo con rotacional no nulo no es un campo gradiente, y un campo con divergencia no nula no es el rotacional de otro.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-identidades-5" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <article class="example example-like" id="ejm-descartar"><h3 class="heading">
 <span class="type">Ejemplo</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.3.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Descartar.</span>
@@ -1071,7 +1071,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="autopermalink" aria-hidden="true" data-description="Ejemplo 5.3.10: Descartar"><a tabindex="-1" href="#ejm-descartar" title="Copiar encabezado y enlace permanente para Ejemplo 5.3.10: Descartar" aria-label="Copiar encabezado y enlace permanente para Ejemplo 5.3.10: Descartar">🔗</a></div>
 </article>
 <div class="para logical" id="subsec-identidades-7">
-<div class="para">La divergencia de un gradiente, en cambio, no tiene por qué ser cero. Es la suma de las segundas parciales,</div>
+<div class="para">La divergencia de un gradiente, en cambio, no tiene por qué ser cero. Es la suma de las derivadas parciales segundas,</div>
 <div class="displaymath process-math" id="subsec-identidades-7-1">
 \begin{equation*}
 \nabla^2f=\dive(\nabla f)=\pdd fx+\pdd fy+\pdd fz,
@@ -1090,7 +1090,7 @@ eBookConfig.runestone_version = 'dev';
 \dive(f\vF)=f\,\dive\vF+\nabla f\cdot\vF,\qquad\rot(f\vF)=f\,\rot\vF+\nabla f\times\vF .\tag{5.3.3}
 \end{equation}
 </div>
-<div class="para">Las dos salen de aplicar la regla del producto a cada parcial (ejercicio <a href="sec-divergencia-rotacional.html#ej-reglas-nabla" class="xref" data-knowl="./knowl/xref/ej-reglas-nabla.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 36">36</a>).</div>
+<div class="para">Las dos salen de aplicar la regla del producto a cada derivada parcial (ejercicio <a href="sec-divergencia-rotacional.html#ej-reglas-nabla" class="xref" data-knowl="./knowl/xref/ej-reglas-nabla.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 36">36</a>).</div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-identidades-10" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <article class="warning remark-like" id="hip-tipos"><h3 class="heading">
@@ -1113,7 +1113,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="para" id="comp-divergencia-rotacional-3-3-1-1-1"><span class="process-math">\(\dive(\rot\vF)\)</span></div>
 </li>
 <li data-component="feedback" id="rs-comp-divergencia-rotacional-3_opt_a">
-<div class="para" id="comp-divergencia-rotacional-3-3-1-2-1">El rotacional es un campo, su divergencia es una función, y las parciales mixtas se cancelan.</div>
+<div class="para" id="comp-divergencia-rotacional-3-3-1-2-1">El rotacional es un campo, su divergencia es una función, y las derivadas parciales mixtas se cancelan.</div>
 </li>
 <li data-component="answer" id="rs-comp-divergencia-rotacional-3_opt_b">
 <div class="para" id="comp-divergencia-rotacional-3-3-2-1-1"><span class="process-math">\(\rot(\dive\vF)\)</span></div>
@@ -1365,7 +1365,7 @@ eBookConfig.runestone_version = 'dev';
 </div>
 <div class="exercisegroup" id="ejercicios-63-3-4">
 <div class="introduction" id="ejercicios-63-3-4-1">
-<div class="para" id="ejercicios-63-3-4-1-1">Diga si el campo puede ser un gradiente. Si lo es, halle una función potencial.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-63-3-4-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="ejercicios-63-3-4-1-1">Diga si el campo puede ser un campo gradiente. Si lo es, halle una función potencial.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-63-3-4-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 </div>
 <div class="exercisegroup-exercises cols2 multicolumn">

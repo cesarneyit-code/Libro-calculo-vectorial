@@ -277,7 +277,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="sec-multiplicadores.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Extremos restringidos y multiplicadores de Lagrange</span></a></div>
 <ul id="ptx-toc-group-sec-multiplicadores" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-una-restriccion" class="internal"><span class="title">Una restricción</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-significado-lambda" class="internal"><span class="title">Qué mide el multiplicador de Lagrange</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-interior-frontera" class="internal"><span class="title">Regiones con interior y frontera</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-dos-restricciones" class="internal"><span class="title">Dos restricciones</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-multiplicadores.html#subsec-resumen-51" class="internal"><span class="title">Resumen</span></a></div></li>
@@ -596,7 +596,7 @@ eBookConfig.runestone_version = 'dev';
 <div class="toc-title-box"><a href="ap-matrices.html" class="internal"><span class="codenumber">A.4</span> <span class="title">Matrices</span></a></div>
 <ul id="ptx-toc-group-ap-matrices" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-producto-matrices" class="internal"><span class="title">El producto</span></a></div></li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Transpuesta e inversa</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="ap-matrices.html#subsec-ap-inversa" class="internal"><span class="title">Matriz transpuesta y matriz inversa</span></a></div></li>
 <li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ap-matrices.html#ejercicios-a3" class="internal"><span class="title">Ejercicios</span></a></div></li>
 </ul>
 </li>
@@ -730,14 +730,14 @@ eBookConfig.runestone_version = 'dev';
 \pdd fx=\pd{}x\left(\pd fx\right),\qquad \pdd fy=\pd{}y\left(\pd fy\right),\qquad \pdm fyx=\pd{}y\left(\pd fx\right),\qquad \pdm fxy=\pd{}x\left(\pd fy\right).
 \end{equation*}
 </div>
-<div class="para">Las dos últimas se llaman <dfn class="terminology">mixtas</dfn>. Con subíndices, <span class="process-math">\(f_{xy}=(f_x)_y\)</span> indica que se deriva primero respecto de <span class="process-math">\(x\text{.}\)</span> Una función es <dfn class="terminology">de clase <span class="process-math">\(C^2\)</span></dfn> si sus derivadas parciales de primer y segundo orden existen y son continuas; de clase <span class="process-math">\(C^k\text{,}\)</span> si lo son todas hasta el orden <span class="process-math">\(k\text{.}\)</span>
+<div class="para">Las dos últimas se llaman <dfn class="terminology">derivadas parciales mixtas</dfn>. Con subíndices, <span class="process-math">\(f_{xy}=(f_x)_y\)</span> indica que se deriva primero respecto de <span class="process-math">\(x\text{.}\)</span> Una función es <dfn class="terminology">de clase <span class="process-math">\(C^2\)</span></dfn> si sus derivadas parciales de primer y segundo orden existen y son continuas; de clase <span class="process-math">\(C^k\text{,}\)</span> si lo son todas hasta el orden <span class="process-math">\(k\text{.}\)</span>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-iteradas-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="para" id="subsec-iteradas-3">¿Qué mide cada una? La primera derivada es una pendiente, y la segunda dice cómo cambia esa pendiente. Al avanzar en la dirección de <span class="process-math">\(x\text{,}\)</span> si <span class="process-math">\(f_{xx}\)</span> es positiva la pendiente aumenta y la traza se curva hacia arriba, como en el primer dibujo. En el segundo, <span class="process-math">\(f_{yy}\)</span> es negativa y la traza en la dirección de <span class="process-math">\(y\)</span> se curva hacia abajo.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-iteradas-3" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="image-box" style="width: 91%; margin-left: 4.5%; margin-right: 4.5%;"><span data-escena="gen-segundas" role="img" aria-label="Lo que miden las segundas derivadas. La traza en una dirección se curva hacia arriba, en la otra se curva hacia abajo, y en la tercera superficie las trazas son rectas cuya pendiente cambia de una a otra."></span></div>
-<div class="para" id="subsec-iteradas-5">Las mixtas miden algo distinto. En el tercer dibujo las trazas en la dirección de <span class="process-math">\(x\)</span> son rectas, así que ninguna se curva. Lo que cambia es la pendiente de una traza a otra. Al aumentar <span class="process-math">\(y\text{,}\)</span> la recta gira y su pendiente <span class="process-math">\(f_x\)</span> crece. Esa es la información de <span class="process-math">\(f_{xy}\text{,}\)</span> cómo cambia la pendiente en una dirección cuando uno se mueve en la otra. Una superficie con <span class="process-math">\(f_{xy}\neq0\)</span> está <em class="emphasis">torcida</em>, como una lámina a la que se le levantan dos esquinas opuestas.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-iteradas-5" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-iteradas-5">Las derivadas parciales mixtas miden algo distinto. En el tercer dibujo las trazas en la dirección de <span class="process-math">\(x\)</span> son rectas, así que ninguna se curva. Lo que cambia es la pendiente de una traza a otra. Al aumentar <span class="process-math">\(y\text{,}\)</span> la recta gira y su pendiente <span class="process-math">\(f_x\)</span> crece. Esa es la información de <span class="process-math">\(f_{xy}\text{,}\)</span> cómo cambia la pendiente en una dirección cuando uno se mueve en la otra. Una superficie con <span class="process-math">\(f_{xy}\neq0\)</span> está <em class="emphasis">torcida</em>, como una lámina a la que se le levantan dos esquinas opuestas.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-iteradas-5" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <article class="example example-like" id="ejm-segundas"><h3 class="heading">
 <span class="type">Ejemplo</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
@@ -749,7 +749,7 @@ eBookConfig.runestone_version = 'dev';
 <span class="type">Solución</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
 <div class="para logical" id="ejm-segundas-2-1">
-<div class="para">Las primeras son <span class="process-math">\(f_x=3x^2y^2+ye^{xy}\)</span> y <span class="process-math">\(f_y=2x^3y+xe^{xy}\text{.}\)</span> Las segundas son</div>
+<div class="para">Las derivadas parciales de primer orden son <span class="process-math">\(f_x=3x^2y^2+ye^{xy}\)</span> y <span class="process-math">\(f_y=2x^3y+xe^{xy}\text{.}\)</span> Las de segundo orden son</div>
 <div class="displaymath process-math" id="ejm-segundas-2-1-3">
 \begin{equation*}
 \begin{aligned}f_{xx}\amp =6xy^2+y^2e^{xy},\amp  f_{yy}\amp =2x^3+x^2e^{xy},\\ f_{xy}\amp =6x^2y+(1+xy)e^{xy},\amp  f_{yx}\amp =6x^2y+(1+xy)e^{xy}.\end{aligned}
@@ -776,10 +776,10 @@ S=f(x_0+h,y_0+k)-f(x_0+h,y_0)-f(x_0,y_0+k)+f(x_0,y_0) .
 <figcaption><span class="type">Figura</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Los signos con los que aparecen en <span class="process-math">\(S\)</span> los valores de <span class="process-math">\(f\)</span> en los vértices. La expresión es la misma si se restan primero los lados verticales o primero los horizontales.<div class="autopermalink" aria-hidden="true" data-description="Figura 3.1"><a tabindex="-1" href="#fig-mixtas" title="Copiar encabezado y enlace permanente para Figura 3.1" aria-label="Copiar encabezado y enlace permanente para Figura 3.1">🔗</a></div></figcaption>
 </figure>
 <article class="theorem theorem-like" id="teo-mixtas"><h3 class="heading">
-<span class="type">Teorema</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Igualdad de las parciales mixtas.</span>
+<span class="type">Teorema</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Igualdad de las derivadas parciales mixtas.</span>
 </h3>
 <div class="para logical" id="teo-mixtas-2-1">
-<div class="para">Si <span class="process-math">\(f:U\subset\R^2\to\R\)</span> es de clase <span class="process-math">\(C^2\)</span> en el abierto <span class="process-math">\(U\text{,}\)</span> entonces</div>
+<div class="para">Si <span class="process-math">\(f:U\subset\R^2\to\R\)</span> es de clase <span class="process-math">\(C^2\)</span> en el conjunto abierto <span class="process-math">\(U\text{,}\)</span> entonces</div>
 <div class="displaymath process-math" id="teo-mixtas-2-1-5">
 \begin{equation*}
 \pdm fxy=\pdm fyx .
@@ -789,7 +789,7 @@ S=f(x_0+h,y_0+k)-f(x_0+h,y_0)-f(x_0,y_0+k)+f(x_0,y_0) .
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#teo-mixtas-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Teorema 3.1.2: Igualdad de las parciales mixtas"><a tabindex="-1" href="#teo-mixtas" title="Copiar encabezado y enlace permanente para Teorema 3.1.2: Igualdad de las parciales mixtas" aria-label="Copiar encabezado y enlace permanente para Teorema 3.1.2: Igualdad de las parciales mixtas">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Teorema 3.1.2: Igualdad de las derivadas parciales mixtas"><a tabindex="-1" href="#teo-mixtas" title="Copiar encabezado y enlace permanente para Teorema 3.1.2: Igualdad de las derivadas parciales mixtas" aria-label="Copiar encabezado y enlace permanente para Teorema 3.1.2: Igualdad de las derivadas parciales mixtas">🔗</a></div>
 </article>
 <details class="proof segunda" id="teo-mixtas-3"><summary>Demostración, para una segunda lectura</summary>
 <div class="para logical" id="teo-mixtas-3-2">
@@ -812,7 +812,7 @@ S=g'(a)\,h=\bigl[f_x(a,y_0+k)-f_x(a,y_0)\bigr]h .
 <article class="warning remark-like" id="hip-mixtas"><h3 class="heading">
 <span class="type">Advertencia</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">La continuidad hace falta.</span>
 </h3>
-<div class="para" id="hip-mixtas-2">La función <span class="process-math">\(f(x,y)=\dfrac{xy(x^2-y^2)}{x^2+y^2}\text{,}\)</span> con <span class="process-math">\(f(0,0)=0\text{,}\)</span> tiene parciales mixtas en el origen, pero <span class="process-math">\(f_{xy}(0,0)=-1\)</span> y <span class="process-math">\(f_{yx}(0,0)=1\)</span> (ejercicio <a href="sec-taylor.html#ej-mixtas-distintas" class="xref" data-knowl="./knowl/xref/ej-mixtas-distintas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 38">38</a>). El teorema no falla, porque esas derivadas no son continuas en el origen. Con las funciones que dan las fórmulas usuales no hay que preocuparse.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#hip-mixtas-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="hip-mixtas-2">La función <span class="process-math">\(f(x,y)=\dfrac{xy(x^2-y^2)}{x^2+y^2}\text{,}\)</span> con <span class="process-math">\(f(0,0)=0\text{,}\)</span> tiene derivadas parciales mixtas en el origen, pero <span class="process-math">\(f_{xy}(0,0)=-1\)</span> y <span class="process-math">\(f_{yx}(0,0)=1\)</span> (ejercicio <a href="sec-taylor.html#ej-mixtas-distintas" class="xref" data-knowl="./knowl/xref/ej-mixtas-distintas.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Ejercicio 38">38</a>). El teorema no falla, porque esas derivadas no son continuas en el origen. Con las funciones que dan las fórmulas usuales no hay que preocuparse.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#hip-mixtas-2" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Advertencia 3.1.3: La continuidad hace falta"><a tabindex="-1" href="#hip-mixtas" title="Copiar encabezado y enlace permanente para Advertencia 3.1.3: La continuidad hace falta" aria-label="Copiar encabezado y enlace permanente para Advertencia 3.1.3: La continuidad hace falta">🔗</a></div>
 </article>
@@ -880,7 +880,7 @@ S=g'(a)\,h=\bigl[f_x(a,y_0+k)-f_x(a,y_0)\bigr]h .
 <span class="type">Subsección</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">La expansión de segundo orden</span>
 </h2>
 <div class="para logical" id="subsec-expansion-taylor-2">
-<div class="para">Recordemos la expansión de Taylor de una variable (teorema <a href="ap-derivadas-una.html#teo-ap-taylor" class="xref" data-knowl="./knowl/xref/teo-ap-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.5: Taylor de segundo orden en una variable">B.1.5</a>). Si <span class="process-math">\(g\)</span> es de clase <span class="process-math">\(C^2\)</span> cerca de <span class="process-math">\(0\text{,}\)</span> <span class="process-math">\(g(t)\)</span> es <span class="process-math">\(g(0)+g'(0)t+\frac12g''(0)t^2\)</span> más un residuo pequeño comparado con <span class="process-math">\(t^2\text{.}\)</span> Para llevarla a varias variables recorremos el segmento de <span class="process-math">\(\vx_0\)</span> a <span class="process-math">\(\vx_0+\vh\text{.}\)</span> Definimos <span class="process-math">\(g(t)=f(\vx_0+t\vh)\text{,}\)</span> y nos interesa <span class="process-math">\(g(1)\text{.}\)</span> En dos variables, con <span class="process-math">\(\vh=\langle h,k\rangle\text{,}\)</span> la regla de la cadena da <span class="process-math">\(g'(t)=hf_x+kf_y\text{.}\)</span> Al aplicarla otra vez, a <span class="process-math">\(f_x\)</span> y a <span class="process-math">\(f_y\text{,}\)</span> resulta</div>
+<div class="para">Recordemos la expansión de Taylor de una variable (teorema <a href="ap-derivadas-una.html#teo-ap-taylor" class="xref" data-knowl="./knowl/xref/teo-ap-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.5: Teorema de Taylor de segundo orden en una variable">B.1.5</a>). Si <span class="process-math">\(g\)</span> es de clase <span class="process-math">\(C^2\)</span> cerca de <span class="process-math">\(0\text{,}\)</span> <span class="process-math">\(g(t)\)</span> es <span class="process-math">\(g(0)+g'(0)t+\frac12g''(0)t^2\)</span> más un residuo pequeño comparado con <span class="process-math">\(t^2\text{.}\)</span> Para llevarla a varias variables recorremos el segmento de <span class="process-math">\(\vx_0\)</span> a <span class="process-math">\(\vx_0+\vh\text{.}\)</span> Definimos <span class="process-math">\(g(t)=f(\vx_0+t\vh)\text{,}\)</span> y nos interesa <span class="process-math">\(g(1)\text{.}\)</span> En dos variables, con <span class="process-math">\(\vh=\langle h,k\rangle\text{,}\)</span> la regla de la cadena da <span class="process-math">\(g'(t)=hf_x+kf_y\text{.}\)</span> Al aplicarla otra vez, a <span class="process-math">\(f_x\)</span> y a <span class="process-math">\(f_y\text{,}\)</span> resulta</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/teo-ap-taylor.html ./knowl/xref/ap-cuadraticas.html" id="subsec-expansion-taylor-2-17">
 \begin{equation*}
 g''(t)=h(hf_{xx}+kf_{xy})+k(hf_{yx}+kf_{yy})=h^2f_{xx}+2hkf_{xy}+k^2f_{yy},
@@ -917,7 +917,7 @@ Hf(x_0,y_0)=\begin{pmatrix}f_{xx}\amp f_{xy}\\f_{xy}\amp f_{yy}\end{pmatrix},
 <span class="type">Teorema</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.1.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Teorema de Taylor de segundo orden.</span>
 </h3>
 <div class="para logical" id="teo-taylor-2-1">
-<div class="para">Si <span class="process-math">\(f:U\subset\R^n\to\R\)</span> es de clase <span class="process-math">\(C^2\)</span> en el abierto <span class="process-math">\(U\)</span> y <span class="process-math">\(\vx_0\in U\text{,}\)</span> entonces</div>
+<div class="para">Si <span class="process-math">\(f:U\subset\R^n\to\R\)</span> es de clase <span class="process-math">\(C^2\)</span> en el conjunto abierto <span class="process-math">\(U\)</span> y <span class="process-math">\(\vx_0\in U\text{,}\)</span> entonces</div>
 <div class="displaymath process-math" id="ec-taylor">
 \begin{equation}
 f(\vx_0+\vh)=f(\vx_0)+\nabla f(\vx_0)\cdot\vh+\tfrac12\,\vh\cdot\bigl(Hf(\vx_0)\vh\bigr)+R_2(\vh),\tag{3.1.1}
@@ -931,7 +931,7 @@ f(\vx_0+\vh)=f(\vx_0)+\nabla f(\vx_0)\cdot\vh+\tfrac12\,\vh\cdot\bigl(Hf(\vx_0)\
 </article>
 <details class="proof segunda" id="teo-taylor-3"><summary>Demostración, para una segunda lectura</summary>
 <div class="para logical" id="teo-taylor-3-2">
-<div class="para">Tomemos <span class="process-math">\(\vh\)</span> tan pequeño que el segmento de <span class="process-math">\(\vx_0\)</span> a <span class="process-math">\(\vx_0+\vh\)</span> esté en una bola contenida en <span class="process-math">\(U\text{.}\)</span> La función <span class="process-math">\(g(t)=f(\vx_0+t\vh)\)</span> es de clase <span class="process-math">\(C^2\)</span> en un intervalo abierto que contiene a <span class="process-math">\([0,1]\text{.}\)</span> Por el teorema <a href="ap-derivadas-una.html#teo-ap-taylor" class="xref" data-knowl="./knowl/xref/teo-ap-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.5: Taylor de segundo orden en una variable">B.1.5</a>, existe <span class="process-math">\(s\in(0,1)\)</span> con</div>
+<div class="para">Tomemos <span class="process-math">\(\vh\)</span> tan pequeño que el segmento de <span class="process-math">\(\vx_0\)</span> a <span class="process-math">\(\vx_0+\vh\)</span> esté en una bola contenida en <span class="process-math">\(U\text{.}\)</span> La función <span class="process-math">\(g(t)=f(\vx_0+t\vh)\)</span> es de clase <span class="process-math">\(C^2\)</span> en un intervalo abierto que contiene a <span class="process-math">\([0,1]\text{.}\)</span> Por el teorema <a href="ap-derivadas-una.html#teo-ap-taylor" class="xref" data-knowl="./knowl/xref/teo-ap-taylor.html" data-reveal-label="Revelar" data-close-label="Cerrar" title="Teorema B.1.5: Teorema de Taylor de segundo orden en una variable">B.1.5</a>, existe <span class="process-math">\(s\in(0,1)\)</span> con</div>
 <div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/teo-ap-taylor.html ./knowl/xref/prop-ap-cota.html" id="teo-taylor-3-2-11">
 \begin{equation*}
 g(1)=g(0)+g'(0)+\tfrac12g''(s) .
@@ -990,7 +990,7 @@ f(x_0,y_0)+f_xh+f_yk+\tfrac12\left(f_{xx}h^2+2f_{xy}hk+f_{yy}k^2\right),\tag{3.1
 <div class="para" id="comp-taylor-2-3-3-1-1"><span class="process-math">\(\begin{pmatrix}6\amp 0\\0\amp 0\end{pmatrix}\)</span></div>
 </li>
 <li data-component="feedback" id="rs-comp-taylor-2_opt_c">
-<div class="para" id="comp-taylor-2-3-3-2-1">Faltan las parciales mixtas. Derive <span class="process-math">\(f_x=2xy\)</span> respecto de <span class="process-math">\(y\text{.}\)</span>
+<div class="para" id="comp-taylor-2-3-3-2-1">Faltan las derivadas parciales mixtas. Derive <span class="process-math">\(f_x=2xy\)</span> respecto de <span class="process-math">\(y\text{.}\)</span>
 </div>
 </li>
 <li data-component="answer" id="rs-comp-taylor-2_opt_d">
@@ -1047,7 +1047,7 @@ p(x,y)=1+x+\tfrac12x^2-\tfrac12y^2 .
 <div class="para" id="comp-taylor-3-3-2-1-1"><span class="process-math">\(3\)</span></div>
 </li>
 <li data-component="feedback" id="rs-comp-taylor-3_opt_b">
-<div class="para" id="comp-taylor-3-3-2-2-1">Ese es el coeficiente de <span class="process-math">\(xy\text{,}\)</span> que corresponde a la parcial mixta.</div>
+<div class="para" id="comp-taylor-3-3-2-2-1">Ese es el coeficiente de <span class="process-math">\(xy\text{,}\)</span> que corresponde a la derivada parcial mixta.</div>
 </li>
 <li data-component="answer" id="rs-comp-taylor-3_opt_c">
 <div class="para" id="comp-taylor-3-3-3-1-1"><span class="process-math">\(\frac12\)</span></div>
@@ -1102,12 +1102,12 @@ p(x,y)=1+x+\tfrac12x^2-\tfrac12y^2 .
 <div class="para logical" id="subsec-resumen-41-2">
 <ul class="disc" id="subsec-resumen-41-2-1">
 <li id="subsec-resumen-41-2-1-1">
-<div class="para" id="subsec-resumen-41-2-1-1-1">Las parciales de segundo orden se obtienen al derivar dos veces. Si <span class="process-math">\(f\)</span> es de clase <span class="process-math">\(C^2\text{,}\)</span> el orden de las derivadas mixtas no importa.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-resumen-41-2-1-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-resumen-41-2-1-1-1">Las derivadas parciales de segundo orden se obtienen al derivar dos veces. Si <span class="process-math">\(f\)</span> es de clase <span class="process-math">\(C^2\text{,}\)</span> el orden de las derivadas mixtas no importa.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-resumen-41-2-1-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Ítem"><a tabindex="-1" href="#subsec-resumen-41-2-1-1" title="Copiar encabezado y enlace permanente para Ítem" aria-label="Copiar encabezado y enlace permanente para Ítem">🔗</a></div>
 </li>
 <li id="subsec-resumen-41-2-1-2">
-<div class="para" id="subsec-resumen-41-2-1-2-1">La matriz hessiana <span class="process-math">\(Hf(\vx_0)\)</span> reúne las parciales de segundo orden y es simétrica.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-resumen-41-2-1-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="subsec-resumen-41-2-1-2-1">La matriz hessiana <span class="process-math">\(Hf(\vx_0)\)</span> reúne las derivadas parciales de segundo orden y es simétrica.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#subsec-resumen-41-2-1-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Ítem"><a tabindex="-1" href="#subsec-resumen-41-2-1-2" title="Copiar encabezado y enlace permanente para Ítem" aria-label="Copiar encabezado y enlace permanente para Ítem">🔗</a></div>
 </li>
@@ -1145,12 +1145,12 @@ p(x,y)=1+x+\tfrac12x^2-\tfrac12y^2 .
 <div class="autopermalink" aria-hidden="true" data-description="Ejercicio 1"><a tabindex="-1" href="#ejercicios-41-2-2" title="Copiar encabezado y enlace permanente para Ejercicio 1" aria-label="Copiar encabezado y enlace permanente para Ejercicio 1">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="ejercicios-41-2-3"><h4 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
-<div class="para" id="ejercicios-41-2-3-1-1">¿Pueden ser <span class="process-math">\(f_x=2xy\)</span> y <span class="process-math">\(f_y=x^2+3\)</span> las parciales de una misma función de clase <span class="process-math">\(C^2\text{?}\)</span> ¿Y <span class="process-math">\(f_x=y\text{,}\)</span> <span class="process-math">\(f_y=-x\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-41-2-3-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="ejercicios-41-2-3-1-1">¿Pueden ser <span class="process-math">\(f_x=2xy\)</span> y <span class="process-math">\(f_y=x^2+3\)</span> las derivadas parciales de una misma función de clase <span class="process-math">\(C^2\text{?}\)</span> ¿Y <span class="process-math">\(f_x=y\text{,}\)</span> <span class="process-math">\(f_y=-x\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-41-2-3-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="ejercicios-41-2-3-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Respuesta</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="answer solution-like knowl__content">
-<div class="para" id="ejercicios-41-2-3-2-1">Las primeras sí. Son las parciales de <span class="process-math">\(f=x^2y+3y\text{.}\)</span> Las segundas no, porque sería <span class="process-math">\(f_{xy}=1\)</span> y <span class="process-math">\(f_{yx}=-1\text{,}\)</span> contra la igualdad de las parciales mixtas.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-41-2-3-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="ejercicios-41-2-3-2-1">Las primeras sí. Son las derivadas parciales de <span class="process-math">\(f=x^2y+3y\text{.}\)</span> Las segundas no, porque sería <span class="process-math">\(f_{xy}=1\)</span> y <span class="process-math">\(f_{yx}=-1\text{,}\)</span> contra la igualdad de las derivadas parciales mixtas.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-41-2-3-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Respuesta 2.1"><a tabindex="-1" href="#ejercicios-41-2-3-2" title="Copiar encabezado y enlace permanente para Respuesta 2.1" aria-label="Copiar encabezado y enlace permanente para Respuesta 2.1">🔗</a></div>
 </div></details>
@@ -1201,7 +1201,7 @@ p(x,y)=1+x+\tfrac12x^2-\tfrac12y^2 .
 <article class="subexercises" id="ejercicios-41-3"><h3 class="heading"><span class="title">Práctica</span></h3>
 <div class="exercisegroup" id="ejercicios-41-3-2">
 <div class="introduction" id="ejercicios-41-3-2-1">
-<div class="para" id="ejercicios-41-3-2-1-1">Halle todas las derivadas de segundo orden y compruebe que las mixtas son iguales.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-41-3-2-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="ejercicios-41-3-2-1-1">Halle todas las derivadas de segundo orden y compruebe que las derivadas parciales mixtas son iguales.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ejercicios-41-3-2-1-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 </div>
 <div class="exercisegroup-exercises cols3 multicolumn">
@@ -1568,7 +1568,7 @@ p(x,y)=1+x+\tfrac12x^2-\tfrac12y^2 .
 <div class="solutions">
 <details id="ej-taylor-37-2" class="answer solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Respuesta</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="answer solution-like knowl__content">
-<div class="para" id="ej-taylor-37-2-1">(a) Falso, como muestra <span class="process-math">\(f(x,y)=xy\text{.}\)</span> (b) Verdadero, por la igualdad de las parciales mixtas. (c) Falso, como muestra <span class="process-math">\(f(x,y)=x^3\)</span> en el origen.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ej-taylor-37-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
+<div class="para" id="ej-taylor-37-2-1">(a) Falso, como muestra <span class="process-math">\(f(x,y)=xy\text{.}\)</span> (b) Verdadero, por la igualdad de las derivadas parciales mixtas. (c) Falso, como muestra <span class="process-math">\(f(x,y)=x^3\)</span> en el origen.<div class="autopermalink" aria-hidden="true" data-description="Párrafo"><a tabindex="-1" href="#ej-taylor-37-2-1" title="Copiar encabezado y enlace permanente para Párrafo" aria-label="Copiar encabezado y enlace permanente para Párrafo">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Respuesta 37.1"><a tabindex="-1" href="#ej-taylor-37-2" title="Copiar encabezado y enlace permanente para Respuesta 37.1" aria-label="Copiar encabezado y enlace permanente para Respuesta 37.1">🔗</a></div>
 </div></details>
