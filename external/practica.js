@@ -32,3 +32,36 @@
 
   document.querySelectorAll('ul[data-component="multiplechoice"]').forEach(pregunta);
 })();
+
+// «Antes de clase»: una pregunta de respuesta corta. En la fuente, las respuestas son una lista. La primera es la correcta, las
+// que siguen son errores frecuentes con su comentario, y la que empieza con «pista» vale para cualquier otra respuesta.
+(function () {
+  const numero = t => {
+    const s = t.replace(/\s/g, "").replace(/[−–]/g, "-").replace(",", "."), m = s.match(/^(-?\d*\.?\d+)(?:\/(-?\d*\.?\d+))?$/);
+    return m ? m[1] / (m[2] || 1) : NaN;
+  };
+  document.querySelectorAll('.ptx-content section[id^="antes-"], .ptx-content article[id^="antes-"]').forEach(function (caja) {
+    const ul = caja.querySelector("ul"); if (!ul) return;
+    const casos = Array.from(ul.children).map(function (li) {
+      const c = li.querySelector("code"), valor = c.textContent.trim(), nota = document.createElement("div"), cuerpo = li.querySelector(".para") || li;
+      c.remove(); nota.append(document.createElement("strong"), ...cuerpo.childNodes); nota.hidden = true;
+      return { valor: valor === "pista" ? null : numero(valor), nota };
+    });
+    const f = document.createElement("form"), voz = document.createElement("div");
+    f.className = "corta-respuesta"; f.noValidate = true; voz.className = "respuesta"; voz.setAttribute("aria-live", "polite");
+    f.innerHTML = '<label>Su respuesta <input type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button type="submit">Comprobar</button>';
+    const aviso = document.createElement("div"); aviso.className = "nota"; aviso.hidden = true; aviso.textContent = "Escriba un número, como 2.5, -3 o 1/4.";
+    voz.append(aviso, ...casos.map(c => c.nota));
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const v = numero(f.querySelector("input").value), vale = !isNaN(v);
+      const i = casos.findIndex(c => c.valor === null || Math.abs(c.valor - v) < 0.006);
+      aviso.hidden = vale;
+      casos.forEach(function (c, k) {
+        c.nota.hidden = !vale || k !== i; c.nota.className = k ? "nota mal" : "nota bien";
+        c.nota.firstChild.textContent = k ? "Todavía no." : "Correcto.";
+      });
+    });
+    ul.replaceWith(f, voz);
+  });
+})();

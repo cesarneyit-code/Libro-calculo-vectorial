@@ -87,9 +87,47 @@ iframe[id^="int-"] { aspect-ratio: auto !important; height: 660px; border: 0; }
 :root.dark-mode .opciones button:focus-visible { outline-color: #E0B67A; }
 :root.dark-mode .opciones .elegida.bien::after { color: #A8D4DA; } :root.dark-mode .opciones .elegida.mal::after { color: #E79A92; }
 
+.ptx-content :is(section, article)[id^="antes-"] { background: #FAF0DA; border-left: 3px solid #95601E; padding: 14px 18px; margin: 1.5rem 0; }
+.ptx-content :is(section, article)[id^="antes-"] > .heading { color: #95601E; margin: 0 0 .4em; }
+.corta-respuesta { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-top: 12px; }
+.corta-respuesta input { width: 7em; min-height: 44px; margin-left: .4em; padding: 6px 10px; font: inherit; font-size: 16px; color: inherit; background: #fff; border: 1px solid #6E8B8F; border-radius: 6px; box-sizing: border-box; }
+.corta-respuesta button { min-height: 44px; padding: 6px 16px; font: inherit; color: #fff; background: #185D6B; border: 0; border-radius: 6px; cursor: pointer; }
+.corta-respuesta :is(input, button):focus-visible { outline: 3px solid #8A5A12; outline-offset: 2px; }
+:root.dark-mode .ptx-content :is(section, article)[id^="antes-"] { background: #2A2720; border-left-color: #E0B67A; }
+:root.dark-mode .ptx-content :is(section, article)[id^="antes-"] > .heading { color: #E0B67A; }
+:root.dark-mode .corta-respuesta input { background: #232526; border-color: #7E979A; }
+/* Tabla de resultados sin demostración: en el celular, cada fila se lee de arriba abajo. */
+@media (max-width: 640px) {
+  .ptx-content [id^="tab-sin-demostracion"] table, .ptx-content [id^="tab-sin-demostracion"] tbody, .ptx-content [id^="tab-sin-demostracion"] tr, .ptx-content [id^="tab-sin-demostracion"] td { display: block; width: auto !important; max-width: none !important; border: 0 !important; }
+  .ptx-content [id^="tab-sin-demostracion"] tr { border-bottom: 1px solid #c9d6d6 !important; padding: 10px 0; }
+  .ptx-content [id^="tab-sin-demostracion"] tr:first-child { display: none; }
+  .ptx-content [id^="tab-sin-demostracion"] td { padding: 2px 0 !important; }
+  .ptx-content [id^="tab-sin-demostracion"] td:first-child { font-weight: 600; }
+  .ptx-content [id^="tab-sin-demostracion"] td:nth-child(2)::before { content: "Hay que comprobar. "; font-style: italic; color: #95601E; }
+  .ptx-content [id^="tab-sin-demostracion"] td:nth-child(3)::before { content: "Alcance. "; font-style: italic; color: #95601E; }
+  .ptx-content [id^="tab-sin-demostracion"] td .para { display: inline; }
+}
+
+/* Figuras de los ejemplos que se giran y se mueven (assets/gira.js) */
+.escena { margin: 1rem 0 1.3rem; }
+.ptx-content .image-box:has(> .escena) { width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+.escena .paneles { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 6px 14px; }
+.escena .panel { flex: 1 1 200px; min-width: min(100%, 190px); }
+.escena svg { display: block; width: 100%; height: auto; overflow: visible; user-select: none; -webkit-user-select: none; }
+.escena svg text { font: 14px "TeX Gyre Pagella", Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif; text-anchor: middle; pointer-events: none; }
+.escena svg.gira { cursor: grab; touch-action: pan-y; } .escena svg.gira:active { cursor: grabbing; }
+.escena svg.gira:focus-visible { outline: 3px solid #C98A2B; outline-offset: 2px; }
+.escena .rotulo { margin: 4px 0 0; text-align: center; font: 1rem Palatino, "Palatino Linotype", Georgia, serif; }
+.escena .mando { display: flex; align-items: center; gap: 12px; min-height: 44px; max-width: 520px; margin: 4px auto 0; font-size: .95rem; }
+.escena .mando input { flex: 1; min-width: 0; height: 32px; accent-color: #9F342F; } .escena .mando output { min-width: 3.6em; text-align: right; font-variant-numeric: tabular-nums; }
+.escena .lee { text-align: center; margin: 6px 0; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.escena .pie { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; margin-top: 6px; font-size: .85rem; color: #5a6668; }
+.escena .pie button { font: inherit; color: #185D6B; background: none; border: 0; text-decoration: underline; min-height: 44px; cursor: pointer; }
+:root.dark-mode .escena { background: #F6F1E7; color: #1E1E1E; border-radius: 6px; padding: 10px; }
+
 /* Impresión desde el navegador, que no imprime los fondos */
 @media print {
   .ptx-content :is(.theorem-like, .definition-like):not(#x) > .heading, .ptx-content :is(.theorem-like, .definition-like):not(#x) > .heading * { color: #185D6B !important; background: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .ptx-content .displaymath { overflow: visible; -webkit-mask-image: none !important; mask-image: none !important; }
-  .ptx-content .project-like, .opciones .opcion { break-inside: avoid; }
+  .ptx-content .project-like, .opciones .opcion, .escena { break-inside: avoid; } .escena :is(.pie, .mando) { display: none; }
 }
